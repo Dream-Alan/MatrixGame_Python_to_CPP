@@ -1,0 +1,2616 @@
+
+==============================================================================
+CODE OBJECT: <module>
+  file='matrix2.py'
+  args=() posonly=0 kwonly=0
+  varnames=()
+  cellvars=() freevars=()
+  stacksize=5 flags=0x0
+  consts:
+    [0] int = 0
+    [1] NoneType = None
+    [2] tuple = ('messagebox', 'Toplevel')
+    [3] tuple = ('create_identity', 'generate_invertible_matrix', 'is_invertible', 'matrices_equal', 'swap_rows', 'row_add', 'row_sub', 'row_scale', 'row_divide', 'row_negate')
+    [4] <code LinearAlgebraGame>
+    [5] str = 'LinearAlgebraGame'
+    [6] str = '__main__'
+    [7] tuple = ('n',)
+  names=('tkinter', 'tk', 'messagebox', 'Toplevel', 'copy', 'common', 'create_identity', 'generate_invertible_matrix', 'is_invertible', 'matrices_equal', 'swap_rows', 'row_add', 'row_sub', 'row_scale', 'row_divide', 'row_negate', 'LinearAlgebraGame', '__name__', 'Tk', 'root', 'game', 'mainloop')
+  ----------------------------------------------------------------------
+  0           RESUME                   0
+
+ 10           LOAD_SMALL_INT           0
+              LOAD_CONST               1 (None)
+              IMPORT_NAME              0 (tkinter)
+              STORE_NAME               1 (tk)
+
+ 11           LOAD_SMALL_INT           0
+              LOAD_CONST               2 (('messagebox', 'Toplevel'))
+              IMPORT_NAME              0 (tkinter)
+              IMPORT_FROM              2 (messagebox)
+              STORE_NAME               2 (messagebox)
+              IMPORT_FROM              3 (Toplevel)
+              STORE_NAME               3 (Toplevel)
+              POP_TOP
+
+ 12           LOAD_SMALL_INT           0
+              LOAD_CONST               1 (None)
+              IMPORT_NAME              4 (copy)
+              STORE_NAME               4 (copy)
+
+ 15           LOAD_SMALL_INT           0
+              LOAD_CONST               3 (('create_identity', 'generate_invertible_matrix', 'is_invertible', 'matrices_equal', 'swap_rows', 'row_add', 'row_sub', 'row_scale', 'row_divide', 'row_negate'))
+              IMPORT_NAME              5 (common)
+              IMPORT_FROM              6 (create_identity)
+              STORE_NAME               6 (create_identity)
+              IMPORT_FROM              7 (generate_invertible_matrix)
+              STORE_NAME               7 (generate_invertible_matrix)
+              IMPORT_FROM              8 (is_invertible)
+              STORE_NAME               8 (is_invertible)
+              IMPORT_FROM              9 (matrices_equal)
+              STORE_NAME               9 (matrices_equal)
+              IMPORT_FROM             10 (swap_rows)
+              STORE_NAME              10 (swap_rows)
+              IMPORT_FROM             11 (row_add)
+              STORE_NAME              11 (row_add)
+              IMPORT_FROM             12 (row_sub)
+              STORE_NAME              12 (row_sub)
+              IMPORT_FROM             13 (row_scale)
+              STORE_NAME              13 (row_scale)
+              IMPORT_FROM             14 (row_divide)
+              STORE_NAME              14 (row_divide)
+              IMPORT_FROM             15 (row_negate)
+              STORE_NAME              15 (row_negate)
+              POP_TOP
+
+ 21           LOAD_BUILD_CLASS
+              PUSH_NULL
+              LOAD_CONST               4 (<code object LinearAlgebraGame at 0x000001A019DDE6B0, file "matrix2.py", line 21>)
+              MAKE_FUNCTION
+              LOAD_CONST               5 ('LinearAlgebraGame')
+              CALL                     2
+              STORE_NAME              16 (LinearAlgebraGame)
+
+427           LOAD_NAME               17 (__name__)
+              LOAD_CONST               6 ('__main__')
+              COMPARE_OP              88 (bool(==))
+              POP_JUMP_IF_FALSE       46 (to L1)
+              NOT_TAKEN
+
+428           LOAD_NAME                1 (tk)
+              LOAD_ATTR               36 (Tk)
+              PUSH_NULL
+              CALL                     0
+              STORE_NAME              19 (root)
+
+429           LOAD_NAME               16 (LinearAlgebraGame)
+              PUSH_NULL
+              LOAD_NAME               19 (root)
+              LOAD_SMALL_INT           2
+              LOAD_CONST               7 (('n',))
+              CALL_KW                  2
+              STORE_NAME              20 (game)
+
+430           LOAD_NAME               19 (root)
+              LOAD_ATTR               43 (mainloop + NULL|self)
+              CALL                     0
+              POP_TOP
+              LOAD_CONST               1 (None)
+              RETURN_VALUE
+
+427   L1:     LOAD_CONST               1 (None)
+              RETURN_VALUE
+
+  ==============================================================================
+  CODE OBJECT: LinearAlgebraGame
+    file='matrix2.py'
+    args=() posonly=0 kwonly=0
+    varnames=()
+    cellvars=('__classdict__',) freevars=()
+    stacksize=2 flags=0x0
+    consts:
+      [0] str = 'LinearAlgebraGame'
+      [1] <code LinearAlgebraGame.__init__>
+      [2] <code LinearAlgebraGame.adjust_window_size>
+      [3] <code LinearAlgebraGame.new_game>
+      [4] <code LinearAlgebraGame.reset_target>
+      [5] <code LinearAlgebraGame.reset_current>
+      [6] <code LinearAlgebraGame.check_win>
+      [7] <code LinearAlgebraGame.swap_rows>
+      [8] <code LinearAlgebraGame.row_add>
+      [9] <code LinearAlgebraGame.row_sub>
+      [10] <code LinearAlgebraGame.row_scale>
+      [11] <code LinearAlgebraGame.row_divide>
+      [12] <code LinearAlgebraGame.row_negate>
+      [13] <code LinearAlgebraGame.reset_a_d_record>
+      [14] <code LinearAlgebraGame.handle_a_key>
+      [15] <code LinearAlgebraGame.handle_d_key>
+      [16] <code LinearAlgebraGame.handle_f_key>
+      [17] <code LinearAlgebraGame.save_state>
+      [18] <code LinearAlgebraGame.undo>
+      [19] <code LinearAlgebraGame.redo>
+      [20] <code LinearAlgebraGame.on_key_press>
+      [21] <code LinearAlgebraGame.move_up>
+      [22] <code LinearAlgebraGame.move_down>
+      [23] <code LinearAlgebraGame.swap_with_last>
+      [24] <code LinearAlgebraGame.subtract_last>
+      [25] <code LinearAlgebraGame.add_last>
+      [26] <code LinearAlgebraGame.select_row>
+      [27] NoneType = None
+      [28] <code LinearAlgebraGame.display_matrix>
+      [29] <code LinearAlgebraGame.refresh_display>
+      [30] <code LinearAlgebraGame.back_to_main>
+      [31] <code LinearAlgebraGame.open_help>
+      [32] tuple = ('back_button', 'current_frame', 'current_matrix_display', 'current_reset_button', 'current_row', 'help_button', 'history', 'last_op_factor', 'last_op_row', 'last_op_type', 'last_row', 'last_target_matrix', 'left_frame', 'master', 'matrix', 'n', 'redo_stack', 'right_frame', 'target_frame', 'target_matrix', 'target_matrix_display', 'target_reset_button')
+      [33] tuple = (2,)
+      [34] tuple = (1,)
+      [35] tuple = (True,)
+      [36] tuple = (None, None, False)
+    names=('__name__', '__module__', '__qualname__', '__firstlineno__', '__init__', 'adjust_window_size', 'new_game', 'reset_target', 'reset_current', 'check_win', 'swap_rows', 'row_add', 'row_sub', 'row_scale', 'row_divide', 'row_negate', 'reset_a_d_record', 'handle_a_key', 'handle_d_key', 'handle_f_key', 'save_state', 'undo', 'redo', 'on_key_press', 'move_up', 'move_down', 'swap_with_last', 'subtract_last', 'add_last', 'select_row', 'display_matrix', 'refresh_display', 'back_to_main', 'open_help', '__static_attributes__', '__classdictcell__')
+    ----------------------------------------------------------------------
+    --           MAKE_CELL                0 (__classdict__)
+  
+    21           RESUME                   0
+                 LOAD_NAME                0 (__name__)
+                 STORE_NAME               1 (__module__)
+                 LOAD_CONST               0 ('LinearAlgebraGame')
+                 STORE_NAME               2 (__qualname__)
+                 LOAD_SMALL_INT          21
+                 STORE_NAME               3 (__firstlineno__)
+                 LOAD_LOCALS
+                 STORE_DEREF              0 (__classdict__)
+  
+    22           LOAD_CONST              33 ((2,))
+                 LOAD_CONST               1 (<code object __init__ at 0x000001A01A0F5110, file "matrix2.py", line 22>)
+                 MAKE_FUNCTION
+                 SET_FUNCTION_ATTRIBUTE   1 (defaults)
+                 STORE_NAME               4 (__init__)
+  
+    91           LOAD_CONST               2 (<code object adjust_window_size at 0x000001A01A0EEE50, file "matrix2.py", line 91>)
+                 MAKE_FUNCTION
+                 STORE_NAME               5 (adjust_window_size)
+  
+   113           LOAD_CONST               3 (<code object new_game at 0x000001A01A0F5940, file "matrix2.py", line 113>)
+                 MAKE_FUNCTION
+                 STORE_NAME               6 (new_game)
+  
+   129           LOAD_CONST               4 (<code object reset_target at 0x000001A019DADF10, file "matrix2.py", line 129>)
+                 MAKE_FUNCTION
+                 STORE_NAME               7 (reset_target)
+  
+   139           LOAD_CONST               5 (<code object reset_current at 0x000001A019D8D7C0, file "matrix2.py", line 139>)
+                 MAKE_FUNCTION
+                 STORE_NAME               8 (reset_current)
+  
+   149           LOAD_CONST               6 (<code object check_win at 0x000001A019E32FA0, file "matrix2.py", line 149>)
+                 MAKE_FUNCTION
+                 STORE_NAME               9 (check_win)
+  
+   157           LOAD_CONST               7 (<code object swap_rows at 0x000001A019FF7330, file "matrix2.py", line 157>)
+                 MAKE_FUNCTION
+                 STORE_NAME              10 (swap_rows)
+  
+   160           LOAD_CONST              34 ((1,))
+                 LOAD_CONST               8 (<code object row_add at 0x000001A019FF7220, file "matrix2.py", line 160>)
+                 MAKE_FUNCTION
+                 SET_FUNCTION_ATTRIBUTE   1 (defaults)
+                 STORE_NAME              11 (row_add)
+  
+   163           LOAD_CONST              34 ((1,))
+                 LOAD_CONST               9 (<code object row_sub at 0x000001A019FF6AB0, file "matrix2.py", line 163>)
+                 MAKE_FUNCTION
+                 SET_FUNCTION_ATTRIBUTE   1 (defaults)
+                 STORE_NAME              12 (row_sub)
+  
+   166           LOAD_CONST              10 (<code object row_scale at 0x000001A019FF4E00, file "matrix2.py", line 166>)
+                 MAKE_FUNCTION
+                 STORE_NAME              13 (row_scale)
+  
+   169           LOAD_CONST              11 (<code object row_divide at 0x000001A019FF4580, file "matrix2.py", line 169>)
+                 MAKE_FUNCTION
+                 STORE_NAME              14 (row_divide)
+  
+   172           LOAD_CONST              12 (<code object row_negate at 0x000001A019FF4030, file "matrix2.py", line 172>)
+                 MAKE_FUNCTION
+                 STORE_NAME              15 (row_negate)
+  
+   176           LOAD_CONST              13 (<code object reset_a_d_record at 0x000001A019F7AE30, file "matrix2.py", line 176>)
+                 MAKE_FUNCTION
+                 STORE_NAME              16 (reset_a_d_record)
+  
+   181           LOAD_CONST              14 (<code object handle_a_key at 0x000001A01A0F5BE0, file "matrix2.py", line 181>)
+                 MAKE_FUNCTION
+                 STORE_NAME              17 (handle_a_key)
+  
+   199           LOAD_CONST              15 (<code object handle_d_key at 0x000001A01A0A7BF0, file "matrix2.py", line 199>)
+                 MAKE_FUNCTION
+                 STORE_NAME              18 (handle_d_key)
+  
+   217           LOAD_CONST              16 (<code object handle_f_key at 0x000001A019E3A3A0, file "matrix2.py", line 217>)
+                 MAKE_FUNCTION
+                 STORE_NAME              19 (handle_f_key)
+  
+   227           LOAD_CONST              17 (<code object save_state at 0x000001A019DE6AD0, file "matrix2.py", line 227>)
+                 MAKE_FUNCTION
+                 STORE_NAME              20 (save_state)
+  
+   233           LOAD_CONST              18 (<code object undo at 0x000001A019DE6CC0, file "matrix2.py", line 233>)
+                 MAKE_FUNCTION
+                 STORE_NAME              21 (undo)
+  
+   240           LOAD_CONST              19 (<code object redo at 0x000001A019DE70A0, file "matrix2.py", line 240>)
+                 MAKE_FUNCTION
+                 STORE_NAME              22 (redo)
+  
+   248           LOAD_CONST              20 (<code object on_key_press at 0x000001A01A0F1970, file "matrix2.py", line 248>)
+                 MAKE_FUNCTION
+                 STORE_NAME              23 (on_key_press)
+  
+   279           LOAD_CONST              21 (<code object move_up at 0x000001A01A165740, file "matrix2.py", line 279>)
+                 MAKE_FUNCTION
+                 STORE_NAME              24 (move_up)
+  
+   289           LOAD_CONST              22 (<code object move_down at 0x000001A01A163710, file "matrix2.py", line 289>)
+                 MAKE_FUNCTION
+                 STORE_NAME              25 (move_down)
+  
+   299           LOAD_CONST              23 (<code object swap_with_last at 0x000001A01A0CBE00, file "matrix2.py", line 299>)
+                 MAKE_FUNCTION
+                 STORE_NAME              26 (swap_with_last)
+  
+   311           LOAD_CONST              24 (<code object subtract_last at 0x000001A019E023D0, file "matrix2.py", line 311>)
+                 MAKE_FUNCTION
+                 STORE_NAME              27 (subtract_last)
+  
+   320           LOAD_CONST              25 (<code object add_last at 0x000001A019E02970, file "matrix2.py", line 320>)
+                 MAKE_FUNCTION
+                 STORE_NAME              28 (add_last)
+  
+   329           LOAD_CONST              35 ((True,))
+                 LOAD_CONST              26 (<code object select_row at 0x000001A019E030F0, file "matrix2.py", line 329>)
+                 MAKE_FUNCTION
+                 SET_FUNCTION_ATTRIBUTE   1 (defaults)
+                 STORE_NAME              29 (select_row)
+  
+   341           LOAD_CONST              36 ((None, None, False))
+                 LOAD_CONST              28 (<code object display_matrix at 0x000001A01A0F1100, file "matrix2.py", line 341>)
+                 MAKE_FUNCTION
+                 SET_FUNCTION_ATTRIBUTE   1 (defaults)
+                 STORE_NAME              30 (display_matrix)
+  
+   365           LOAD_CONST              29 (<code object refresh_display at 0x000001A01A0CC070, file "matrix2.py", line 365>)
+                 MAKE_FUNCTION
+                 STORE_NAME              31 (refresh_display)
+  
+   376           LOAD_CONST              30 (<code object back_to_main at 0x000001A019FF7AA0, file "matrix2.py", line 376>)
+                 MAKE_FUNCTION
+                 STORE_NAME              32 (back_to_main)
+  
+   380           LOAD_CONST              31 (<code object open_help at 0x000001A01A0F1DC0, file "matrix2.py", line 380>)
+                 MAKE_FUNCTION
+                 STORE_NAME              33 (open_help)
+                 LOAD_CONST              32 (('back_button', 'current_frame', 'current_matrix_display', 'current_reset_button', 'current_row', 'help_button', 'history', 'last_op_factor', 'last_op_row', 'last_op_type', 'last_row', 'last_target_matrix', 'left_frame', 'master', 'matrix', 'n', 'redo_stack', 'right_frame', 'target_frame', 'target_matrix', 'target_matrix_display', 'target_reset_button'))
+                 STORE_NAME              34 (__static_attributes__)
+                 LOAD_FAST_BORROW         0 (__classdict__)
+                 STORE_NAME              35 (__classdictcell__)
+                 LOAD_CONST              27 (None)
+                 RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.__init__
+      file='matrix2.py'
+      args=('self', 'master', 'n') posonly=0 kwonly=0
+      varnames=('self', 'master', 'n')
+      cellvars=() freevars=()
+      stacksize=10 flags=0xc000003
+      consts:
+        [0] str = '\nmaster: 游戏窗口（Toplevel）\nn: 矩阵阶数（1~15）\n'
+        [1] str = '复原模式 - '
+        [2] str = '阶矩阵恢复目标矩阵'
+        [3] str = 'white'
+        [4] tuple = ('bg',)
+        [5] str = '<Key>'
+        [6] str = 'left'
+        [7] bool = True
+        [8] str = 'both'
+        [9] tuple = ('side', 'padx', 'pady', 'expand', 'fill')
+        [10] str = 'right'
+        [11] str = '↺'
+        [12] str = 'black'
+        [13] tuple = ('text', 'font', 'command', 'bg', 'fg', 'bd')
+        [14] str = 'nw'
+        [15] tuple = ('anchor',)
+        [16] tuple = ('pady',)
+        [17] NoneType = None
+        [18] str = '返回主界面'
+        [19] str = '#cccccc'
+        [20] tuple = ('text', 'font', 'command', 'bg', 'fg')
+        [21] float = 0.95
+        [22] str = 'se'
+        [23] tuple = ('relx', 'rely', 'anchor')
+        [24] str = '?'
+        [25] float = 1.0
+        [26] str = 'ne'
+        [27] tuple = ('relx', 'x', 'y', 'anchor')
+        [28] tuple = ('Arial', 14)
+        [29] tuple = ('Arial', 9)
+        [30] int = -30
+      names=('master', 'n', 'title', 'configure', 'bind_all', 'on_key_press', 'tk', 'Frame', 'left_frame', 'pack', 'right_frame', 'target_frame', 'Button', 'reset_target', 'target_reset_button', 'target_matrix_display', 'current_frame', 'reset_current', 'current_reset_button', 'current_matrix_display', 'target_matrix', 'matrix', 'current_row', 'last_row', 'history', 'redo_stack', 'last_op_type', 'last_op_factor', 'last_op_row', 'last_target_matrix', 'back_to_main', 'back_button', 'place', 'new_game', 'open_help', 'help_button', 'lift', 'adjust_window_size')
+      ----------------------------------------------------------------------
+     22           RESUME                   0
+    
+     27           LOAD_FAST_BORROW_LOAD_FAST_BORROW 16 (master, self)
+                  STORE_ATTR               0 (master)
+    
+     28           LOAD_FAST_BORROW_LOAD_FAST_BORROW 32 (n, self)
+                  STORE_ATTR               1 (n)
+    
+     29           LOAD_FAST_BORROW         1 (master)
+                  LOAD_ATTR                5 (title + NULL|self)
+                  LOAD_CONST               1 ('复原模式 - ')
+                  LOAD_FAST_BORROW         2 (n)
+                  FORMAT_SIMPLE
+                  LOAD_CONST               2 ('阶矩阵恢复目标矩阵')
+                  BUILD_STRING             3
+                  CALL                     1
+                  POP_TOP
+    
+     30           LOAD_FAST_BORROW         1 (master)
+                  LOAD_ATTR                7 (configure + NULL|self)
+                  LOAD_CONST               3 ('white')
+                  LOAD_CONST               4 (('bg',))
+                  CALL_KW                  1
+                  POP_TOP
+    
+     31           LOAD_FAST_BORROW         1 (master)
+                  LOAD_ATTR                9 (bind_all + NULL|self)
+                  LOAD_CONST               5 ('<Key>')
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               10 (on_key_press)
+                  CALL                     2
+                  POP_TOP
+    
+     34           LOAD_GLOBAL             12 (tk)
+                  LOAD_ATTR               14 (Frame)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         1 (master)
+                  LOAD_CONST               3 ('white')
+                  LOAD_CONST               4 (('bg',))
+                  CALL_KW                  2
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR               8 (left_frame)
+    
+     35           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               16 (left_frame)
+                  LOAD_ATTR               19 (pack + NULL|self)
+                  LOAD_CONST               6 ('left')
+                  LOAD_SMALL_INT          20
+                  LOAD_SMALL_INT          20
+                  LOAD_CONST               7 (True)
+                  LOAD_CONST               8 ('both')
+                  LOAD_CONST               9 (('side', 'padx', 'pady', 'expand', 'fill'))
+                  CALL_KW                  5
+                  POP_TOP
+    
+     36           LOAD_GLOBAL             12 (tk)
+                  LOAD_ATTR               14 (Frame)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         1 (master)
+                  LOAD_CONST               3 ('white')
+                  LOAD_CONST               4 (('bg',))
+                  CALL_KW                  2
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              10 (right_frame)
+    
+     37           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               20 (right_frame)
+                  LOAD_ATTR               19 (pack + NULL|self)
+                  LOAD_CONST              10 ('right')
+                  LOAD_SMALL_INT          20
+                  LOAD_SMALL_INT          20
+                  LOAD_CONST               7 (True)
+                  LOAD_CONST               8 ('both')
+                  LOAD_CONST               9 (('side', 'padx', 'pady', 'expand', 'fill'))
+                  CALL_KW                  5
+                  POP_TOP
+    
+     40           LOAD_GLOBAL             12 (tk)
+                  LOAD_ATTR               14 (Frame)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               16 (left_frame)
+                  LOAD_CONST               3 ('white')
+                  LOAD_CONST               4 (('bg',))
+                  CALL_KW                  2
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              11 (target_frame)
+    
+     41           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               22 (target_frame)
+                  LOAD_ATTR               19 (pack + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+     42           LOAD_GLOBAL             12 (tk)
+                  LOAD_ATTR               24 (Button)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               22 (target_frame)
+                  LOAD_CONST              11 ('↺')
+                  LOAD_CONST              28 (('Arial', 14))
+    
+     43           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               26 (reset_target)
+                  LOAD_CONST               3 ('white')
+                  LOAD_CONST              12 ('black')
+                  LOAD_SMALL_INT           1
+    
+     42           LOAD_CONST              13 (('text', 'font', 'command', 'bg', 'fg', 'bd'))
+                  CALL_KW                  7
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              14 (target_reset_button)
+    
+     44           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               28 (target_reset_button)
+                  LOAD_ATTR               19 (pack + NULL|self)
+                  LOAD_CONST              14 ('nw')
+                  LOAD_CONST              15 (('anchor',))
+                  CALL_KW                  1
+                  POP_TOP
+    
+     45           LOAD_GLOBAL             12 (tk)
+                  LOAD_ATTR               14 (Frame)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               16 (left_frame)
+                  LOAD_CONST               3 ('white')
+                  LOAD_CONST               4 (('bg',))
+                  CALL_KW                  2
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              15 (target_matrix_display)
+    
+     46           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               30 (target_matrix_display)
+                  LOAD_ATTR               19 (pack + NULL|self)
+                  LOAD_SMALL_INT          10
+                  LOAD_CONST              16 (('pady',))
+                  CALL_KW                  1
+                  POP_TOP
+    
+     49           LOAD_GLOBAL             12 (tk)
+                  LOAD_ATTR               14 (Frame)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               20 (right_frame)
+                  LOAD_CONST               3 ('white')
+                  LOAD_CONST               4 (('bg',))
+                  CALL_KW                  2
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              16 (current_frame)
+    
+     50           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               32 (current_frame)
+                  LOAD_ATTR               19 (pack + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+     51           LOAD_GLOBAL             12 (tk)
+                  LOAD_ATTR               24 (Button)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               32 (current_frame)
+                  LOAD_CONST              11 ('↺')
+                  LOAD_CONST              28 (('Arial', 14))
+    
+     52           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               34 (reset_current)
+                  LOAD_CONST               3 ('white')
+                  LOAD_CONST              12 ('black')
+                  LOAD_SMALL_INT           1
+    
+     51           LOAD_CONST              13 (('text', 'font', 'command', 'bg', 'fg', 'bd'))
+                  CALL_KW                  7
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              18 (current_reset_button)
+    
+     53           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               36 (current_reset_button)
+                  LOAD_ATTR               19 (pack + NULL|self)
+                  LOAD_CONST              14 ('nw')
+                  LOAD_CONST              15 (('anchor',))
+                  CALL_KW                  1
+                  POP_TOP
+    
+     54           LOAD_GLOBAL             12 (tk)
+                  LOAD_ATTR               14 (Frame)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               20 (right_frame)
+                  LOAD_CONST               3 ('white')
+                  LOAD_CONST               4 (('bg',))
+                  CALL_KW                  2
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              19 (current_matrix_display)
+    
+     55           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               38 (current_matrix_display)
+                  LOAD_ATTR               19 (pack + NULL|self)
+                  LOAD_SMALL_INT          10
+                  LOAD_CONST              16 (('pady',))
+                  CALL_KW                  1
+                  POP_TOP
+    
+     58           BUILD_LIST               0
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              20 (target_matrix)
+    
+     59           BUILD_LIST               0
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              21 (matrix)
+    
+     60           LOAD_CONST              17 (None)
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              22 (current_row)
+    
+     61           LOAD_CONST              17 (None)
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              23 (last_row)
+    
+     62           BUILD_LIST               0
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              24 (history)
+    
+     63           BUILD_LIST               0
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              25 (redo_stack)
+    
+     66           LOAD_CONST              17 (None)
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              26 (last_op_type)
+    
+     67           LOAD_CONST              17 (None)
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              27 (last_op_factor)
+    
+     68           LOAD_CONST              17 (None)
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              28 (last_op_row)
+    
+     71           LOAD_CONST              17 (None)
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              29 (last_target_matrix)
+    
+     74           LOAD_GLOBAL             12 (tk)
+                  LOAD_ATTR               24 (Button)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         1 (master)
+                  LOAD_CONST              18 ('返回主界面')
+                  LOAD_CONST              29 (('Arial', 9))
+    
+     75           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               60 (back_to_main)
+                  LOAD_CONST              19 ('#cccccc')
+                  LOAD_CONST              12 ('black')
+    
+     74           LOAD_CONST              20 (('text', 'font', 'command', 'bg', 'fg'))
+                  CALL_KW                  6
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              31 (back_button)
+    
+     76           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               62 (back_button)
+                  LOAD_ATTR               65 (place + NULL|self)
+                  LOAD_CONST              21 (0.95)
+                  LOAD_CONST              21 (0.95)
+                  LOAD_CONST              22 ('se')
+                  LOAD_CONST              23 (('relx', 'rely', 'anchor'))
+                  CALL_KW                  3
+                  POP_TOP
+    
+     79           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               67 (new_game + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+     82           LOAD_GLOBAL             12 (tk)
+                  LOAD_ATTR               24 (Button)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         1 (master)
+                  LOAD_CONST              24 ('?')
+                  LOAD_CONST              28 (('Arial', 14))
+    
+     83           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               68 (open_help)
+                  LOAD_CONST               3 ('white')
+                  LOAD_CONST              12 ('black')
+                  LOAD_SMALL_INT           1
+    
+     82           LOAD_CONST              13 (('text', 'font', 'command', 'bg', 'fg', 'bd'))
+                  CALL_KW                  7
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              35 (help_button)
+    
+     84           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               70 (help_button)
+                  LOAD_ATTR               65 (place + NULL|self)
+                  LOAD_CONST              25 (1.0)
+                  LOAD_CONST              30 (-30)
+                  LOAD_SMALL_INT          10
+                  LOAD_CONST              26 ('ne')
+                  LOAD_CONST              27 (('relx', 'x', 'y', 'anchor'))
+                  CALL_KW                  4
+                  POP_TOP
+    
+     85           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               70 (help_button)
+                  LOAD_ATTR               73 (lift + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+     88           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               75 (adjust_window_size + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+     89           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               70 (help_button)
+                  LOAD_ATTR               73 (lift + NULL|self)
+                  CALL                     0
+                  POP_TOP
+                  LOAD_CONST              17 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.adjust_window_size
+      file='matrix2.py'
+      args=('self',) posonly=0 kwonly=0
+      varnames=('self', 'cell_width_px', 'cell_height_px', 'margin_x', 'margin_y', 'win_width', 'win_height', 'screen_width', 'screen_height')
+      cellvars=() freevars=()
+      stacksize=5 flags=0xc000003
+      consts:
+        [0] str = '根据阶数动态调整窗口大小，确保高阶矩阵不溢出'
+        [1] int = 500
+        [2] int = 400
+        [3] str = 'x'
+        [4] NoneType = None
+      names=('n', 'max', 'master', 'winfo_screenwidth', 'winfo_screenheight', 'geometry')
+      ----------------------------------------------------------------------
+     91           RESUME                   0
+    
+     94           LOAD_SMALL_INT          30
+                  STORE_FAST               1 (cell_width_px)
+    
+     95           LOAD_SMALL_INT          25
+                  STORE_FAST               2 (cell_height_px)
+    
+     96           LOAD_SMALL_INT         200
+                  STORE_FAST               3 (margin_x)
+    
+     97           LOAD_SMALL_INT         150
+                  STORE_FAST               4 (margin_y)
+    
+     98           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (n)
+                  LOAD_FAST_BORROW         1 (cell_width_px)
+                  BINARY_OP                5 (*)
+                  LOAD_SMALL_INT           2
+                  BINARY_OP                5 (*)
+                  LOAD_FAST_BORROW         3 (margin_x)
+                  BINARY_OP                0 (+)
+                  STORE_FAST               5 (win_width)
+    
+     99           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (n)
+                  LOAD_FAST_BORROW         2 (cell_height_px)
+                  BINARY_OP                5 (*)
+                  LOAD_FAST_BORROW         4 (margin_y)
+                  BINARY_OP                0 (+)
+                  STORE_FAST               6 (win_height)
+    
+    101           LOAD_GLOBAL              3 (max + NULL)
+                  LOAD_CONST               1 (500)
+                  LOAD_FAST_BORROW         5 (win_width)
+                  CALL                     2
+                  STORE_FAST               5 (win_width)
+    
+    102           LOAD_GLOBAL              3 (max + NULL)
+                  LOAD_CONST               2 (400)
+                  LOAD_FAST_BORROW         6 (win_height)
+                  CALL                     2
+                  STORE_FAST               6 (win_height)
+    
+    104           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                4 (master)
+                  LOAD_ATTR                7 (winfo_screenwidth + NULL|self)
+                  CALL                     0
+                  STORE_FAST               7 (screen_width)
+    
+    105           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                4 (master)
+                  LOAD_ATTR                9 (winfo_screenheight + NULL|self)
+                  CALL                     0
+                  STORE_FAST               8 (screen_height)
+    
+    106           LOAD_FAST_BORROW_LOAD_FAST_BORROW 87 (win_width, screen_width)
+                  COMPARE_OP             148 (bool(>))
+                  POP_JUMP_IF_FALSE       10 (to L1)
+                  NOT_TAKEN
+    
+    107           LOAD_FAST_BORROW         7 (screen_width)
+                  LOAD_SMALL_INT          50
+                  BINARY_OP               10 (-)
+                  STORE_FAST               5 (win_width)
+    
+    108   L1:     LOAD_FAST_BORROW_LOAD_FAST_BORROW 104 (win_height, screen_height)
+                  COMPARE_OP             148 (bool(>))
+                  POP_JUMP_IF_FALSE       10 (to L2)
+                  NOT_TAKEN
+    
+    109           LOAD_FAST_BORROW         8 (screen_height)
+                  LOAD_SMALL_INT          50
+                  BINARY_OP               10 (-)
+                  STORE_FAST               6 (win_height)
+    
+    110   L2:     LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                4 (master)
+                  LOAD_ATTR               11 (geometry + NULL|self)
+                  LOAD_FAST_BORROW         5 (win_width)
+                  FORMAT_SIMPLE
+                  LOAD_CONST               3 ('x')
+                  LOAD_FAST_BORROW         6 (win_height)
+                  FORMAT_SIMPLE
+                  BUILD_STRING             3
+                  CALL                     1
+                  POP_TOP
+                  LOAD_CONST               4 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.new_game
+      file='matrix2.py'
+      args=('self',) posonly=0 kwonly=0
+      varnames=('self', 'new_target')
+      cellvars=() freevars=()
+      stacksize=4 flags=0xc000003
+      consts:
+        [0] str = '重新生成随机可逆目标矩阵（确保与上一次不同），当前矩阵重置为单位矩阵'
+        [1] NoneType = None
+      names=('generate_invertible_matrix', 'n', 'last_target_matrix', 'matrices_equal', 'target_matrix', 'copy', 'deepcopy', 'create_identity', 'matrix', 'current_row', 'last_row', 'history', 'clear', 'redo_stack', 'reset_a_d_record', 'refresh_display')
+      ----------------------------------------------------------------------
+    113           RESUME                   0
+    
+    115   L1:     NOP
+    
+    116           LOAD_GLOBAL              1 (generate_invertible_matrix + NULL)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                2 (n)
+                  CALL                     1
+                  STORE_FAST               1 (new_target)
+    
+    117           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                4 (last_target_matrix)
+                  POP_JUMP_IF_NONE        30 (to L2)
+                  NOT_TAKEN
+                  LOAD_GLOBAL              7 (matrices_equal + NULL)
+                  LOAD_FAST_BORROW_LOAD_FAST_BORROW 16 (new_target, self)
+                  LOAD_ATTR                4 (last_target_matrix)
+                  CALL                     2
+                  TO_BOOL
+                  POP_JUMP_IF_FALSE        3 (to L2)
+                  NOT_TAKEN
+                  JUMP_BACKWARD           65 (to L1)
+    
+    118   L2:     LOAD_FAST_BORROW_LOAD_FAST_BORROW 16 (new_target, self)
+                  STORE_ATTR               4 (target_matrix)
+    
+    119           LOAD_GLOBAL             10 (copy)
+                  LOAD_ATTR               12 (deepcopy)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         1 (new_target)
+                  CALL                     1
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR               2 (last_target_matrix)
+    
+    120           NOP
+    
+    121           LOAD_GLOBAL             15 (create_identity + NULL)
+                  LOAD_FAST                0 (self)
+                  LOAD_ATTR                2 (n)
+                  CALL                     1
+                  LOAD_FAST                0 (self)
+                  STORE_ATTR               8 (matrix)
+    
+    122           LOAD_CONST               1 (None)
+                  LOAD_FAST                0 (self)
+                  STORE_ATTR               9 (current_row)
+    
+    123           LOAD_CONST               1 (None)
+                  LOAD_FAST                0 (self)
+                  STORE_ATTR              10 (last_row)
+    
+    124           LOAD_FAST                0 (self)
+                  LOAD_ATTR               22 (history)
+                  LOAD_ATTR               25 (clear + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    125           LOAD_FAST                0 (self)
+                  LOAD_ATTR               26 (redo_stack)
+                  LOAD_ATTR               25 (clear + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    126           LOAD_FAST                0 (self)
+                  LOAD_ATTR               29 (reset_a_d_record + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    127           LOAD_FAST                0 (self)
+                  LOAD_ATTR               31 (refresh_display + NULL|self)
+                  CALL                     0
+                  POP_TOP
+                  LOAD_CONST               1 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.reset_target
+      file='matrix2.py'
+      args=('self',) posonly=0 kwonly=0
+      varnames=('self', 'new_target')
+      cellvars=() freevars=()
+      stacksize=4 flags=0xc000003
+      consts:
+        [0] str = '重置目标矩阵（重新生成随机可逆矩阵，确保与当前不同）'
+        [1] NoneType = None
+      names=('generate_invertible_matrix', 'n', 'matrices_equal', 'target_matrix', 'copy', 'deepcopy', 'last_target_matrix', 'refresh_display')
+      ----------------------------------------------------------------------
+    129           RESUME                   0
+    
+    131   L1:     NOP
+    
+    132           LOAD_GLOBAL              1 (generate_invertible_matrix + NULL)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                2 (n)
+                  CALL                     1
+                  STORE_FAST               1 (new_target)
+    
+    133           LOAD_GLOBAL              5 (matrices_equal + NULL)
+                  LOAD_FAST_BORROW_LOAD_FAST_BORROW 16 (new_target, self)
+                  LOAD_ATTR                6 (target_matrix)
+                  CALL                     2
+                  TO_BOOL
+                  POP_JUMP_IF_FALSE        3 (to L2)
+                  NOT_TAKEN
+                  JUMP_BACKWARD           51 (to L1)
+    
+    134   L2:     LOAD_FAST_BORROW_LOAD_FAST_BORROW 16 (new_target, self)
+                  STORE_ATTR               3 (target_matrix)
+    
+    135           LOAD_GLOBAL              8 (copy)
+                  LOAD_ATTR               10 (deepcopy)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         1 (new_target)
+                  CALL                     1
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR               6 (last_target_matrix)
+    
+    136           NOP
+    
+    137           LOAD_FAST                0 (self)
+                  LOAD_ATTR               15 (refresh_display + NULL|self)
+                  CALL                     0
+                  POP_TOP
+                  LOAD_CONST               1 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.reset_current
+      file='matrix2.py'
+      args=('self',) posonly=0 kwonly=0
+      varnames=('self',)
+      cellvars=() freevars=()
+      stacksize=3 flags=0xc000003
+      consts:
+        [0] str = '重置当前矩阵（恢复为单位矩阵）'
+        [1] NoneType = None
+      names=('create_identity', 'n', 'matrix', 'current_row', 'last_row', 'history', 'clear', 'redo_stack', 'reset_a_d_record', 'refresh_display')
+      ----------------------------------------------------------------------
+    139           RESUME                   0
+    
+    141           LOAD_GLOBAL              1 (create_identity + NULL)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                2 (n)
+                  CALL                     1
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR               2 (matrix)
+    
+    142           LOAD_CONST               1 (None)
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR               3 (current_row)
+    
+    143           LOAD_CONST               1 (None)
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR               4 (last_row)
+    
+    144           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               10 (history)
+                  LOAD_ATTR               13 (clear + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    145           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               14 (redo_stack)
+                  LOAD_ATTR               13 (clear + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    146           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               17 (reset_a_d_record + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    147           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               19 (refresh_display + NULL|self)
+                  CALL                     0
+                  POP_TOP
+                  LOAD_CONST               1 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.check_win
+      file='matrix2.py'
+      args=('self',) posonly=0 kwonly=0
+      varnames=('self',)
+      cellvars=() freevars=()
+      stacksize=6 flags=0xc000003
+      consts:
+        [0] str = '通关检测，若胜利则返回 True（由外部处理进度）'
+        [1] str = '胜利'
+        [2] str = '恭喜！'
+        [3] str = '阶矩阵已复原为目标矩阵。'
+        [4] bool = True
+        [5] bool = False
+      names=('matrices_equal', 'matrix', 'target_matrix', 'messagebox', 'showinfo', 'n')
+      ----------------------------------------------------------------------
+    149           RESUME                   0
+    
+    151           LOAD_GLOBAL              1 (matrices_equal + NULL)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                2 (matrix)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                4 (target_matrix)
+                  CALL                     2
+                  TO_BOOL
+                  POP_JUMP_IF_FALSE       40 (to L1)
+                  NOT_TAKEN
+    
+    152           LOAD_GLOBAL              6 (messagebox)
+                  LOAD_ATTR                8 (showinfo)
+                  PUSH_NULL
+                  LOAD_CONST               1 ('胜利')
+                  LOAD_CONST               2 ('恭喜！')
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               10 (n)
+                  FORMAT_SIMPLE
+                  LOAD_CONST               3 ('阶矩阵已复原为目标矩阵。')
+                  BUILD_STRING             3
+                  CALL                     2
+                  POP_TOP
+    
+    153           LOAD_CONST               4 (True)
+                  RETURN_VALUE
+    
+    154   L1:     LOAD_CONST               5 (False)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.swap_rows
+      file='matrix2.py'
+      args=('self', 'i', 'j') posonly=0 kwonly=0
+      varnames=('self', 'i', 'j')
+      cellvars=() freevars=()
+      stacksize=5 flags=0x8000003
+      consts:
+        [0] NoneType = None
+      names=('swap_rows', 'matrix')
+      ----------------------------------------------------------------------
+    157           RESUME                   0
+    
+    158           LOAD_GLOBAL              1 (swap_rows + NULL)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                2 (matrix)
+                  LOAD_FAST_BORROW_LOAD_FAST_BORROW 18 (i, j)
+                  CALL                     3
+                  POP_TOP
+                  LOAD_CONST               0 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.row_add
+      file='matrix2.py'
+      args=('self', 'target', 'src', 'factor') posonly=0 kwonly=0
+      varnames=('self', 'target', 'src', 'factor')
+      cellvars=() freevars=()
+      stacksize=6 flags=0x8000003
+      consts:
+        [0] NoneType = None
+      names=('row_add', 'matrix')
+      ----------------------------------------------------------------------
+    160           RESUME                   0
+    
+    161           LOAD_GLOBAL              1 (row_add + NULL)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                2 (matrix)
+                  LOAD_FAST_BORROW_LOAD_FAST_BORROW 18 (target, src)
+                  LOAD_FAST_BORROW         3 (factor)
+                  CALL                     4
+                  POP_TOP
+                  LOAD_CONST               0 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.row_sub
+      file='matrix2.py'
+      args=('self', 'target', 'src', 'factor') posonly=0 kwonly=0
+      varnames=('self', 'target', 'src', 'factor')
+      cellvars=() freevars=()
+      stacksize=6 flags=0x8000003
+      consts:
+        [0] NoneType = None
+      names=('row_sub', 'matrix')
+      ----------------------------------------------------------------------
+    163           RESUME                   0
+    
+    164           LOAD_GLOBAL              1 (row_sub + NULL)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                2 (matrix)
+                  LOAD_FAST_BORROW_LOAD_FAST_BORROW 18 (target, src)
+                  LOAD_FAST_BORROW         3 (factor)
+                  CALL                     4
+                  POP_TOP
+                  LOAD_CONST               0 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.row_scale
+      file='matrix2.py'
+      args=('self', 'row', 'factor') posonly=0 kwonly=0
+      varnames=('self', 'row', 'factor')
+      cellvars=() freevars=()
+      stacksize=5 flags=0x8000003
+      consts:
+        [0] NoneType = None
+      names=('row_scale', 'matrix')
+      ----------------------------------------------------------------------
+    166           RESUME                   0
+    
+    167           LOAD_GLOBAL              1 (row_scale + NULL)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                2 (matrix)
+                  LOAD_FAST_BORROW_LOAD_FAST_BORROW 18 (row, factor)
+                  CALL                     3
+                  POP_TOP
+                  LOAD_CONST               0 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.row_divide
+      file='matrix2.py'
+      args=('self', 'row', 'divisor') posonly=0 kwonly=0
+      varnames=('self', 'row', 'divisor')
+      cellvars=() freevars=()
+      stacksize=5 flags=0x8000003
+      consts:
+        [0] NoneType = None
+      names=('row_divide', 'matrix')
+      ----------------------------------------------------------------------
+    169           RESUME                   0
+    
+    170           LOAD_GLOBAL              1 (row_divide + NULL)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                2 (matrix)
+                  LOAD_FAST_BORROW_LOAD_FAST_BORROW 18 (row, divisor)
+                  CALL                     3
+                  POP_TOP
+                  LOAD_CONST               0 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.row_negate
+      file='matrix2.py'
+      args=('self', 'row') posonly=0 kwonly=0
+      varnames=('self', 'row')
+      cellvars=() freevars=()
+      stacksize=4 flags=0x8000003
+      consts:
+        [0] NoneType = None
+      names=('row_negate', 'matrix')
+      ----------------------------------------------------------------------
+    172           RESUME                   0
+    
+    173           LOAD_GLOBAL              1 (row_negate + NULL)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                2 (matrix)
+                  LOAD_FAST_BORROW         1 (row)
+                  CALL                     2
+                  POP_TOP
+                  LOAD_CONST               0 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.reset_a_d_record
+      file='matrix2.py'
+      args=('self',) posonly=0 kwonly=0
+      varnames=('self',)
+      cellvars=() freevars=()
+      stacksize=2 flags=0x8000003
+      consts:
+        [0] NoneType = None
+      names=('last_op_type', 'last_op_factor', 'last_op_row')
+      ----------------------------------------------------------------------
+    176           RESUME                   0
+    
+    177           LOAD_CONST               0 (None)
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR               0 (last_op_type)
+    
+    178           LOAD_CONST               0 (None)
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR               1 (last_op_factor)
+    
+    179           LOAD_CONST               0 (None)
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR               2 (last_op_row)
+                  LOAD_CONST               0 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.handle_a_key
+      file='matrix2.py'
+      args=('self',) posonly=0 kwonly=0
+      varnames=('self', 'same_row', 'divisor', 'new_factor')
+      cellvars=() freevars=()
+      stacksize=4 flags=0x8000003
+      consts:
+        [0] NoneType = None
+        [1] str = 'a'
+      names=('current_row', 'save_state', 'last_op_row', 'last_op_type', 'last_op_factor', 'row_scale', 'row_divide', 'refresh_display', 'check_win')
+      ----------------------------------------------------------------------
+    181           RESUME                   0
+    
+    182           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  POP_JUMP_IF_NOT_NONE     3 (to L1)
+                  NOT_TAKEN
+    
+    183           LOAD_CONST               0 (None)
+                  RETURN_VALUE
+    
+    184   L1:     LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                3 (save_state + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    185           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                4 (last_op_row)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  COMPARE_OP              72 (==)
+                  STORE_FAST               1 (same_row)
+    
+    186           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                6 (last_op_type)
+                  LOAD_CONST               1 ('a')
+                  COMPARE_OP              88 (bool(==))
+                  POP_JUMP_IF_FALSE       73 (to L2)
+                  NOT_TAKEN
+                  LOAD_FAST_BORROW         1 (same_row)
+                  TO_BOOL
+                  POP_JUMP_IF_FALSE       65 (to L2)
+                  NOT_TAKEN
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                8 (last_op_factor)
+                  POP_JUMP_IF_NONE        51 (to L2)
+                  NOT_TAKEN
+    
+    187           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                8 (last_op_factor)
+                  STORE_FAST               2 (divisor)
+    
+    188           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               11 (row_scale + NULL|self)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  LOAD_FAST_BORROW         2 (divisor)
+                  CALL                     2
+                  POP_TOP
+    
+    189           LOAD_FAST_BORROW         2 (divisor)
+                  LOAD_SMALL_INT           1
+                  BINARY_OP                0 (+)
+                  STORE_FAST               3 (new_factor)
+                  JUMP_FORWARD             2 (to L3)
+    
+    191   L2:     LOAD_SMALL_INT           2
+                  STORE_FAST               3 (new_factor)
+    
+    192   L3:     LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               13 (row_divide + NULL|self)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  LOAD_FAST_BORROW         3 (new_factor)
+                  CALL                     2
+                  POP_TOP
+    
+    193           LOAD_CONST               1 ('a')
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR               3 (last_op_type)
+    
+    194           LOAD_FAST_BORROW_LOAD_FAST_BORROW 48 (new_factor, self)
+                  STORE_ATTR               4 (last_op_factor)
+    
+    195           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR               2 (last_op_row)
+    
+    196           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               15 (refresh_display + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    197           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               17 (check_win + NULL|self)
+                  CALL                     0
+                  POP_TOP
+                  LOAD_CONST               0 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.handle_d_key
+      file='matrix2.py'
+      args=('self',) posonly=0 kwonly=0
+      varnames=('self', 'same_row', 'factor', 'new_factor')
+      cellvars=() freevars=()
+      stacksize=4 flags=0x8000003
+      consts:
+        [0] NoneType = None
+        [1] str = 'd'
+      names=('current_row', 'save_state', 'last_op_row', 'last_op_type', 'last_op_factor', 'row_divide', 'row_scale', 'refresh_display', 'check_win')
+      ----------------------------------------------------------------------
+    199           RESUME                   0
+    
+    200           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  POP_JUMP_IF_NOT_NONE     3 (to L1)
+                  NOT_TAKEN
+    
+    201           LOAD_CONST               0 (None)
+                  RETURN_VALUE
+    
+    202   L1:     LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                3 (save_state + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    203           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                4 (last_op_row)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  COMPARE_OP              72 (==)
+                  STORE_FAST               1 (same_row)
+    
+    204           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                6 (last_op_type)
+                  LOAD_CONST               1 ('d')
+                  COMPARE_OP              88 (bool(==))
+                  POP_JUMP_IF_FALSE       73 (to L2)
+                  NOT_TAKEN
+                  LOAD_FAST_BORROW         1 (same_row)
+                  TO_BOOL
+                  POP_JUMP_IF_FALSE       65 (to L2)
+                  NOT_TAKEN
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                8 (last_op_factor)
+                  POP_JUMP_IF_NONE        51 (to L2)
+                  NOT_TAKEN
+    
+    205           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                8 (last_op_factor)
+                  STORE_FAST               2 (factor)
+    
+    206           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               11 (row_divide + NULL|self)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  LOAD_FAST_BORROW         2 (factor)
+                  CALL                     2
+                  POP_TOP
+    
+    207           LOAD_FAST_BORROW         2 (factor)
+                  LOAD_SMALL_INT           1
+                  BINARY_OP                0 (+)
+                  STORE_FAST               3 (new_factor)
+                  JUMP_FORWARD             2 (to L3)
+    
+    209   L2:     LOAD_SMALL_INT           2
+                  STORE_FAST               3 (new_factor)
+    
+    210   L3:     LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               13 (row_scale + NULL|self)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  LOAD_FAST_BORROW         3 (new_factor)
+                  CALL                     2
+                  POP_TOP
+    
+    211           LOAD_CONST               1 ('d')
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR               3 (last_op_type)
+    
+    212           LOAD_FAST_BORROW_LOAD_FAST_BORROW 48 (new_factor, self)
+                  STORE_ATTR               4 (last_op_factor)
+    
+    213           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR               2 (last_op_row)
+    
+    214           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               15 (refresh_display + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    215           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               17 (check_win + NULL|self)
+                  CALL                     0
+                  POP_TOP
+                  LOAD_CONST               0 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.handle_f_key
+      file='matrix2.py'
+      args=('self',) posonly=0 kwonly=0
+      varnames=('self',)
+      cellvars=() freevars=()
+      stacksize=3 flags=0x8000003
+      consts:
+        [0] NoneType = None
+      names=('current_row', 'save_state', 'row_negate', 'reset_a_d_record', 'refresh_display', 'check_win')
+      ----------------------------------------------------------------------
+    217           RESUME                   0
+    
+    218           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  POP_JUMP_IF_NOT_NONE     3 (to L1)
+                  NOT_TAKEN
+    
+    219           LOAD_CONST               0 (None)
+                  RETURN_VALUE
+    
+    220   L1:     LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                3 (save_state + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    221           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                5 (row_negate + NULL|self)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  CALL                     1
+                  POP_TOP
+    
+    222           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                7 (reset_a_d_record + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    223           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                9 (refresh_display + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    224           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               11 (check_win + NULL|self)
+                  CALL                     0
+                  POP_TOP
+                  LOAD_CONST               0 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.save_state
+      file='matrix2.py'
+      args=('self',) posonly=0 kwonly=0
+      varnames=('self',)
+      cellvars=() freevars=()
+      stacksize=5 flags=0x8000003
+      consts:
+        [0] int = 100
+        [1] NoneType = None
+      names=('history', 'append', 'copy', 'deepcopy', 'matrix', 'redo_stack', 'clear', 'len', 'pop')
+      ----------------------------------------------------------------------
+    227           RESUME                   0
+    
+    228           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (history)
+                  LOAD_ATTR                3 (append + NULL|self)
+                  LOAD_GLOBAL              4 (copy)
+                  LOAD_ATTR                6 (deepcopy)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                8 (matrix)
+                  CALL                     1
+                  CALL                     1
+                  POP_TOP
+    
+    229           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               10 (redo_stack)
+                  LOAD_ATTR               13 (clear + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    230           LOAD_GLOBAL             15 (len + NULL)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (history)
+                  CALL                     1
+                  LOAD_SMALL_INT         100
+                  COMPARE_OP             148 (bool(>))
+                  POP_JUMP_IF_FALSE       30 (to L1)
+                  NOT_TAKEN
+    
+    231           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (history)
+                  LOAD_ATTR               17 (pop + NULL|self)
+                  LOAD_SMALL_INT           0
+                  CALL                     1
+                  POP_TOP
+                  LOAD_CONST               1 (None)
+                  RETURN_VALUE
+    
+    230   L1:     LOAD_CONST               1 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.undo
+      file='matrix2.py'
+      args=('self',) posonly=0 kwonly=0
+      varnames=('self',)
+      cellvars=() freevars=()
+      stacksize=5 flags=0x8000003
+      consts:
+        [0] NoneType = None
+      names=('history', 'redo_stack', 'append', 'copy', 'deepcopy', 'matrix', 'pop', 'refresh_display', 'reset_a_d_record')
+      ----------------------------------------------------------------------
+    233           RESUME                   0
+    
+    234           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (history)
+                  TO_BOOL
+                  POP_JUMP_IF_FALSE      123 (to L1)
+                  NOT_TAKEN
+    
+    235           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                2 (redo_stack)
+                  LOAD_ATTR                5 (append + NULL|self)
+                  LOAD_GLOBAL              6 (copy)
+                  LOAD_ATTR                8 (deepcopy)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               10 (matrix)
+                  CALL                     1
+                  CALL                     1
+                  POP_TOP
+    
+    236           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (history)
+                  LOAD_ATTR               13 (pop + NULL|self)
+                  CALL                     0
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR               5 (matrix)
+    
+    237           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               15 (refresh_display + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    238           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               17 (reset_a_d_record + NULL|self)
+                  CALL                     0
+                  POP_TOP
+                  LOAD_CONST               0 (None)
+                  RETURN_VALUE
+    
+    234   L1:     LOAD_CONST               0 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.redo
+      file='matrix2.py'
+      args=('self',) posonly=0 kwonly=0
+      varnames=('self',)
+      cellvars=() freevars=()
+      stacksize=5 flags=0x8000003
+      consts:
+        [0] NoneType = None
+      names=('redo_stack', 'history', 'append', 'copy', 'deepcopy', 'matrix', 'pop', 'refresh_display', 'reset_a_d_record')
+      ----------------------------------------------------------------------
+    240           RESUME                   0
+    
+    241           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (redo_stack)
+                  TO_BOOL
+                  POP_JUMP_IF_FALSE      123 (to L1)
+                  NOT_TAKEN
+    
+    242           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                2 (history)
+                  LOAD_ATTR                5 (append + NULL|self)
+                  LOAD_GLOBAL              6 (copy)
+                  LOAD_ATTR                8 (deepcopy)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               10 (matrix)
+                  CALL                     1
+                  CALL                     1
+                  POP_TOP
+    
+    243           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (redo_stack)
+                  LOAD_ATTR               13 (pop + NULL|self)
+                  CALL                     0
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR               5 (matrix)
+    
+    244           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               15 (refresh_display + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    245           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               17 (reset_a_d_record + NULL|self)
+                  CALL                     0
+                  POP_TOP
+                  LOAD_CONST               0 (None)
+                  RETURN_VALUE
+    
+    241   L1:     LOAD_CONST               0 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.on_key_press
+      file='matrix2.py'
+      args=('self', 'event') posonly=0 kwonly=0
+      varnames=('self', 'event', 'i', 'row', 'key')
+      cellvars=() freevars=()
+      stacksize=7 flags=0x8000003
+      consts:
+        [0] int = 4
+        [1] bool = False
+        [2] tuple = ('from_mouse',)
+        [3] NoneType = None
+        [4] str = 'w'
+        [5] str = 's'
+        [6] str = 'r'
+        [7] str = 'q'
+        [8] str = 'e'
+        [9] str = 'a'
+        [10] str = 'd'
+        [11] str = 'f'
+        [12] str = 'z'
+        [13] str = 'x'
+      names=('state', 'keysym', 'range', 'n', 'str', 'int', 'select_row', 'lower', 'move_up', 'move_down', 'swap_with_last', 'subtract_last', 'add_last', 'handle_a_key', 'handle_d_key', 'handle_f_key', 'undo', 'redo', 'reset_a_d_record')
+      ----------------------------------------------------------------------
+     248            RESUME                   0
+    
+     249            LOAD_FAST_BORROW         1 (event)
+                    LOAD_ATTR                0 (state)
+                    LOAD_SMALL_INT           4
+                    BINARY_OP                1 (&)
+                    TO_BOOL
+                    POP_JUMP_IF_FALSE      119 (to L5)
+                    NOT_TAKEN
+    
+     250            LOAD_FAST_BORROW         1 (event)
+                    LOAD_ATTR                2 (keysym)
+                    LOAD_GLOBAL              5 (range + NULL)
+                    LOAD_SMALL_INT           1
+                    LOAD_FAST_BORROW         0 (self)
+                    LOAD_ATTR                6 (n)
+                    LOAD_SMALL_INT           1
+                    BINARY_OP                0 (+)
+                    CALL                     2
+                    GET_ITER
+                    LOAD_FAST_AND_CLEAR      2 (i)
+                    SWAP                     2
+            L1:     BUILD_LIST               0
+                    SWAP                     2
+            L2:     FOR_ITER                14 (to L3)
+                    STORE_FAST               2 (i)
+                    LOAD_GLOBAL              9 (str + NULL)
+                    LOAD_FAST_BORROW         2 (i)
+                    CALL                     1
+                    LIST_APPEND              2
+                    JUMP_BACKWARD           16 (to L2)
+            L3:     END_FOR
+                    POP_ITER
+            L4:     SWAP                     2
+                    STORE_FAST               2 (i)
+                    CONTAINS_OP              0 (in)
+                    POP_JUMP_IF_FALSE       50 (to L5)
+                    NOT_TAKEN
+    
+     251            LOAD_GLOBAL             11 (int + NULL)
+                    LOAD_FAST_BORROW         1 (event)
+                    LOAD_ATTR                2 (keysym)
+                    CALL                     1
+                    LOAD_SMALL_INT           1
+                    BINARY_OP               10 (-)
+                    STORE_FAST               3 (row)
+    
+     252            LOAD_FAST_BORROW         0 (self)
+                    LOAD_ATTR               13 (select_row + NULL|self)
+                    LOAD_FAST_BORROW         3 (row)
+                    LOAD_CONST               1 (False)
+                    LOAD_CONST               2 (('from_mouse',))
+                    CALL_KW                  2
+                    POP_TOP
+    
+     253            LOAD_CONST               3 (None)
+                    RETURN_VALUE
+    
+     255    L5:     LOAD_FAST_BORROW         1 (event)
+                    LOAD_ATTR                2 (keysym)
+                    LOAD_ATTR               15 (lower + NULL|self)
+                    CALL                     0
+                    STORE_FAST               4 (key)
+    
+     256            LOAD_FAST_BORROW         4 (key)
+                    LOAD_CONST               4 ('w')
+                    COMPARE_OP              88 (bool(==))
+                    POP_JUMP_IF_FALSE       19 (to L6)
+                    NOT_TAKEN
+    
+     257            LOAD_FAST_BORROW         0 (self)
+                    LOAD_ATTR               17 (move_up + NULL|self)
+                    CALL                     0
+                    POP_TOP
+                    LOAD_CONST               3 (None)
+                    RETURN_VALUE
+    
+     258    L6:     LOAD_FAST_BORROW         4 (key)
+                    LOAD_CONST               5 ('s')
+                    COMPARE_OP              88 (bool(==))
+                    POP_JUMP_IF_FALSE       19 (to L7)
+                    NOT_TAKEN
+    
+     259            LOAD_FAST_BORROW         0 (self)
+                    LOAD_ATTR               19 (move_down + NULL|self)
+                    CALL                     0
+                    POP_TOP
+                    LOAD_CONST               3 (None)
+                    RETURN_VALUE
+    
+     260    L7:     LOAD_FAST_BORROW         4 (key)
+                    LOAD_CONST               6 ('r')
+                    COMPARE_OP              88 (bool(==))
+                    POP_JUMP_IF_FALSE       19 (to L8)
+                    NOT_TAKEN
+    
+     261            LOAD_FAST_BORROW         0 (self)
+                    LOAD_ATTR               21 (swap_with_last + NULL|self)
+                    CALL                     0
+                    POP_TOP
+                    LOAD_CONST               3 (None)
+                    RETURN_VALUE
+    
+     262    L8:     LOAD_FAST_BORROW         4 (key)
+                    LOAD_CONST               7 ('q')
+                    COMPARE_OP              88 (bool(==))
+                    POP_JUMP_IF_FALSE       19 (to L9)
+                    NOT_TAKEN
+    
+     263            LOAD_FAST_BORROW         0 (self)
+                    LOAD_ATTR               23 (subtract_last + NULL|self)
+                    CALL                     0
+                    POP_TOP
+                    LOAD_CONST               3 (None)
+                    RETURN_VALUE
+    
+     264    L9:     LOAD_FAST_BORROW         4 (key)
+                    LOAD_CONST               8 ('e')
+                    COMPARE_OP              88 (bool(==))
+                    POP_JUMP_IF_FALSE       19 (to L10)
+                    NOT_TAKEN
+    
+     265            LOAD_FAST_BORROW         0 (self)
+                    LOAD_ATTR               25 (add_last + NULL|self)
+                    CALL                     0
+                    POP_TOP
+                    LOAD_CONST               3 (None)
+                    RETURN_VALUE
+    
+     266   L10:     LOAD_FAST_BORROW         4 (key)
+                    LOAD_CONST               9 ('a')
+                    COMPARE_OP              88 (bool(==))
+                    POP_JUMP_IF_FALSE       19 (to L11)
+                    NOT_TAKEN
+    
+     267            LOAD_FAST_BORROW         0 (self)
+                    LOAD_ATTR               27 (handle_a_key + NULL|self)
+                    CALL                     0
+                    POP_TOP
+                    LOAD_CONST               3 (None)
+                    RETURN_VALUE
+    
+     268   L11:     LOAD_FAST_BORROW         4 (key)
+                    LOAD_CONST              10 ('d')
+                    COMPARE_OP              88 (bool(==))
+                    POP_JUMP_IF_FALSE       19 (to L12)
+                    NOT_TAKEN
+    
+     269            LOAD_FAST_BORROW         0 (self)
+                    LOAD_ATTR               29 (handle_d_key + NULL|self)
+                    CALL                     0
+                    POP_TOP
+                    LOAD_CONST               3 (None)
+                    RETURN_VALUE
+    
+     270   L12:     LOAD_FAST_BORROW         4 (key)
+                    LOAD_CONST              11 ('f')
+                    COMPARE_OP              88 (bool(==))
+                    POP_JUMP_IF_FALSE       19 (to L13)
+                    NOT_TAKEN
+    
+     271            LOAD_FAST_BORROW         0 (self)
+                    LOAD_ATTR               31 (handle_f_key + NULL|self)
+                    CALL                     0
+                    POP_TOP
+                    LOAD_CONST               3 (None)
+                    RETURN_VALUE
+    
+     272   L13:     LOAD_FAST_BORROW         4 (key)
+                    LOAD_CONST              12 ('z')
+                    COMPARE_OP              88 (bool(==))
+                    POP_JUMP_IF_FALSE       19 (to L14)
+                    NOT_TAKEN
+    
+     273            LOAD_FAST_BORROW         0 (self)
+                    LOAD_ATTR               33 (undo + NULL|self)
+                    CALL                     0
+                    POP_TOP
+                    LOAD_CONST               3 (None)
+                    RETURN_VALUE
+    
+     274   L14:     LOAD_FAST_BORROW         4 (key)
+                    LOAD_CONST              13 ('x')
+                    COMPARE_OP              88 (bool(==))
+                    POP_JUMP_IF_FALSE       19 (to L15)
+                    NOT_TAKEN
+    
+     275            LOAD_FAST_BORROW         0 (self)
+                    LOAD_ATTR               35 (redo + NULL|self)
+                    CALL                     0
+                    POP_TOP
+                    LOAD_CONST               3 (None)
+                    RETURN_VALUE
+    
+     277   L15:     LOAD_FAST_BORROW         0 (self)
+                    LOAD_ATTR               37 (reset_a_d_record + NULL|self)
+                    CALL                     0
+                    POP_TOP
+                    LOAD_CONST               3 (None)
+                    RETURN_VALUE
+    
+      --   L16:     SWAP                     2
+                    POP_TOP
+    
+     250            SWAP                     2
+                    STORE_FAST               2 (i)
+                    RERAISE                  0
+    ExceptionTable:
+      L1 to L4 -> L16 [3]
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.move_up
+      file='matrix2.py'
+      args=('self',) posonly=0 kwonly=0
+      varnames=('self',)
+      cellvars=() freevars=()
+      stacksize=5 flags=0x8000003
+      consts:
+        [0] NoneType = None
+      names=('current_row', 'save_state', 'swap_rows', 'reset_a_d_record', 'refresh_display', 'check_win')
+      ----------------------------------------------------------------------
+    279           RESUME                   0
+    
+    280           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  POP_JUMP_IF_NONE        18 (to L1)
+                  NOT_TAKEN
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  LOAD_SMALL_INT           0
+                  COMPARE_OP              88 (bool(==))
+                  POP_JUMP_IF_FALSE        3 (to L2)
+                  NOT_TAKEN
+    
+    281   L1:     LOAD_CONST               0 (None)
+                  RETURN_VALUE
+    
+    282   L2:     LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                3 (save_state + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    283           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                5 (swap_rows + NULL|self)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  LOAD_SMALL_INT           1
+                  BINARY_OP               10 (-)
+                  CALL                     2
+                  POP_TOP
+    
+    284           LOAD_FAST_BORROW         0 (self)
+                  COPY                     1
+                  LOAD_ATTR                0 (current_row)
+                  LOAD_SMALL_INT           1
+                  BINARY_OP               23 (-=)
+                  SWAP                     2
+                  STORE_ATTR               0 (current_row)
+    
+    285           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                7 (reset_a_d_record + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    286           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                9 (refresh_display + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    287           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               11 (check_win + NULL|self)
+                  CALL                     0
+                  POP_TOP
+                  LOAD_CONST               0 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.move_down
+      file='matrix2.py'
+      args=('self',) posonly=0 kwonly=0
+      varnames=('self',)
+      cellvars=() freevars=()
+      stacksize=5 flags=0x8000003
+      consts:
+        [0] NoneType = None
+      names=('current_row', 'n', 'save_state', 'swap_rows', 'reset_a_d_record', 'refresh_display', 'check_win')
+      ----------------------------------------------------------------------
+    289           RESUME                   0
+    
+    290           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  POP_JUMP_IF_NONE        35 (to L1)
+                  NOT_TAKEN
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                2 (n)
+                  LOAD_SMALL_INT           1
+                  BINARY_OP               10 (-)
+                  COMPARE_OP              88 (bool(==))
+                  POP_JUMP_IF_FALSE        3 (to L2)
+                  NOT_TAKEN
+    
+    291   L1:     LOAD_CONST               0 (None)
+                  RETURN_VALUE
+    
+    292   L2:     LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                5 (save_state + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    293           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                7 (swap_rows + NULL|self)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  LOAD_SMALL_INT           1
+                  BINARY_OP                0 (+)
+                  CALL                     2
+                  POP_TOP
+    
+    294           LOAD_FAST_BORROW         0 (self)
+                  COPY                     1
+                  LOAD_ATTR                0 (current_row)
+                  LOAD_SMALL_INT           1
+                  BINARY_OP               13 (+=)
+                  SWAP                     2
+                  STORE_ATTR               0 (current_row)
+    
+    295           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                9 (reset_a_d_record + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    296           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               11 (refresh_display + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    297           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               13 (check_win + NULL|self)
+                  CALL                     0
+                  POP_TOP
+                  LOAD_CONST               0 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.swap_with_last
+      file='matrix2.py'
+      args=('self',) posonly=0 kwonly=0
+      varnames=('self', 'new_cur', 'new_last')
+      cellvars=() freevars=()
+      stacksize=4 flags=0x8000003
+      consts:
+        [0] NoneType = None
+      names=('current_row', 'last_row', 'save_state', 'swap_rows', 'reset_a_d_record', 'refresh_display', 'check_win')
+      ----------------------------------------------------------------------
+    299           RESUME                   0
+    
+    300           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  POP_JUMP_IF_NONE        42 (to L1)
+                  NOT_TAKEN
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                2 (last_row)
+                  POP_JUMP_IF_NONE        28 (to L1)
+                  NOT_TAKEN
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                2 (last_row)
+                  COMPARE_OP              88 (bool(==))
+                  POP_JUMP_IF_FALSE        3 (to L2)
+                  NOT_TAKEN
+    
+    301   L1:     LOAD_CONST               0 (None)
+                  RETURN_VALUE
+    
+    302   L2:     LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                5 (save_state + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    303           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                7 (swap_rows + NULL|self)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                2 (last_row)
+                  CALL                     2
+                  POP_TOP
+    
+    304           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                2 (last_row)
+                  STORE_FAST               1 (new_cur)
+    
+    305           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  STORE_FAST               2 (new_last)
+    
+    306           LOAD_FAST_BORROW_LOAD_FAST_BORROW 18 (new_cur, new_last)
+                  SWAP                     2
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR               0 (current_row)
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR               1 (last_row)
+    
+    307           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                9 (reset_a_d_record + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    308           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               11 (refresh_display + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    309           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               13 (check_win + NULL|self)
+                  CALL                     0
+                  POP_TOP
+                  LOAD_CONST               0 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.subtract_last
+      file='matrix2.py'
+      args=('self',) posonly=0 kwonly=0
+      varnames=('self',)
+      cellvars=() freevars=()
+      stacksize=4 flags=0x8000003
+      consts:
+        [0] NoneType = None
+      names=('current_row', 'last_row', 'save_state', 'row_sub', 'reset_a_d_record', 'refresh_display', 'check_win')
+      ----------------------------------------------------------------------
+    311           RESUME                   0
+    
+    312           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  POP_JUMP_IF_NONE        15 (to L1)
+                  NOT_TAKEN
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                2 (last_row)
+                  POP_JUMP_IF_NOT_NONE     3 (to L2)
+                  NOT_TAKEN
+    
+    313   L1:     LOAD_CONST               0 (None)
+                  RETURN_VALUE
+    
+    314   L2:     LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                5 (save_state + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    315           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                7 (row_sub + NULL|self)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                2 (last_row)
+                  CALL                     2
+                  POP_TOP
+    
+    316           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                9 (reset_a_d_record + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    317           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               11 (refresh_display + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    318           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               13 (check_win + NULL|self)
+                  CALL                     0
+                  POP_TOP
+                  LOAD_CONST               0 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.add_last
+      file='matrix2.py'
+      args=('self',) posonly=0 kwonly=0
+      varnames=('self',)
+      cellvars=() freevars=()
+      stacksize=4 flags=0x8000003
+      consts:
+        [0] NoneType = None
+      names=('current_row', 'last_row', 'save_state', 'row_add', 'reset_a_d_record', 'refresh_display', 'check_win')
+      ----------------------------------------------------------------------
+    320           RESUME                   0
+    
+    321           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  POP_JUMP_IF_NONE        15 (to L1)
+                  NOT_TAKEN
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                2 (last_row)
+                  POP_JUMP_IF_NOT_NONE     3 (to L2)
+                  NOT_TAKEN
+    
+    322   L1:     LOAD_CONST               0 (None)
+                  RETURN_VALUE
+    
+    323   L2:     LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                5 (save_state + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    324           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                7 (row_add + NULL|self)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_row)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                2 (last_row)
+                  CALL                     2
+                  POP_TOP
+    
+    325           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                9 (reset_a_d_record + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    326           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               11 (refresh_display + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    327           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               13 (check_win + NULL|self)
+                  CALL                     0
+                  POP_TOP
+                  LOAD_CONST               0 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.select_row
+      file='matrix2.py'
+      args=('self', 'row_idx', 'from_mouse') posonly=0 kwonly=0
+      varnames=('self', 'row_idx', 'from_mouse')
+      cellvars=() freevars=()
+      stacksize=2 flags=0x8000003
+      consts:
+        [0] int = 0
+        [1] NoneType = None
+      names=('n', 'current_row', 'reset_a_d_record', 'last_row', 'refresh_display')
+      ----------------------------------------------------------------------
+    329           RESUME                   0
+    
+    330           LOAD_FAST_BORROW         1 (row_idx)
+                  LOAD_SMALL_INT           0
+                  COMPARE_OP              18 (bool(<))
+                  POP_JUMP_IF_TRUE        17 (to L1)
+                  NOT_TAKEN
+                  LOAD_FAST_BORROW_LOAD_FAST_BORROW 16 (row_idx, self)
+                  LOAD_ATTR                0 (n)
+                  COMPARE_OP             188 (bool(>=))
+                  POP_JUMP_IF_FALSE        3 (to L2)
+                  NOT_TAKEN
+    
+    331   L1:     LOAD_CONST               1 (None)
+                  RETURN_VALUE
+    
+    332   L2:     LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                2 (current_row)
+                  POP_JUMP_IF_NONE        57 (to L3)
+                  NOT_TAKEN
+                  LOAD_FAST_BORROW_LOAD_FAST_BORROW 16 (row_idx, self)
+                  LOAD_ATTR                2 (current_row)
+                  COMPARE_OP             119 (bool(!=))
+                  POP_JUMP_IF_FALSE       41 (to L3)
+                  NOT_TAKEN
+    
+    333           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                5 (reset_a_d_record + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    334           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                2 (current_row)
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR               3 (last_row)
+    
+    335           LOAD_FAST_BORROW_LOAD_FAST_BORROW 16 (row_idx, self)
+                  STORE_ATTR               1 (current_row)
+                  JUMP_FORWARD            20 (to L4)
+    
+    336   L3:     LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                2 (current_row)
+                  POP_JUMP_IF_NOT_NONE     7 (to L4)
+                  NOT_TAKEN
+    
+    337           LOAD_FAST_BORROW_LOAD_FAST_BORROW 16 (row_idx, self)
+                  STORE_ATTR               1 (current_row)
+    
+    338   L4:     LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                9 (refresh_display + NULL|self)
+                  CALL                     0
+                  POP_TOP
+                  LOAD_CONST               1 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.display_matrix
+      file='matrix2.py'
+      args=('self', 'parent', 'matrix', 'current_row', 'last_row', 'is_target') posonly=0 kwonly=0
+      varnames=('self', 'parent', 'matrix', 'current_row', 'last_row', 'is_target', 'cell_width', 'cell_height', 'font_size', 'i', 'j', 'val', 'text', 'label')
+      cellvars=('self',) freevars=()
+      stacksize=14 flags=0xc000003
+      consts:
+        [0] str = '动态缩放单元格大小以适应高阶矩阵'
+        [1] str = '/'
+        [2] str = 'solid'
+        [3] str = 'Arial'
+        [4] str = 'white'
+        [5] str = 'black'
+        [6] tuple = ('text', 'width', 'height', 'borderwidth', 'relief', 'font', 'bg', 'fg')
+        [7] tuple = ('row', 'column', 'padx', 'pady')
+        [8] str = '<Button-1>'
+        [9] <code LinearAlgebraGame.display_matrix.<locals>.<lambda>>
+        [10] NoneType = None
+        [11] str = 'lightgreen'
+        [12] tuple = ('bg',)
+        [13] str = 'lightyellow'
+      names=('max', 'n', 'range', 'denominator', 'numerator', 'tk', 'Label', 'grid', 'bind', 'config')
+      ----------------------------------------------------------------------
+      --            MAKE_CELL                0 (self)
+    
+     341            RESUME                   0
+    
+     344            LOAD_GLOBAL              1 (max + NULL)
+                    LOAD_SMALL_INT           3
+                    LOAD_SMALL_INT           8
+                    LOAD_DEREF               0 (self)
+                    LOAD_ATTR                2 (n)
+                    LOAD_SMALL_INT           3
+                    BINARY_OP                2 (//)
+                    BINARY_OP               10 (-)
+                    CALL                     2
+                    STORE_FAST               6 (cell_width)
+    
+     345            LOAD_SMALL_INT           1
+                    STORE_FAST               7 (cell_height)
+    
+     346            LOAD_GLOBAL              1 (max + NULL)
+                    LOAD_SMALL_INT           9
+                    LOAD_SMALL_INT          12
+                    LOAD_DEREF               0 (self)
+                    LOAD_ATTR                2 (n)
+                    LOAD_SMALL_INT           5
+                    BINARY_OP                2 (//)
+                    BINARY_OP               10 (-)
+                    CALL                     2
+                    STORE_FAST               8 (font_size)
+    
+     347            LOAD_GLOBAL              5 (range + NULL)
+                    LOAD_DEREF               0 (self)
+                    LOAD_ATTR                2 (n)
+                    CALL                     1
+                    GET_ITER
+            L1:     FOR_ITER               252 (to L10)
+                    STORE_FAST               9 (i)
+    
+     348            LOAD_GLOBAL              5 (range + NULL)
+                    LOAD_DEREF               0 (self)
+                    LOAD_ATTR                2 (n)
+                    CALL                     1
+                    GET_ITER
+            L2:     FOR_ITER               224 (to L9)
+                    STORE_FAST              10 (j)
+    
+     349            LOAD_FAST_BORROW_LOAD_FAST_BORROW 41 (matrix, i)
+                    BINARY_OP               26 ([])
+                    LOAD_FAST_BORROW        10 (j)
+                    BINARY_OP               26 ([])
+                    STORE_FAST              11 (val)
+    
+     350            LOAD_FAST_BORROW        11 (val)
+                    LOAD_ATTR                6 (denominator)
+                    LOAD_SMALL_INT           1
+                    COMPARE_OP              88 (bool(==))
+                    POP_JUMP_IF_FALSE       15 (to L3)
+                    NOT_TAKEN
+    
+     351            LOAD_FAST_BORROW        11 (val)
+                    LOAD_ATTR                8 (numerator)
+                    FORMAT_SIMPLE
+                    STORE_FAST              12 (text)
+                    JUMP_FORWARD            27 (to L4)
+    
+     353    L3:     LOAD_FAST_BORROW        11 (val)
+                    LOAD_ATTR                8 (numerator)
+                    FORMAT_SIMPLE
+                    LOAD_CONST               1 ('/')
+                    LOAD_FAST_BORROW        11 (val)
+                    LOAD_ATTR                6 (denominator)
+                    FORMAT_SIMPLE
+                    BUILD_STRING             3
+                    STORE_FAST              12 (text)
+    
+     354    L4:     LOAD_GLOBAL             10 (tk)
+                    LOAD_ATTR               12 (Label)
+                    PUSH_NULL
+                    LOAD_FAST_BORROW_LOAD_FAST_BORROW 28 (parent, text)
+                    LOAD_FAST_BORROW_LOAD_FAST_BORROW 103 (cell_width, cell_height)
+    
+     355            LOAD_SMALL_INT           1
+                    LOAD_CONST               2 ('solid')
+                    LOAD_CONST               3 ('Arial')
+                    LOAD_FAST_BORROW         8 (font_size)
+                    BUILD_TUPLE              2
+    
+     356            LOAD_CONST               4 ('white')
+                    LOAD_CONST               5 ('black')
+    
+     354            LOAD_CONST               6 (('text', 'width', 'height', 'borderwidth', 'relief', 'font', 'bg', 'fg'))
+                    CALL_KW                  9
+                    STORE_FAST              13 (label)
+    
+     357            LOAD_FAST_BORROW        13 (label)
+                    LOAD_ATTR               15 (grid + NULL|self)
+                    LOAD_FAST_BORROW_LOAD_FAST_BORROW 154 (i, j)
+                    LOAD_SMALL_INT           1
+                    LOAD_SMALL_INT           1
+                    LOAD_CONST               7 (('row', 'column', 'padx', 'pady'))
+                    CALL_KW                  4
+                    POP_TOP
+    
+     358            LOAD_FAST_BORROW         5 (is_target)
+                    TO_BOOL
+                    POP_JUMP_IF_FALSE        3 (to L5)
+                    NOT_TAKEN
+                    JUMP_BACKWARD          137 (to L2)
+    
+     359    L5:     LOAD_FAST_BORROW        13 (label)
+                    LOAD_ATTR               17 (bind + NULL|self)
+                    LOAD_CONST               8 ('<Button-1>')
+                    LOAD_FAST_BORROW         9 (i)
+                    BUILD_TUPLE              1
+                    LOAD_FAST_BORROW         0 (self)
+                    BUILD_TUPLE              1
+                    LOAD_CONST               9 (<code object <lambda> at 0x000001A019F7A530, file "matrix2.py", line 359>)
+                    MAKE_FUNCTION
+                    SET_FUNCTION_ATTRIBUTE   8 (closure)
+                    SET_FUNCTION_ATTRIBUTE   1 (defaults)
+                    CALL                     2
+                    POP_TOP
+    
+     360            LOAD_FAST_BORROW         3 (current_row)
+                    POP_JUMP_IF_NONE        27 (to L6)
+                    NOT_TAKEN
+                    LOAD_FAST_BORROW_LOAD_FAST_BORROW 147 (i, current_row)
+                    COMPARE_OP              88 (bool(==))
+                    POP_JUMP_IF_FALSE       21 (to L6)
+                    NOT_TAKEN
+    
+     361            LOAD_FAST_BORROW        13 (label)
+                    LOAD_ATTR               19 (config + NULL|self)
+                    LOAD_CONST              11 ('lightgreen')
+                    LOAD_CONST              12 (('bg',))
+                    CALL_KW                  1
+                    POP_TOP
+                    JUMP_BACKWARD          192 (to L2)
+    
+     362    L6:     LOAD_FAST_BORROW         4 (last_row)
+                    POP_JUMP_IF_NOT_NONE     3 (to L7)
+                    NOT_TAKEN
+                    JUMP_BACKWARD          198 (to L2)
+            L7:     LOAD_FAST_BORROW_LOAD_FAST_BORROW 148 (i, last_row)
+                    COMPARE_OP              88 (bool(==))
+                    POP_JUMP_IF_TRUE         3 (to L8)
+                    NOT_TAKEN
+                    JUMP_BACKWARD          206 (to L2)
+    
+     363    L8:     LOAD_FAST_BORROW        13 (label)
+                    LOAD_ATTR               19 (config + NULL|self)
+                    LOAD_CONST              13 ('lightyellow')
+                    LOAD_CONST              12 (('bg',))
+                    CALL_KW                  1
+                    POP_TOP
+                    JUMP_BACKWARD          226 (to L2)
+    
+     348    L9:     END_FOR
+                    POP_ITER
+                    JUMP_BACKWARD          254 (to L1)
+    
+     347   L10:     END_FOR
+                    POP_ITER
+                    LOAD_CONST              10 (None)
+                    RETURN_VALUE
+
+      ==============================================================================
+      CODE OBJECT: LinearAlgebraGame.display_matrix.<locals>.<lambda>
+        file='matrix2.py'
+        args=('e', 'row') posonly=0 kwonly=0
+        varnames=('e', 'row')
+        cellvars=() freevars=('self',)
+        stacksize=5 flags=0x13
+        consts:
+          [0] bool = True
+          [1] tuple = ('from_mouse',)
+        names=('select_row',)
+        ----------------------------------------------------------------------
+        --           COPY_FREE_VARS           1
+      
+       359           RESUME                   0
+                     LOAD_DEREF               2 (self)
+                     LOAD_ATTR                1 (select_row + NULL|self)
+                     LOAD_FAST_BORROW         1 (row)
+                     LOAD_CONST               0 (True)
+                     LOAD_CONST               1 (('from_mouse',))
+                     CALL_KW                  2
+                     RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.refresh_display
+      file='matrix2.py'
+      args=('self',) posonly=0 kwonly=0
+      varnames=('self', 'widget')
+      cellvars=() freevars=()
+      stacksize=8 flags=0x8000003
+      consts:
+        [0] bool = True
+        [1] tuple = ('is_target',)
+        [2] bool = False
+        [3] tuple = ('current_row', 'last_row', 'is_target')
+        [4] NoneType = None
+      names=('current_matrix_display', 'winfo_children', 'destroy', 'target_matrix_display', 'display_matrix', 'target_matrix', 'matrix', 'current_row', 'last_row')
+      ----------------------------------------------------------------------
+    365           RESUME                   0
+    
+    366           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_matrix_display)
+                  LOAD_ATTR                3 (winfo_children + NULL|self)
+                  CALL                     0
+                  GET_ITER
+          L1:     FOR_ITER                19 (to L2)
+                  STORE_FAST               1 (widget)
+    
+    367           LOAD_FAST_BORROW         1 (widget)
+                  LOAD_ATTR                5 (destroy + NULL|self)
+                  CALL                     0
+                  POP_TOP
+                  JUMP_BACKWARD           21 (to L1)
+    
+    366   L2:     END_FOR
+                  POP_ITER
+    
+    368           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                6 (target_matrix_display)
+                  LOAD_ATTR                3 (winfo_children + NULL|self)
+                  CALL                     0
+                  GET_ITER
+          L3:     FOR_ITER                19 (to L4)
+                  STORE_FAST               1 (widget)
+    
+    369           LOAD_FAST_BORROW         1 (widget)
+                  LOAD_ATTR                5 (destroy + NULL|self)
+                  CALL                     0
+                  POP_TOP
+                  JUMP_BACKWARD           21 (to L3)
+    
+    368   L4:     END_FOR
+                  POP_ITER
+    
+    371           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                9 (display_matrix + NULL|self)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                6 (target_matrix_display)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               10 (target_matrix)
+                  LOAD_CONST               0 (True)
+                  LOAD_CONST               1 (('is_target',))
+                  CALL_KW                  3
+                  POP_TOP
+    
+    372           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                9 (display_matrix + NULL|self)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (current_matrix_display)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               12 (matrix)
+    
+    373           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               14 (current_row)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               16 (last_row)
+                  LOAD_CONST               2 (False)
+    
+    372           LOAD_CONST               3 (('current_row', 'last_row', 'is_target'))
+                  CALL_KW                  5
+                  POP_TOP
+                  LOAD_CONST               4 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.back_to_main
+      file='matrix2.py'
+      args=('self',) posonly=0 kwonly=0
+      varnames=('self',)
+      cellvars=() freevars=()
+      stacksize=2 flags=0x8000003
+      consts:
+        [0] NoneType = None
+      names=('master', 'destroy')
+      ----------------------------------------------------------------------
+    376           RESUME                   0
+    
+    377           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (master)
+                  LOAD_ATTR                3 (destroy + NULL|self)
+                  CALL                     0
+                  POP_TOP
+                  LOAD_CONST               0 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: LinearAlgebraGame.open_help
+      file='matrix2.py'
+      args=('self',) posonly=0 kwonly=0
+      varnames=('self', 'help_win', 'text', 'instructions')
+      cellvars=() freevars=()
+      stacksize=8 flags=0x8000003
+      consts:
+        [0] str = '操作说明'
+        [1] str = '450x550'
+        [2] str = 'white'
+        [3] tuple = ('bg',)
+        [4] str = 'black'
+        [5] str = 'word'
+        [6] tuple = ('bg', 'fg', 'wrap', 'font')
+        [7] str = 'both'
+        [8] bool = True
+        [9] tuple = ('fill', 'expand', 'padx', 'pady')
+        [10] str = '\n【游戏目标】\n通过行变换将右侧的单位矩阵变为左侧的目标矩阵（随机生成的可逆矩阵）。\n\n【界面布局】\n• 左侧：目标矩阵（可独立重置）\n• 右侧：当前矩阵（可独立重置为单位矩阵）\n• 矩阵阶数由外部控制（每通关一次增加一阶）。\n\n【选择行】（当前矩阵）\n• 鼠标单击某行 → 选中（绿色）\n• Ctrl + 数字键（1~当前阶数）→ 选中对应行\n\n【行操作】（需先选中当前行）\n• w / s   : 与上一行/下一行交换\n• r       : 当前行与上一次选中的行交换\n• q       : 当前行减去上一次选中的行\n• e       : 当前行加上上一次选中的行\n• a       : 当前行除以 2，连续按则先撤销上次除操作，再除以 3,4,5...\n• d       : 当前行乘以 2，连续按则先撤销上次乘操作，再乘以 3,4,5...\n• f       : 当前行取负（乘以 -1）\n\n【撤销/恢复】\n• z       : 撤销上一步\n• x       : 恢复（重做）\n\n【重置功能】\n• 每个矩阵左上角都有 ↺ 按钮，分别重置对应矩阵（目标矩阵重新随机生成，当前矩阵恢复为单位矩阵）。\n\n【提示】\n• 上一次选中的行显示为黄色，当前行绿色。\n• 右上角“?”按钮可随时查看此说明。\n• 右下角“返回主界面”按钮可随时退出。\n        '
+        [11] str = '1.0'
+        [12] str = 'disabled'
+        [13] tuple = ('state',)
+        [14] NoneType = None
+        [15] tuple = ('Arial', 10)
+      names=('Toplevel', 'master', 'title', 'geometry', 'configure', 'tk', 'Text', 'pack', 'insert', 'config')
+      ----------------------------------------------------------------------
+    380           RESUME                   0
+    
+    381           LOAD_GLOBAL              1 (Toplevel + NULL)
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                2 (master)
+                  CALL                     1
+                  STORE_FAST               1 (help_win)
+    
+    382           LOAD_FAST_BORROW         1 (help_win)
+                  LOAD_ATTR                5 (title + NULL|self)
+                  LOAD_CONST               0 ('操作说明')
+                  CALL                     1
+                  POP_TOP
+    
+    383           LOAD_FAST_BORROW         1 (help_win)
+                  LOAD_ATTR                7 (geometry + NULL|self)
+                  LOAD_CONST               1 ('450x550')
+                  CALL                     1
+                  POP_TOP
+    
+    384           LOAD_FAST_BORROW         1 (help_win)
+                  LOAD_ATTR                9 (configure + NULL|self)
+                  LOAD_CONST               2 ('white')
+                  LOAD_CONST               3 (('bg',))
+                  CALL_KW                  1
+                  POP_TOP
+    
+    387           LOAD_GLOBAL             10 (tk)
+                  LOAD_ATTR               12 (Text)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         1 (help_win)
+                  LOAD_CONST               2 ('white')
+                  LOAD_CONST               4 ('black')
+                  LOAD_CONST               5 ('word')
+                  LOAD_CONST              15 (('Arial', 10))
+                  LOAD_CONST               6 (('bg', 'fg', 'wrap', 'font'))
+                  CALL_KW                  5
+                  STORE_FAST               2 (text)
+    
+    388           LOAD_FAST_BORROW         2 (text)
+                  LOAD_ATTR               15 (pack + NULL|self)
+                  LOAD_CONST               7 ('both')
+                  LOAD_CONST               8 (True)
+                  LOAD_SMALL_INT          10
+                  LOAD_SMALL_INT          10
+                  LOAD_CONST               9 (('fill', 'expand', 'padx', 'pady'))
+                  CALL_KW                  4
+                  POP_TOP
+    
+    389           LOAD_CONST              10 ('\n【游戏目标】\n通过行变换将右侧的单位矩阵变为左侧的目标矩阵（随机生成的可逆矩阵）。\n\n【界面布局】\n• 左侧：目标矩阵（可独立重置）\n• 右侧：当前矩阵（可独立重置为单位矩阵）\n• 矩阵阶数由外部控制（每通关一次增加一阶）。\n\n【选择行】（当前矩阵）\n• 鼠标单击某行 → 选中（绿色）\n• Ctrl + 数字键（1~当前阶数）→ 选中对应行\n\n【行操作】（需先选中当前行）\n• w / s   : 与上一行/下一行交换\n• r       : 当前行与上一次选中的行交换\n• q       : 当前行减去上一次选中的行\n• e       : 当前行加上上一次选中的行\n• a       : 当前行除以 2，连续按则先撤销上次除操作，再除以 3,4,5...\n• d       : 当前行乘以 2，连续按则先撤销上次乘操作，再乘以 3,4,5...\n• f       : 当前行取负（乘以 -1）\n\n【撤销/恢复】\n• z       : 撤销上一步\n• x       : 恢复（重做）\n\n【重置功能】\n• 每个矩阵左上角都有 ↺ 按钮，分别重置对应矩阵（目标矩阵重新随机生成，当前矩阵恢复为单位矩阵）。\n\n【提示】\n• 上一次选中的行显示为黄色，当前行绿色。\n• 右上角“?”按钮可随时查看此说明。\n• 右下角“返回主界面”按钮可随时退出。\n        ')
+                  STORE_FAST               3 (instructions)
+    
+    423           LOAD_FAST_BORROW         2 (text)
+                  LOAD_ATTR               17 (insert + NULL|self)
+                  LOAD_CONST              11 ('1.0')
+                  LOAD_FAST_BORROW         3 (instructions)
+                  CALL                     2
+                  POP_TOP
+    
+    424           LOAD_FAST_BORROW         2 (text)
+                  LOAD_ATTR               19 (config + NULL|self)
+                  LOAD_CONST              12 ('disabled')
+                  LOAD_CONST              13 (('state',))
+                  CALL_KW                  1
+                  POP_TOP
+                  LOAD_CONST              14 (None)
+                  RETURN_VALUE

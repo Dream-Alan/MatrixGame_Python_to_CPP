@@ -1,0 +1,28 @@
+# 编译中间产物（只保留编译好的游戏本体，方便直接下载运行）
+cpp/build/*
+!cpp/build/LinearAlgebraGame.exe
+*.o
+
+# 运行时生成的状态文件
+game_progress.json
+saved_matrices.json
+
+# 打包用的压缩包
+*.zip
+
+# 调试时临时截的屏幕截图
+cpp/屏幕截图*.png
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 精简版是另一个独立仓库（见 README 第八节）
+精简版/
+
+# 编辑器 / 系统垃圾
+*.bak
+*.swp
+*~
+Thumbs.db
+desktop.ini

@@ -1,0 +1,2065 @@
+
+==============================================================================
+CODE OBJECT: <module>
+  file='main.py'
+  args=() posonly=0 kwonly=0
+  varnames=()
+  cellvars=() freevars=()
+  stacksize=4 flags=0x0
+  consts:
+    [0] int = 0
+    [1] NoneType = None
+    [2] tuple = ('messagebox', 'Toplevel')
+    [3] <code GameLauncher>
+    [4] str = 'GameLauncher'
+    [5] str = '__main__'
+  names=('tkinter', 'tk', 'messagebox', 'Toplevel', 'os', 'json', 'sys', 'matrix1', 'matrix2', 'matrix3', 'GameLauncher', '__name__', 'Tk', 'root', 'app', 'mainloop')
+  ----------------------------------------------------------------------
+  0           RESUME                   0
+
+ 10           LOAD_SMALL_INT           0
+              LOAD_CONST               1 (None)
+              IMPORT_NAME              0 (tkinter)
+              STORE_NAME               1 (tk)
+
+ 11           LOAD_SMALL_INT           0
+              LOAD_CONST               2 (('messagebox', 'Toplevel'))
+              IMPORT_NAME              0 (tkinter)
+              IMPORT_FROM              2 (messagebox)
+              STORE_NAME               2 (messagebox)
+              IMPORT_FROM              3 (Toplevel)
+              STORE_NAME               3 (Toplevel)
+              POP_TOP
+
+ 12           LOAD_SMALL_INT           0
+              LOAD_CONST               1 (None)
+              IMPORT_NAME              4 (os)
+              STORE_NAME               4 (os)
+
+ 13           LOAD_SMALL_INT           0
+              LOAD_CONST               1 (None)
+              IMPORT_NAME              5 (json)
+              STORE_NAME               5 (json)
+
+ 14           LOAD_SMALL_INT           0
+              LOAD_CONST               1 (None)
+              IMPORT_NAME              6 (sys)
+              STORE_NAME               6 (sys)
+
+ 17           LOAD_SMALL_INT           0
+              LOAD_CONST               1 (None)
+              IMPORT_NAME              7 (matrix1)
+              STORE_NAME               7 (matrix1)
+
+ 18           LOAD_SMALL_INT           0
+              LOAD_CONST               1 (None)
+              IMPORT_NAME              8 (matrix2)
+              STORE_NAME               8 (matrix2)
+
+ 19           LOAD_SMALL_INT           0
+              LOAD_CONST               1 (None)
+              IMPORT_NAME              9 (matrix3)
+              STORE_NAME               9 (matrix3)
+
+ 22           LOAD_BUILD_CLASS
+              PUSH_NULL
+              LOAD_CONST               3 (<code object GameLauncher at 0x0000021A109D8EA0, file "main.py", line 22>)
+              MAKE_FUNCTION
+              LOAD_CONST               4 ('GameLauncher')
+              CALL                     2
+              STORE_NAME              10 (GameLauncher)
+
+269           LOAD_NAME               11 (__name__)
+              LOAD_CONST               5 ('__main__')
+              COMPARE_OP              88 (bool(==))
+              POP_JUMP_IF_FALSE       44 (to L1)
+              NOT_TAKEN
+
+270           LOAD_NAME                1 (tk)
+              LOAD_ATTR               24 (Tk)
+              PUSH_NULL
+              CALL                     0
+              STORE_NAME              13 (root)
+
+271           LOAD_NAME               10 (GameLauncher)
+              PUSH_NULL
+              LOAD_NAME               13 (root)
+              CALL                     1
+              STORE_NAME              14 (app)
+
+272           LOAD_NAME               13 (root)
+              LOAD_ATTR               31 (mainloop + NULL|self)
+              CALL                     0
+              POP_TOP
+              LOAD_CONST               1 (None)
+              RETURN_VALUE
+
+269   L1:     LOAD_CONST               1 (None)
+              RETURN_VALUE
+
+  ==============================================================================
+  CODE OBJECT: GameLauncher
+    file='main.py'
+    args=() posonly=0 kwonly=0
+    varnames=()
+    cellvars=('__classdict__',) freevars=()
+    stacksize=2 flags=0x0
+    consts:
+      [0] str = 'GameLauncher'
+      [1] <code GameLauncher.__init__>
+      [2] <code GameLauncher.get_save_path>
+      [3] <code GameLauncher.load_progress>
+      [4] <code GameLauncher.save_progress>
+      [5] <code GameLauncher.update_mode1_progress>
+      [6] <code GameLauncher.update_mode2_progress>
+      [7] <code GameLauncher.reset_mode1_progress>
+      [8] <code GameLauncher.reset_mode2_progress>
+      [9] <code GameLauncher.reset_progress>
+      [10] NoneType = None
+      [11] <code GameLauncher.start_mode1>
+      [12] <code GameLauncher.start_mode2>
+      [13] <code GameLauncher.start_mode3>
+      [14] <code GameLauncher.on_game_close>
+      [15] tuple = ('btn_mode1', 'btn_mode2', 'btn_mode3', 'btn_reset', 'master', 'mode1_frame', 'mode2_frame', 'mode3_frame', 'modes_frame', 'progress', 'reset_mode1_btn', 'reset_mode2_btn')
+      [16] tuple = (None,)
+    names=('__name__', '__module__', '__qualname__', '__firstlineno__', '__init__', 'get_save_path', 'load_progress', 'save_progress', 'update_mode1_progress', 'update_mode2_progress', 'reset_mode1_progress', 'reset_mode2_progress', 'reset_progress', 'start_mode1', 'start_mode2', 'start_mode3', 'on_game_close', '__static_attributes__', '__classdictcell__')
+    ----------------------------------------------------------------------
+    --           MAKE_CELL                0 (__classdict__)
+  
+    22           RESUME                   0
+                 LOAD_NAME                0 (__name__)
+                 STORE_NAME               1 (__module__)
+                 LOAD_CONST               0 ('GameLauncher')
+                 STORE_NAME               2 (__qualname__)
+                 LOAD_SMALL_INT          22
+                 STORE_NAME               3 (__firstlineno__)
+                 LOAD_LOCALS
+                 STORE_DEREF              0 (__classdict__)
+  
+    23           LOAD_CONST               1 (<code object __init__ at 0x0000021A10B096D0, file "main.py", line 23>)
+                 MAKE_FUNCTION
+                 STORE_NAME               4 (__init__)
+  
+    88           LOAD_CONST               2 (<code object get_save_path at 0x0000021A10A50B20, file "main.py", line 88>)
+                 MAKE_FUNCTION
+                 STORE_NAME               5 (get_save_path)
+  
+   109           LOAD_CONST               3 (<code object load_progress at 0x0000021A10AE96B0, file "main.py", line 109>)
+                 MAKE_FUNCTION
+                 STORE_NAME               6 (load_progress)
+  
+   123           LOAD_CONST               4 (<code object save_progress at 0x0000021A108C23D0, file "main.py", line 123>)
+                 MAKE_FUNCTION
+                 STORE_NAME               7 (save_progress)
+  
+   132           LOAD_CONST               5 (<code object update_mode1_progress at 0x0000021A1084D990, file "main.py", line 132>)
+                 MAKE_FUNCTION
+                 STORE_NAME               8 (update_mode1_progress)
+  
+   141           LOAD_CONST               6 (<code object update_mode2_progress at 0x0000021A108C2970, file "main.py", line 141>)
+                 MAKE_FUNCTION
+                 STORE_NAME               9 (update_mode2_progress)
+  
+   151           LOAD_CONST               7 (<code object reset_mode1_progress at 0x0000021A1089E4F0, file "main.py", line 151>)
+                 MAKE_FUNCTION
+                 STORE_NAME              10 (reset_mode1_progress)
+  
+   159           LOAD_CONST               8 (<code object reset_mode2_progress at 0x0000021A1089E330, file "main.py", line 159>)
+                 MAKE_FUNCTION
+                 STORE_NAME              11 (reset_mode2_progress)
+  
+   167           LOAD_CONST               9 (<code object reset_progress at 0x0000021A108A6AD0, file "main.py", line 167>)
+                 MAKE_FUNCTION
+                 STORE_NAME              12 (reset_progress)
+  
+   176           LOAD_CONST              16 ((None,))
+                 LOAD_CONST              11 (<code object start_mode1 at 0x0000021A10B67C30, file "main.py", line 176>)
+                 MAKE_FUNCTION
+                 SET_FUNCTION_ATTRIBUTE   1 (defaults)
+                 STORE_NAME              13 (start_mode1)
+  
+   218           LOAD_CONST              16 ((None,))
+                 LOAD_CONST              12 (<code object start_mode2 at 0x0000021A10AF5AF0, file "main.py", line 218>)
+                 MAKE_FUNCTION
+                 SET_FUNCTION_ATTRIBUTE   1 (defaults)
+                 STORE_NAME              14 (start_mode2)
+  
+   257           LOAD_CONST              13 (<code object start_mode3 at 0x0000021A109DAA30, file "main.py", line 257>)
+                 MAKE_FUNCTION
+                 STORE_NAME              15 (start_mode3)
+  
+   263           LOAD_CONST              14 (<code object on_game_close at 0x0000021A10A08160, file "main.py", line 263>)
+                 MAKE_FUNCTION
+                 STORE_NAME              16 (on_game_close)
+                 LOAD_CONST              15 (('btn_mode1', 'btn_mode2', 'btn_mode3', 'btn_reset', 'master', 'mode1_frame', 'mode2_frame', 'mode3_frame', 'modes_frame', 'progress', 'reset_mode1_btn', 'reset_mode2_btn'))
+                 STORE_NAME              17 (__static_attributes__)
+                 LOAD_FAST_BORROW         0 (__classdict__)
+                 STORE_NAME              18 (__classdictcell__)
+                 LOAD_CONST              10 (None)
+                 RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: GameLauncher.__init__
+      file='main.py'
+      args=('self', 'master') posonly=0 kwonly=0
+      varnames=('self', 'master', 'btn1_text', 'display_pass', 'btn2_text')
+      cellvars=() freevars=()
+      stacksize=11 flags=0x8000003
+      consts:
+        [0] str = '线性代数小游戏 - 模式选择'
+        [1] str = '400x280'
+        [2] str = 'white'
+        [3] tuple = ('bg',)
+        [4] bool = False
+        [5] str = '选择游戏模式'
+        [6] tuple = ('text', 'font', 'bg')
+        [7] tuple = ('pady',)
+        [8] str = '↺'
+        [9] str = '#ffcccc'
+        [10] str = 'black'
+        [11] str = 'raised'
+        [12] tuple = ('text', 'font', 'width', 'command', 'bg', 'fg', 'relief')
+        [13] str = 'left'
+        [14] tuple = ('side', 'padx')
+        [15] str = '化简模式 (1-30关) 当前进度: '
+        [16] str = 'mode1'
+        [17] str = '/30'
+        [18] str = '#a8e6cf'
+        [19] tuple = ('side',)
+        [20] str = 'mode2'
+        [21] str = '复原模式 (31-60关) 当前进度: '
+        [22] str = '#ffd3b5'
+        [23] str = '求逆模式 (自定义矩阵)'
+        [24] str = '#b5d8ff'
+        [25] str = '重置所有进度'
+        [26] str = '化简：将随机矩阵化为单位矩阵\n复原：将单位矩阵变为目标矩阵\n求逆：通过行变换求逆矩阵'
+        [27] str = 'gray'
+        [28] tuple = ('text', 'font', 'bg', 'fg')
+        [29] NoneType = None
+        [30] tuple = ('Arial', 16, 'bold')
+        [31] tuple = ('Arial', 10)
+        [32] tuple = (0, 8)
+        [33] tuple = ('Arial', 9)
+        [34] tuple = ('Arial', 8)
+      names=('master', 'title', 'geometry', 'configure', 'resizable', 'load_progress', 'progress', 'tk', 'Label', 'pack', 'Frame', 'modes_frame', 'mode1_frame', 'Button', 'reset_mode1_progress', 'reset_mode1_btn', 'start_mode1', 'btn_mode1', 'mode2_frame', 'reset_mode2_progress', 'reset_mode2_btn', 'start_mode2', 'btn_mode2', 'mode3_frame', 'start_mode3', 'btn_mode3', 'reset_progress', 'btn_reset')
+      ----------------------------------------------------------------------
+     23           RESUME                   0
+    
+     24           LOAD_FAST_BORROW_LOAD_FAST_BORROW 16 (master, self)
+                  STORE_ATTR               0 (master)
+    
+     25           LOAD_FAST_BORROW         1 (master)
+                  LOAD_ATTR                3 (title + NULL|self)
+                  LOAD_CONST               0 ('线性代数小游戏 - 模式选择')
+                  CALL                     1
+                  POP_TOP
+    
+     26           LOAD_FAST_BORROW         1 (master)
+                  LOAD_ATTR                5 (geometry + NULL|self)
+                  LOAD_CONST               1 ('400x280')
+                  CALL                     1
+                  POP_TOP
+    
+     27           LOAD_FAST_BORROW         1 (master)
+                  LOAD_ATTR                7 (configure + NULL|self)
+                  LOAD_CONST               2 ('white')
+                  LOAD_CONST               3 (('bg',))
+                  CALL_KW                  1
+                  POP_TOP
+    
+     28           LOAD_FAST_BORROW         1 (master)
+                  LOAD_ATTR                9 (resizable + NULL|self)
+                  LOAD_CONST               4 (False)
+                  LOAD_CONST               4 (False)
+                  CALL                     2
+                  POP_TOP
+    
+     31           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               11 (load_progress + NULL|self)
+                  CALL                     0
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR               6 (progress)
+    
+     34           LOAD_GLOBAL             14 (tk)
+                  LOAD_ATTR               16 (Label)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         1 (master)
+                  LOAD_CONST               5 ('选择游戏模式')
+                  LOAD_CONST              30 (('Arial', 16, 'bold'))
+    
+     35           LOAD_CONST               2 ('white')
+    
+     34           LOAD_CONST               6 (('text', 'font', 'bg'))
+                  CALL_KW                  4
+    
+     35           LOAD_ATTR               19 (pack + NULL|self)
+                  LOAD_SMALL_INT          10
+                  LOAD_CONST               7 (('pady',))
+                  CALL_KW                  1
+                  POP_TOP
+    
+     38           LOAD_GLOBAL             14 (tk)
+                  LOAD_ATTR               20 (Frame)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         1 (master)
+                  LOAD_CONST               2 ('white')
+                  LOAD_CONST               3 (('bg',))
+                  CALL_KW                  2
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              11 (modes_frame)
+    
+     39           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               22 (modes_frame)
+                  LOAD_ATTR               19 (pack + NULL|self)
+                  LOAD_SMALL_INT           5
+                  LOAD_CONST               7 (('pady',))
+                  CALL_KW                  1
+                  POP_TOP
+    
+     42           LOAD_GLOBAL             14 (tk)
+                  LOAD_ATTR               20 (Frame)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               22 (modes_frame)
+                  LOAD_CONST               2 ('white')
+                  LOAD_CONST               3 (('bg',))
+                  CALL_KW                  2
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              12 (mode1_frame)
+    
+     43           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               24 (mode1_frame)
+                  LOAD_ATTR               19 (pack + NULL|self)
+                  LOAD_SMALL_INT           4
+                  LOAD_CONST               7 (('pady',))
+                  CALL_KW                  1
+                  POP_TOP
+    
+     44           LOAD_GLOBAL             14 (tk)
+                  LOAD_ATTR               26 (Button)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               24 (mode1_frame)
+                  LOAD_CONST               8 ('↺')
+                  LOAD_CONST              31 (('Arial', 10))
+    
+     45           LOAD_SMALL_INT           3
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               28 (reset_mode1_progress)
+    
+     46           LOAD_CONST               9 ('#ffcccc')
+                  LOAD_CONST              10 ('black')
+                  LOAD_CONST              11 ('raised')
+    
+     44           LOAD_CONST              12 (('text', 'font', 'width', 'command', 'bg', 'fg', 'relief'))
+                  CALL_KW                  8
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              15 (reset_mode1_btn)
+    
+     47           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               30 (reset_mode1_btn)
+                  LOAD_ATTR               19 (pack + NULL|self)
+                  LOAD_CONST              13 ('left')
+                  LOAD_CONST              32 ((0, 8))
+                  LOAD_CONST              14 (('side', 'padx'))
+                  CALL_KW                  2
+                  POP_TOP
+    
+     48           LOAD_CONST              15 ('化简模式 (1-30关) 当前进度: ')
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               12 (progress)
+                  LOAD_CONST              16 ('mode1')
+                  BINARY_OP               26 ([])
+                  FORMAT_SIMPLE
+                  LOAD_CONST              17 ('/30')
+                  BUILD_STRING             3
+                  STORE_FAST               2 (btn1_text)
+    
+     49           LOAD_GLOBAL             14 (tk)
+                  LOAD_ATTR               26 (Button)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               24 (mode1_frame)
+                  LOAD_FAST_BORROW         2 (btn1_text)
+                  LOAD_CONST              31 (('Arial', 10))
+    
+     50           LOAD_SMALL_INT          28
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               32 (start_mode1)
+    
+     51           LOAD_CONST              18 ('#a8e6cf')
+                  LOAD_CONST              10 ('black')
+                  LOAD_CONST              11 ('raised')
+    
+     49           LOAD_CONST              12 (('text', 'font', 'width', 'command', 'bg', 'fg', 'relief'))
+                  CALL_KW                  8
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              17 (btn_mode1)
+    
+     52           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               34 (btn_mode1)
+                  LOAD_ATTR               19 (pack + NULL|self)
+                  LOAD_CONST              13 ('left')
+                  LOAD_CONST              19 (('side',))
+                  CALL_KW                  1
+                  POP_TOP
+    
+     55           LOAD_GLOBAL             14 (tk)
+                  LOAD_ATTR               20 (Frame)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               22 (modes_frame)
+                  LOAD_CONST               2 ('white')
+                  LOAD_CONST               3 (('bg',))
+                  CALL_KW                  2
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              18 (mode2_frame)
+    
+     56           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               36 (mode2_frame)
+                  LOAD_ATTR               19 (pack + NULL|self)
+                  LOAD_SMALL_INT           4
+                  LOAD_CONST               7 (('pady',))
+                  CALL_KW                  1
+                  POP_TOP
+    
+     57           LOAD_GLOBAL             14 (tk)
+                  LOAD_ATTR               26 (Button)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               36 (mode2_frame)
+                  LOAD_CONST               8 ('↺')
+                  LOAD_CONST              31 (('Arial', 10))
+    
+     58           LOAD_SMALL_INT           3
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               38 (reset_mode2_progress)
+    
+     59           LOAD_CONST               9 ('#ffcccc')
+                  LOAD_CONST              10 ('black')
+                  LOAD_CONST              11 ('raised')
+    
+     57           LOAD_CONST              12 (('text', 'font', 'width', 'command', 'bg', 'fg', 'relief'))
+                  CALL_KW                  8
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              20 (reset_mode2_btn)
+    
+     60           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               40 (reset_mode2_btn)
+                  LOAD_ATTR               19 (pack + NULL|self)
+                  LOAD_CONST              13 ('left')
+                  LOAD_CONST              32 ((0, 8))
+                  LOAD_CONST              14 (('side', 'padx'))
+                  CALL_KW                  2
+                  POP_TOP
+    
+     61           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               12 (progress)
+                  LOAD_CONST              20 ('mode2')
+                  BINARY_OP               26 ([])
+                  LOAD_SMALL_INT          30
+                  BINARY_OP               10 (-)
+                  STORE_FAST               3 (display_pass)
+    
+     62           LOAD_CONST              21 ('复原模式 (31-60关) 当前进度: ')
+                  LOAD_FAST_BORROW         3 (display_pass)
+                  FORMAT_SIMPLE
+                  LOAD_CONST              17 ('/30')
+                  BUILD_STRING             3
+                  STORE_FAST               4 (btn2_text)
+    
+     63           LOAD_GLOBAL             14 (tk)
+                  LOAD_ATTR               26 (Button)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               36 (mode2_frame)
+                  LOAD_FAST_BORROW         4 (btn2_text)
+                  LOAD_CONST              31 (('Arial', 10))
+    
+     64           LOAD_SMALL_INT          28
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               42 (start_mode2)
+    
+     65           LOAD_CONST              22 ('#ffd3b5')
+                  LOAD_CONST              10 ('black')
+                  LOAD_CONST              11 ('raised')
+    
+     63           LOAD_CONST              12 (('text', 'font', 'width', 'command', 'bg', 'fg', 'relief'))
+                  CALL_KW                  8
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              22 (btn_mode2)
+    
+     66           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               44 (btn_mode2)
+                  LOAD_ATTR               19 (pack + NULL|self)
+                  LOAD_CONST              13 ('left')
+                  LOAD_CONST              19 (('side',))
+                  CALL_KW                  1
+                  POP_TOP
+    
+     69           LOAD_GLOBAL             14 (tk)
+                  LOAD_ATTR               20 (Frame)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               22 (modes_frame)
+                  LOAD_CONST               2 ('white')
+                  LOAD_CONST               3 (('bg',))
+                  CALL_KW                  2
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              23 (mode3_frame)
+    
+     70           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               46 (mode3_frame)
+                  LOAD_ATTR               19 (pack + NULL|self)
+                  LOAD_SMALL_INT           4
+                  LOAD_CONST               7 (('pady',))
+                  CALL_KW                  1
+                  POP_TOP
+    
+     71           LOAD_GLOBAL             14 (tk)
+                  LOAD_ATTR               26 (Button)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               46 (mode3_frame)
+                  LOAD_CONST              23 ('求逆模式 (自定义矩阵)')
+                  LOAD_CONST              31 (('Arial', 10))
+    
+     72           LOAD_SMALL_INT          28
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               48 (start_mode3)
+    
+     73           LOAD_CONST              24 ('#b5d8ff')
+                  LOAD_CONST              10 ('black')
+                  LOAD_CONST              11 ('raised')
+    
+     71           LOAD_CONST              12 (('text', 'font', 'width', 'command', 'bg', 'fg', 'relief'))
+                  CALL_KW                  8
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              25 (btn_mode3)
+    
+     74           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               50 (btn_mode3)
+                  LOAD_ATTR               19 (pack + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+     77           LOAD_GLOBAL             14 (tk)
+                  LOAD_ATTR               26 (Button)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         1 (master)
+                  LOAD_CONST              25 ('重置所有进度')
+                  LOAD_CONST              33 (('Arial', 9))
+    
+     78           LOAD_SMALL_INT          15
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               52 (reset_progress)
+    
+     79           LOAD_CONST               9 ('#ffcccc')
+                  LOAD_CONST              10 ('black')
+                  LOAD_CONST              11 ('raised')
+    
+     77           LOAD_CONST              12 (('text', 'font', 'width', 'command', 'bg', 'fg', 'relief'))
+                  CALL_KW                  8
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR              27 (btn_reset)
+    
+     80           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               54 (btn_reset)
+                  LOAD_ATTR               19 (pack + NULL|self)
+                  LOAD_SMALL_INT          10
+                  LOAD_CONST               7 (('pady',))
+                  CALL_KW                  1
+                  POP_TOP
+    
+     83           LOAD_GLOBAL             14 (tk)
+                  LOAD_ATTR               16 (Label)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         1 (master)
+                  LOAD_CONST              26 ('化简：将随机矩阵化为单位矩阵\n复原：将单位矩阵变为目标矩阵\n求逆：通过行变换求逆矩阵')
+    
+     86           LOAD_CONST              34 (('Arial', 8))
+                  LOAD_CONST               2 ('white')
+                  LOAD_CONST              27 ('gray')
+    
+     83           LOAD_CONST              28 (('text', 'font', 'bg', 'fg'))
+                  CALL_KW                  5
+    
+     86           LOAD_ATTR               19 (pack + NULL|self)
+                  LOAD_SMALL_INT           5
+                  LOAD_CONST               7 (('pady',))
+                  CALL_KW                  1
+                  POP_TOP
+                  LOAD_CONST              29 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: GameLauncher.get_save_path
+      file='main.py'
+      args=('self',) posonly=0 kwonly=0
+      varnames=('self', 'base_dir', 'save_path', 'appdata', 'app_dir')
+      cellvars=() freevars=()
+      stacksize=7 flags=0xc000003
+      consts:
+        [0] str = '获取保存文件的路径（优先程序所在目录，否则用户AppData）'
+        [1] str = 'frozen'
+        [2] bool = False
+        [3] str = 'game_progress.json'
+        [4] str = 'a'
+        [5] NoneType = None
+        [6] str = 'APPDATA'
+        [7] str = 'LinearAlgebraGame'
+      names=('getattr', 'sys', 'os', 'path', 'dirname', 'executable', 'abspath', '__file__', 'join', 'open', 'getenv', 'exists', 'makedirs')
+      ----------------------------------------------------------------------
+      88            RESUME                   0
+    
+      90            LOAD_GLOBAL              1 (getattr + NULL)
+                    LOAD_GLOBAL              2 (sys)
+                    LOAD_CONST               1 ('frozen')
+                    LOAD_CONST               2 (False)
+                    CALL                     3
+                    TO_BOOL
+                    POP_JUMP_IF_FALSE       47 (to L1)
+                    NOT_TAKEN
+    
+      91            LOAD_GLOBAL              4 (os)
+                    LOAD_ATTR                6 (path)
+                    LOAD_ATTR                9 (dirname + NULL|self)
+                    LOAD_GLOBAL              2 (sys)
+                    LOAD_ATTR               10 (executable)
+                    CALL                     1
+                    STORE_FAST               1 (base_dir)
+                    JUMP_FORWARD            64 (to L2)
+    
+      93    L1:     LOAD_GLOBAL              4 (os)
+                    LOAD_ATTR                6 (path)
+                    LOAD_ATTR                9 (dirname + NULL|self)
+                    LOAD_GLOBAL              4 (os)
+                    LOAD_ATTR                6 (path)
+                    LOAD_ATTR               13 (abspath + NULL|self)
+                    LOAD_GLOBAL             14 (__file__)
+                    CALL                     1
+                    CALL                     1
+                    STORE_FAST               1 (base_dir)
+    
+      94    L2:     LOAD_GLOBAL              4 (os)
+                    LOAD_ATTR                6 (path)
+                    LOAD_ATTR               17 (join + NULL|self)
+                    LOAD_FAST_BORROW         1 (base_dir)
+                    LOAD_CONST               3 ('game_progress.json')
+                    CALL                     2
+                    STORE_FAST               2 (save_path)
+    
+      95            NOP
+    
+      96    L3:     LOAD_GLOBAL             19 (open + NULL)
+                    LOAD_FAST_BORROW         2 (save_path)
+                    LOAD_CONST               4 ('a')
+                    CALL                     2
+                    COPY                     1
+                    LOAD_SPECIAL             1 (__exit__)
+                    SWAP                     2
+                    SWAP                     3
+                    LOAD_SPECIAL             0 (__enter__)
+                    CALL                     0
+            L4:     POP_TOP
+    
+      97    L5:     NOP
+    
+      96    L6:     LOAD_CONST               5 (None)
+                    LOAD_CONST               5 (None)
+                    LOAD_CONST               5 (None)
+                    CALL                     3
+                    POP_TOP
+    
+      98            LOAD_FAST_BORROW         2 (save_path)
+            L7:     RETURN_VALUE
+    
+      96    L8:     PUSH_EXC_INFO
+                    WITH_EXCEPT_START
+                    TO_BOOL
+                    POP_JUMP_IF_TRUE         2 (to L9)
+                    NOT_TAKEN
+                    RERAISE                  2
+            L9:     POP_TOP
+           L10:     POP_EXCEPT
+                    POP_TOP
+                    POP_TOP
+                    POP_TOP
+    
+      98            LOAD_FAST                2 (save_path)
+           L11:     RETURN_VALUE
+    
+      --   L12:     COPY                     3
+                    POP_EXCEPT
+                    RERAISE                  1
+           L13:     PUSH_EXC_INFO
+    
+      99            POP_TOP
+    
+     100            LOAD_GLOBAL              4 (os)
+                    LOAD_ATTR               20 (getenv)
+                    PUSH_NULL
+                    LOAD_CONST               6 ('APPDATA')
+                    CALL                     1
+                    STORE_FAST               3 (appdata)
+    
+     101            LOAD_FAST                3 (appdata)
+                    TO_BOOL
+                    POP_JUMP_IF_FALSE      126 (to L18)
+                    NOT_TAKEN
+    
+     102            LOAD_GLOBAL              4 (os)
+                    LOAD_ATTR                6 (path)
+                    LOAD_ATTR               17 (join + NULL|self)
+                    LOAD_FAST                3 (appdata)
+                    LOAD_CONST               7 ('LinearAlgebraGame')
+                    CALL                     2
+                    STORE_FAST               4 (app_dir)
+    
+     103            LOAD_GLOBAL              4 (os)
+                    LOAD_ATTR                6 (path)
+                    LOAD_ATTR               23 (exists + NULL|self)
+                    LOAD_FAST                4 (app_dir)
+                    CALL                     1
+                    TO_BOOL
+                    POP_JUMP_IF_TRUE        23 (to L16)
+           L14:     NOT_TAKEN
+    
+     104   L15:     LOAD_GLOBAL              4 (os)
+                    LOAD_ATTR               24 (makedirs)
+                    PUSH_NULL
+                    LOAD_FAST                4 (app_dir)
+                    CALL                     1
+                    POP_TOP
+    
+     105   L16:     LOAD_GLOBAL              4 (os)
+                    LOAD_ATTR                6 (path)
+                    LOAD_ATTR               17 (join + NULL|self)
+                    LOAD_FAST                4 (app_dir)
+                    LOAD_CONST               3 ('game_progress.json')
+                    CALL                     2
+                    SWAP                     2
+           L17:     POP_EXCEPT
+                    RETURN_VALUE
+    
+     107   L18:     LOAD_FAST                2 (save_path)
+                    SWAP                     2
+           L19:     POP_EXCEPT
+                    RETURN_VALUE
+    
+      --   L20:     COPY                     3
+                    POP_EXCEPT
+                    RERAISE                  1
+    ExceptionTable:
+      L3 to L4 -> L13 [0]
+      L4 to L5 -> L8 [2] lasti
+      L6 to L7 -> L13 [0]
+      L8 to L10 -> L12 [4] lasti
+      L10 to L11 -> L13 [0]
+      L12 to L13 -> L13 [0]
+      L13 to L14 -> L20 [1] lasti
+      L15 to L17 -> L20 [1] lasti
+      L18 to L19 -> L20 [1] lasti
+
+    ==============================================================================
+    CODE OBJECT: GameLauncher.load_progress
+      file='main.py'
+      args=('self',) posonly=0 kwonly=0
+      varnames=('self', 'default', 'path', 'f', 'data', 'k', 'v')
+      cellvars=() freevars=()
+      stacksize=10 flags=0xc000003
+      consts:
+        [0] str = '加载保存的进度，返回字典 {mode1: int, mode2: int}'
+        [1] str = 'mode1'
+        [2] str = 'mode2'
+        [3] str = 'r'
+        [4] str = 'utf-8'
+        [5] tuple = ('encoding',)
+        [6] NoneType = None
+      names=('get_save_path', 'os', 'path', 'exists', 'open', 'json', 'load', 'isinstance', 'dict', 'items', 'int')
+      ----------------------------------------------------------------------
+     109            RESUME                   0
+    
+     111            LOAD_CONST               1 ('mode1')
+                    LOAD_SMALL_INT           1
+                    LOAD_CONST               2 ('mode2')
+                    LOAD_SMALL_INT          31
+                    BUILD_MAP                2
+                    STORE_FAST               1 (default)
+    
+     112            LOAD_FAST_BORROW         0 (self)
+                    LOAD_ATTR                1 (get_save_path + NULL|self)
+                    CALL                     0
+                    STORE_FAST               2 (path)
+    
+     113            LOAD_GLOBAL              2 (os)
+                    LOAD_ATTR                4 (path)
+                    LOAD_ATTR                7 (exists + NULL|self)
+                    LOAD_FAST_BORROW         2 (path)
+                    CALL                     1
+                    TO_BOOL
+                    POP_JUMP_IF_FALSE      136 (to L12)
+                    NOT_TAKEN
+    
+     114            NOP
+    
+     115    L1:     LOAD_GLOBAL              9 (open + NULL)
+                    LOAD_FAST_BORROW         2 (path)
+                    LOAD_CONST               3 ('r')
+                    LOAD_CONST               4 ('utf-8')
+                    LOAD_CONST               5 (('encoding',))
+                    CALL_KW                  3
+                    COPY                     1
+                    LOAD_SPECIAL             1 (__exit__)
+                    SWAP                     2
+                    SWAP                     3
+                    LOAD_SPECIAL             0 (__enter__)
+                    CALL                     0
+            L2:     STORE_FAST               3 (f)
+    
+     116            LOAD_GLOBAL             10 (json)
+                    LOAD_ATTR               12 (load)
+                    PUSH_NULL
+                    LOAD_FAST_BORROW         3 (f)
+                    CALL                     1
+                    STORE_FAST               4 (data)
+    
+     117            LOAD_GLOBAL             15 (isinstance + NULL)
+                    LOAD_FAST_BORROW         4 (data)
+                    LOAD_GLOBAL             16 (dict)
+                    CALL                     2
+                    TO_BOOL
+                    POP_JUMP_IF_FALSE       57 (to L9)
+                    NOT_TAKEN
+    
+     118            LOAD_FAST_BORROW         4 (data)
+                    LOAD_ATTR               19 (items + NULL|self)
+                    CALL                     0
+                    GET_ITER
+                    LOAD_FAST_AND_CLEAR      5 (k)
+                    LOAD_FAST_AND_CLEAR      6 (v)
+                    SWAP                     3
+            L3:     BUILD_MAP                0
+                    SWAP                     2
+            L4:     FOR_ITER                17 (to L5)
+                    UNPACK_SEQUENCE          2
+                    STORE_FAST_STORE_FAST   86 (k, v)
+                    LOAD_FAST_BORROW         5 (k)
+                    LOAD_GLOBAL             21 (int + NULL)
+                    LOAD_FAST_BORROW         6 (v)
+                    CALL                     1
+                    MAP_ADD                  2
+                    JUMP_BACKWARD           19 (to L4)
+            L5:     END_FOR
+                    POP_ITER
+            L6:     SWAP                     3
+                    STORE_FAST               6 (v)
+                    STORE_FAST               5 (k)
+    
+     115    L7:     SWAP                     3
+                    SWAP                     2
+                    LOAD_CONST               6 (None)
+                    LOAD_CONST               6 (None)
+                    LOAD_CONST               6 (None)
+                    CALL                     3
+                    POP_TOP
+            L8:     RETURN_VALUE
+    
+     117    L9:     NOP
+    
+     115   L10:     LOAD_CONST               6 (None)
+                    LOAD_CONST               6 (None)
+                    LOAD_CONST               6 (None)
+                    CALL                     3
+                    POP_TOP
+    
+     121   L11:     LOAD_FAST_BORROW         1 (default)
+                    RETURN_VALUE
+           L12:     LOAD_FAST_BORROW         1 (default)
+                    RETURN_VALUE
+    
+      --   L13:     SWAP                     2
+                    POP_TOP
+    
+     118            SWAP                     3
+                    STORE_FAST               6 (v)
+                    STORE_FAST               5 (k)
+                    RERAISE                  0
+    
+     115   L14:     PUSH_EXC_INFO
+                    WITH_EXCEPT_START
+                    TO_BOOL
+                    POP_JUMP_IF_TRUE         2 (to L15)
+                    NOT_TAKEN
+                    RERAISE                  2
+           L15:     POP_TOP
+           L16:     POP_EXCEPT
+                    POP_TOP
+                    POP_TOP
+                    POP_TOP
+    
+     121   L17:     LOAD_FAST                1 (default)
+                    RETURN_VALUE
+    
+      --   L18:     COPY                     3
+                    POP_EXCEPT
+                    RERAISE                  1
+           L19:     PUSH_EXC_INFO
+    
+     119            POP_TOP
+    
+     120   L20:     POP_EXCEPT
+    
+     121            LOAD_FAST                1 (default)
+                    RETURN_VALUE
+    
+      --   L21:     COPY                     3
+                    POP_EXCEPT
+                    RERAISE                  1
+    ExceptionTable:
+      L1 to L2 -> L19 [0]
+      L2 to L3 -> L14 [2] lasti
+      L3 to L6 -> L13 [5]
+      L6 to L7 -> L14 [2] lasti
+      L7 to L8 -> L19 [0]
+      L10 to L11 -> L19 [0]
+      L13 to L14 -> L14 [2] lasti
+      L14 to L16 -> L18 [4] lasti
+      L16 to L17 -> L19 [0]
+      L18 to L19 -> L19 [0]
+      L19 to L20 -> L21 [1] lasti
+
+    ==============================================================================
+    CODE OBJECT: GameLauncher.save_progress
+      file='main.py'
+      args=('self',) posonly=0 kwonly=0
+      varnames=('self', 'path', 'f')
+      cellvars=() freevars=()
+      stacksize=7 flags=0xc000003
+      consts:
+        [0] str = '保存当前进度'
+        [1] str = 'w'
+        [2] str = 'utf-8'
+        [3] tuple = ('encoding',)
+        [4] NoneType = None
+        [5] str = '错误'
+        [6] str = '无法保存进度，请检查文件夹权限'
+      names=('get_save_path', 'open', 'json', 'dump', 'progress', 'messagebox', 'showerror')
+      ----------------------------------------------------------------------
+     123            RESUME                   0
+    
+     125            LOAD_FAST_BORROW         0 (self)
+                    LOAD_ATTR                1 (get_save_path + NULL|self)
+                    CALL                     0
+                    STORE_FAST               1 (path)
+    
+     126            NOP
+    
+     127    L1:     LOAD_GLOBAL              3 (open + NULL)
+                    LOAD_FAST_BORROW         1 (path)
+                    LOAD_CONST               1 ('w')
+                    LOAD_CONST               2 ('utf-8')
+                    LOAD_CONST               3 (('encoding',))
+                    CALL_KW                  3
+                    COPY                     1
+                    LOAD_SPECIAL             1 (__exit__)
+                    SWAP                     2
+                    SWAP                     3
+                    LOAD_SPECIAL             0 (__enter__)
+                    CALL                     0
+            L2:     STORE_FAST               2 (f)
+    
+     128            LOAD_GLOBAL              4 (json)
+                    LOAD_ATTR                6 (dump)
+                    PUSH_NULL
+                    LOAD_FAST_BORROW         0 (self)
+                    LOAD_ATTR                8 (progress)
+                    LOAD_FAST_BORROW         2 (f)
+                    CALL                     2
+                    POP_TOP
+    
+     127    L3:     LOAD_CONST               4 (None)
+                    LOAD_CONST               4 (None)
+                    LOAD_CONST               4 (None)
+                    CALL                     3
+                    POP_TOP
+            L4:     LOAD_CONST               4 (None)
+                    RETURN_VALUE
+            L5:     PUSH_EXC_INFO
+                    WITH_EXCEPT_START
+                    TO_BOOL
+                    POP_JUMP_IF_TRUE         2 (to L6)
+                    NOT_TAKEN
+                    RERAISE                  2
+            L6:     POP_TOP
+            L7:     POP_EXCEPT
+                    POP_TOP
+                    POP_TOP
+                    POP_TOP
+            L8:     LOAD_CONST               4 (None)
+                    RETURN_VALUE
+    
+      --    L9:     COPY                     3
+                    POP_EXCEPT
+                    RERAISE                  1
+           L10:     PUSH_EXC_INFO
+    
+     129            POP_TOP
+    
+     130            LOAD_GLOBAL             10 (messagebox)
+                    LOAD_ATTR               12 (showerror)
+                    PUSH_NULL
+                    LOAD_CONST               5 ('错误')
+                    LOAD_CONST               6 ('无法保存进度，请检查文件夹权限')
+                    CALL                     2
+                    POP_TOP
+           L11:     POP_EXCEPT
+                    LOAD_CONST               4 (None)
+                    RETURN_VALUE
+    
+      --   L12:     COPY                     3
+                    POP_EXCEPT
+                    RERAISE                  1
+    ExceptionTable:
+      L1 to L2 -> L10 [0]
+      L2 to L3 -> L5 [2] lasti
+      L3 to L4 -> L10 [0]
+      L5 to L7 -> L9 [4] lasti
+      L7 to L8 -> L10 [0]
+      L9 to L10 -> L10 [0]
+      L10 to L11 -> L12 [1] lasti
+
+    ==============================================================================
+    CODE OBJECT: GameLauncher.update_mode1_progress
+      file='main.py'
+      args=('self', 'new_total') posonly=0 kwonly=0
+      varnames=('self', 'new_total')
+      cellvars=() freevars=()
+      stacksize=5 flags=0xc000003
+      consts:
+        [0] str = '更新化简模式总通关次数（1~30）'
+        [1] str = 'mode1'
+        [2] str = '化简模式 (1-30关) 当前进度: '
+        [3] str = '/30'
+        [4] tuple = ('text',)
+        [5] NoneType = None
+      names=('progress', 'save_progress', 'btn_mode1', 'config')
+      ----------------------------------------------------------------------
+    132           RESUME                   0
+    
+    134           LOAD_SMALL_INT           1
+                  LOAD_FAST                1 (new_total)
+                  SWAP                     2
+                  COPY                     2
+                  COMPARE_OP              58 (bool(<=))
+                  POP_JUMP_IF_FALSE        8 (to L1)
+                  NOT_TAKEN
+                  LOAD_SMALL_INT          30
+                  COMPARE_OP              58 (bool(<=))
+                  POP_JUMP_IF_FALSE       19 (to L3)
+                  NOT_TAKEN
+                  JUMP_FORWARD             2 (to L2)
+          L1:     POP_TOP
+                  JUMP_FORWARD            15 (to L3)
+    
+    135   L2:     LOAD_FAST_BORROW_LOAD_FAST_BORROW 16 (new_total, self)
+                  LOAD_ATTR                0 (progress)
+                  LOAD_CONST               1 ('mode1')
+                  STORE_SUBSCR
+                  JUMP_FORWARD            24 (to L6)
+    
+    137   L3:     LOAD_FAST_BORROW         1 (new_total)
+                  LOAD_SMALL_INT           1
+                  COMPARE_OP              18 (bool(<))
+                  POP_JUMP_IF_FALSE        3 (to L4)
+                  NOT_TAKEN
+                  LOAD_SMALL_INT           1
+                  JUMP_FORWARD             1 (to L5)
+          L4:     LOAD_SMALL_INT          30
+          L5:     LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (progress)
+                  LOAD_CONST               1 ('mode1')
+                  STORE_SUBSCR
+    
+    138   L6:     LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                3 (save_progress + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    139           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                4 (btn_mode1)
+                  LOAD_ATTR                7 (config + NULL|self)
+                  LOAD_CONST               2 ('化简模式 (1-30关) 当前进度: ')
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (progress)
+                  LOAD_CONST               1 ('mode1')
+                  BINARY_OP               26 ([])
+                  FORMAT_SIMPLE
+                  LOAD_CONST               3 ('/30')
+                  BUILD_STRING             3
+                  LOAD_CONST               4 (('text',))
+                  CALL_KW                  1
+                  POP_TOP
+                  LOAD_CONST               5 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: GameLauncher.update_mode2_progress
+      file='main.py'
+      args=('self', 'new_total') posonly=0 kwonly=0
+      varnames=('self', 'new_total', 'display_pass')
+      cellvars=() freevars=()
+      stacksize=5 flags=0xc000003
+      consts:
+        [0] str = '更新复原模式总通关次数（31~60）'
+        [1] str = 'mode2'
+        [2] str = '复原模式 (31-60关) 当前进度: '
+        [3] str = '/30'
+        [4] tuple = ('text',)
+        [5] NoneType = None
+      names=('progress', 'save_progress', 'btn_mode2', 'config')
+      ----------------------------------------------------------------------
+    141           RESUME                   0
+    
+    143           LOAD_SMALL_INT          31
+                  LOAD_FAST                1 (new_total)
+                  SWAP                     2
+                  COPY                     2
+                  COMPARE_OP              58 (bool(<=))
+                  POP_JUMP_IF_FALSE        8 (to L1)
+                  NOT_TAKEN
+                  LOAD_SMALL_INT          60
+                  COMPARE_OP              58 (bool(<=))
+                  POP_JUMP_IF_FALSE       19 (to L3)
+                  NOT_TAKEN
+                  JUMP_FORWARD             2 (to L2)
+          L1:     POP_TOP
+                  JUMP_FORWARD            15 (to L3)
+    
+    144   L2:     LOAD_FAST_BORROW_LOAD_FAST_BORROW 16 (new_total, self)
+                  LOAD_ATTR                0 (progress)
+                  LOAD_CONST               1 ('mode2')
+                  STORE_SUBSCR
+                  JUMP_FORWARD            24 (to L6)
+    
+    146   L3:     LOAD_FAST_BORROW         1 (new_total)
+                  LOAD_SMALL_INT          31
+                  COMPARE_OP              18 (bool(<))
+                  POP_JUMP_IF_FALSE        3 (to L4)
+                  NOT_TAKEN
+                  LOAD_SMALL_INT          31
+                  JUMP_FORWARD             1 (to L5)
+          L4:     LOAD_SMALL_INT          60
+          L5:     LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (progress)
+                  LOAD_CONST               1 ('mode2')
+                  STORE_SUBSCR
+    
+    147   L6:     LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                3 (save_progress + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    148           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (progress)
+                  LOAD_CONST               1 ('mode2')
+                  BINARY_OP               26 ([])
+                  LOAD_SMALL_INT          30
+                  BINARY_OP               10 (-)
+                  STORE_FAST               2 (display_pass)
+    
+    149           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                4 (btn_mode2)
+                  LOAD_ATTR                7 (config + NULL|self)
+                  LOAD_CONST               2 ('复原模式 (31-60关) 当前进度: ')
+                  LOAD_FAST_BORROW         2 (display_pass)
+                  FORMAT_SIMPLE
+                  LOAD_CONST               3 ('/30')
+                  BUILD_STRING             3
+                  LOAD_CONST               4 (('text',))
+                  CALL_KW                  1
+                  POP_TOP
+                  LOAD_CONST               5 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: GameLauncher.reset_mode1_progress
+      file='main.py'
+      args=('self',) posonly=0 kwonly=0
+      varnames=('self',)
+      cellvars=() freevars=()
+      stacksize=4 flags=0xc000003
+      consts:
+        [0] str = '单独重置化简模式进度为第1关'
+        [1] str = '确认重置'
+        [2] str = '确定要重置化简模式的进度吗？将回到第1关。'
+        [3] str = 'mode1'
+        [4] str = '化简模式 (1-30关) 当前进度: 1/30'
+        [5] tuple = ('text',)
+        [6] str = '重置成功'
+        [7] str = '化简模式进度已重置为第1关'
+        [8] NoneType = None
+      names=('messagebox', 'askyesno', 'progress', 'save_progress', 'btn_mode1', 'config', 'showinfo')
+      ----------------------------------------------------------------------
+    151           RESUME                   0
+    
+    153           LOAD_GLOBAL              0 (messagebox)
+                  LOAD_ATTR                2 (askyesno)
+                  PUSH_NULL
+                  LOAD_CONST               1 ('确认重置')
+                  LOAD_CONST               2 ('确定要重置化简模式的进度吗？将回到第1关。')
+                  CALL                     2
+                  TO_BOOL
+                  POP_JUMP_IF_FALSE       85 (to L1)
+                  NOT_TAKEN
+    
+    154           LOAD_SMALL_INT           1
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                4 (progress)
+                  LOAD_CONST               3 ('mode1')
+                  STORE_SUBSCR
+    
+    155           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                7 (save_progress + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    156           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                8 (btn_mode1)
+                  LOAD_ATTR               11 (config + NULL|self)
+                  LOAD_CONST               4 ('化简模式 (1-30关) 当前进度: 1/30')
+                  LOAD_CONST               5 (('text',))
+                  CALL_KW                  1
+                  POP_TOP
+    
+    157           LOAD_GLOBAL              0 (messagebox)
+                  LOAD_ATTR               12 (showinfo)
+                  PUSH_NULL
+                  LOAD_CONST               6 ('重置成功')
+                  LOAD_CONST               7 ('化简模式进度已重置为第1关')
+                  CALL                     2
+                  POP_TOP
+                  LOAD_CONST               8 (None)
+                  RETURN_VALUE
+    
+    153   L1:     LOAD_CONST               8 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: GameLauncher.reset_mode2_progress
+      file='main.py'
+      args=('self',) posonly=0 kwonly=0
+      varnames=('self',)
+      cellvars=() freevars=()
+      stacksize=4 flags=0xc000003
+      consts:
+        [0] str = '单独重置复原模式进度为第31关'
+        [1] str = '确认重置'
+        [2] str = '确定要重置复原模式的进度吗？将回到第31关。'
+        [3] str = 'mode2'
+        [4] str = '复原模式 (31-60关) 当前进度: 1/30'
+        [5] tuple = ('text',)
+        [6] str = '重置成功'
+        [7] str = '复原模式进度已重置为第31关'
+        [8] NoneType = None
+      names=('messagebox', 'askyesno', 'progress', 'save_progress', 'btn_mode2', 'config', 'showinfo')
+      ----------------------------------------------------------------------
+    159           RESUME                   0
+    
+    161           LOAD_GLOBAL              0 (messagebox)
+                  LOAD_ATTR                2 (askyesno)
+                  PUSH_NULL
+                  LOAD_CONST               1 ('确认重置')
+                  LOAD_CONST               2 ('确定要重置复原模式的进度吗？将回到第31关。')
+                  CALL                     2
+                  TO_BOOL
+                  POP_JUMP_IF_FALSE       85 (to L1)
+                  NOT_TAKEN
+    
+    162           LOAD_SMALL_INT          31
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                4 (progress)
+                  LOAD_CONST               3 ('mode2')
+                  STORE_SUBSCR
+    
+    163           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                7 (save_progress + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    164           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                8 (btn_mode2)
+                  LOAD_ATTR               11 (config + NULL|self)
+                  LOAD_CONST               4 ('复原模式 (31-60关) 当前进度: 1/30')
+                  LOAD_CONST               5 (('text',))
+                  CALL_KW                  1
+                  POP_TOP
+    
+    165           LOAD_GLOBAL              0 (messagebox)
+                  LOAD_ATTR               12 (showinfo)
+                  PUSH_NULL
+                  LOAD_CONST               6 ('重置成功')
+                  LOAD_CONST               7 ('复原模式进度已重置为第31关')
+                  CALL                     2
+                  POP_TOP
+                  LOAD_CONST               8 (None)
+                  RETURN_VALUE
+    
+    161   L1:     LOAD_CONST               8 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: GameLauncher.reset_progress
+      file='main.py'
+      args=('self',) posonly=0 kwonly=0
+      varnames=('self',)
+      cellvars=() freevars=()
+      stacksize=4 flags=0xc000003
+      consts:
+        [0] str = '重置所有进度为初始值'
+        [1] str = '确认重置'
+        [2] str = '确定要重置所有游戏进度吗？'
+        [3] str = 'mode1'
+        [4] str = 'mode2'
+        [5] str = '化简模式 (1-30关) 当前进度: 1/30'
+        [6] tuple = ('text',)
+        [7] str = '复原模式 (31-60关) 当前进度: 1/30'
+        [8] str = '重置成功'
+        [9] str = '所有进度已重置为第1关'
+        [10] NoneType = None
+      names=('messagebox', 'askyesno', 'progress', 'save_progress', 'btn_mode1', 'config', 'btn_mode2', 'showinfo')
+      ----------------------------------------------------------------------
+    167           RESUME                   0
+    
+    169           LOAD_GLOBAL              0 (messagebox)
+                  LOAD_ATTR                2 (askyesno)
+                  PUSH_NULL
+                  LOAD_CONST               1 ('确认重置')
+                  LOAD_CONST               2 ('确定要重置所有游戏进度吗？')
+                  CALL                     2
+                  TO_BOOL
+                  POP_JUMP_IF_FALSE      109 (to L1)
+                  NOT_TAKEN
+    
+    170           LOAD_CONST               3 ('mode1')
+                  LOAD_SMALL_INT           1
+                  LOAD_CONST               4 ('mode2')
+                  LOAD_SMALL_INT          31
+                  BUILD_MAP                2
+                  LOAD_FAST_BORROW         0 (self)
+                  STORE_ATTR               2 (progress)
+    
+    171           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                7 (save_progress + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    172           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                8 (btn_mode1)
+                  LOAD_ATTR               11 (config + NULL|self)
+                  LOAD_CONST               5 ('化简模式 (1-30关) 当前进度: 1/30')
+                  LOAD_CONST               6 (('text',))
+                  CALL_KW                  1
+                  POP_TOP
+    
+    173           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR               12 (btn_mode2)
+                  LOAD_ATTR               11 (config + NULL|self)
+                  LOAD_CONST               7 ('复原模式 (31-60关) 当前进度: 1/30')
+                  LOAD_CONST               6 (('text',))
+                  CALL_KW                  1
+                  POP_TOP
+    
+    174           LOAD_GLOBAL              0 (messagebox)
+                  LOAD_ATTR               14 (showinfo)
+                  PUSH_NULL
+                  LOAD_CONST               8 ('重置成功')
+                  LOAD_CONST               9 ('所有进度已重置为第1关')
+                  CALL                     2
+                  POP_TOP
+                  LOAD_CONST              10 (None)
+                  RETURN_VALUE
+    
+    169   L1:     LOAD_CONST              10 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: GameLauncher.start_mode1
+      file='main.py'
+      args=('self', 'current_pass') posonly=0 kwonly=0
+      varnames=('self', 'current_pass', 'n', 'game', 'custom_check_win', 'back_btn')
+      cellvars=('self', 'current_pass', 'mode1_win', 'original_check_win') freevars=()
+      stacksize=7 flags=0xc000003
+      consts:
+        [0] str = '启动化简模式，current_pass 为当前已通关次数（1~30）'
+        [1] NoneType = None
+        [2] str = 'mode1'
+        [3] str = '恭喜'
+        [4] str = '已完成所有化简关卡！'
+        [5] str = '化简模式 - '
+        [6] str = '阶矩阵化为单位矩阵'
+        [7] str = '400x400'
+        [8] str = 'white'
+        [9] tuple = ('bg',)
+        [10] str = 'WM_DELETE_WINDOW'
+        [11] <code GameLauncher.start_mode1.<locals>.<lambda>>
+        [12] tuple = ('n',)
+        [13] <code GameLauncher.start_mode1.<locals>.custom_check_win>
+        [14] str = '返回主界面'
+        [15] <code GameLauncher.start_mode1.<locals>.<lambda>>
+        [16] tuple = ('text', 'font', 'command')
+        [17] float = 0.95
+        [18] str = 'se'
+        [19] tuple = ('relx', 'rely', 'anchor')
+        [20] tuple = ('Arial', 9)
+      names=('progress', 'master', 'deiconify', 'messagebox', 'showinfo', 'withdraw', 'Toplevel', 'title', 'geometry', 'configure', 'protocol', 'matrix1', 'LinearAlgebraGame', 'check_win', 'tk', 'Button', 'place')
+      ----------------------------------------------------------------------
+      --           MAKE_CELL                0 (self)
+                   MAKE_CELL                1 (current_pass)
+                   MAKE_CELL                6 (mode1_win)
+                   MAKE_CELL                7 (original_check_win)
+    
+     176           RESUME                   0
+    
+     178           LOAD_DEREF               1 (current_pass)
+                   POP_JUMP_IF_NOT_NONE    20 (to L1)
+                   NOT_TAKEN
+    
+     179           LOAD_DEREF               0 (self)
+                   LOAD_ATTR                0 (progress)
+                   LOAD_CONST               2 ('mode1')
+                   BINARY_OP               26 ([])
+                   STORE_DEREF              1 (current_pass)
+    
+     181   L1:     LOAD_DEREF               1 (current_pass)
+                   LOAD_SMALL_INT          30
+                   COMPARE_OP             148 (bool(>))
+                   POP_JUMP_IF_FALSE       52 (to L2)
+                   NOT_TAKEN
+    
+     182           LOAD_DEREF               0 (self)
+                   LOAD_ATTR                2 (master)
+                   LOAD_ATTR                5 (deiconify + NULL|self)
+                   CALL                     0
+                   POP_TOP
+    
+     183           LOAD_GLOBAL              6 (messagebox)
+                   LOAD_ATTR                8 (showinfo)
+                   PUSH_NULL
+                   LOAD_CONST               3 ('恭喜')
+                   LOAD_CONST               4 ('已完成所有化简关卡！')
+                   CALL                     2
+                   POP_TOP
+    
+     184           LOAD_CONST               1 (None)
+                   RETURN_VALUE
+    
+     187   L2:     LOAD_SMALL_INT           2
+                   LOAD_DEREF               1 (current_pass)
+                   LOAD_SMALL_INT           1
+                   BINARY_OP               10 (-)
+                   LOAD_SMALL_INT           2
+                   BINARY_OP                2 (//)
+                   BINARY_OP                0 (+)
+                   STORE_FAST               2 (n)
+    
+     188           LOAD_FAST_BORROW         2 (n)
+                   LOAD_SMALL_INT          15
+                   COMPARE_OP             148 (bool(>))
+                   POP_JUMP_IF_FALSE        3 (to L3)
+                   NOT_TAKEN
+    
+     189           LOAD_SMALL_INT          15
+                   STORE_FAST               2 (n)
+    
+     190   L3:     LOAD_DEREF               0 (self)
+                   LOAD_ATTR                2 (master)
+                   LOAD_ATTR               11 (withdraw + NULL|self)
+                   CALL                     0
+                   POP_TOP
+    
+     191           LOAD_GLOBAL             13 (Toplevel + NULL)
+                   LOAD_DEREF               0 (self)
+                   LOAD_ATTR                2 (master)
+                   CALL                     1
+                   STORE_DEREF              6 (mode1_win)
+    
+     192           LOAD_DEREF               6 (mode1_win)
+                   LOAD_ATTR               15 (title + NULL|self)
+                   LOAD_CONST               5 ('化简模式 - ')
+                   LOAD_FAST_BORROW         2 (n)
+                   FORMAT_SIMPLE
+                   LOAD_CONST               6 ('阶矩阵化为单位矩阵')
+                   BUILD_STRING             3
+                   CALL                     1
+                   POP_TOP
+    
+     194           LOAD_DEREF               6 (mode1_win)
+                   LOAD_ATTR               17 (geometry + NULL|self)
+                   LOAD_CONST               7 ('400x400')
+                   CALL                     1
+                   POP_TOP
+    
+     195           LOAD_DEREF               6 (mode1_win)
+                   LOAD_ATTR               19 (configure + NULL|self)
+                   LOAD_CONST               8 ('white')
+                   LOAD_CONST               9 (('bg',))
+                   CALL_KW                  1
+                   POP_TOP
+    
+     196           LOAD_DEREF               6 (mode1_win)
+                   LOAD_ATTR               21 (protocol + NULL|self)
+                   LOAD_CONST              10 ('WM_DELETE_WINDOW')
+                   LOAD_FAST_BORROW         6 (mode1_win)
+                   LOAD_FAST_BORROW         0 (self)
+                   BUILD_TUPLE              2
+                   LOAD_CONST              11 (<code object <lambda> at 0x0000021A10988030, file "main.py", line 196>)
+                   MAKE_FUNCTION
+                   SET_FUNCTION_ATTRIBUTE   8 (closure)
+                   CALL                     2
+                   POP_TOP
+    
+     198           LOAD_GLOBAL             22 (matrix1)
+                   LOAD_ATTR               24 (LinearAlgebraGame)
+                   PUSH_NULL
+                   LOAD_DEREF               6 (mode1_win)
+                   LOAD_FAST_BORROW         2 (n)
+                   LOAD_CONST              12 (('n',))
+                   CALL_KW                  2
+                   STORE_FAST               3 (game)
+    
+     200           LOAD_FAST_BORROW         3 (game)
+                   LOAD_ATTR               26 (check_win)
+                   STORE_DEREF              7 (original_check_win)
+    
+     202           LOAD_FAST_BORROW         1 (current_pass)
+                   LOAD_FAST_BORROW         6 (mode1_win)
+                   LOAD_FAST_BORROW         7 (original_check_win)
+                   LOAD_FAST_BORROW         0 (self)
+                   BUILD_TUPLE              4
+                   LOAD_CONST              13 (<code object custom_check_win at 0x0000021A10D3CE40, file "main.py", line 202>)
+                   MAKE_FUNCTION
+                   SET_FUNCTION_ATTRIBUTE   8 (closure)
+                   STORE_FAST               4 (custom_check_win)
+    
+     212           LOAD_FAST_BORROW_LOAD_FAST_BORROW 67 (custom_check_win, game)
+                   STORE_ATTR              13 (check_win)
+    
+     214           LOAD_GLOBAL             28 (tk)
+                   LOAD_ATTR               30 (Button)
+                   PUSH_NULL
+                   LOAD_DEREF               6 (mode1_win)
+                   LOAD_CONST              14 ('返回主界面')
+                   LOAD_CONST              20 (('Arial', 9))
+    
+     215           LOAD_FAST_BORROW         6 (mode1_win)
+                   LOAD_FAST_BORROW         0 (self)
+                   BUILD_TUPLE              2
+                   LOAD_CONST              15 (<code object <lambda> at 0x0000021A1098AE30, file "main.py", line 215>)
+                   MAKE_FUNCTION
+                   SET_FUNCTION_ATTRIBUTE   8 (closure)
+    
+     214           LOAD_CONST              16 (('text', 'font', 'command'))
+                   CALL_KW                  4
+                   STORE_FAST               5 (back_btn)
+    
+     216           LOAD_FAST_BORROW         5 (back_btn)
+                   LOAD_ATTR               33 (place + NULL|self)
+                   LOAD_CONST              17 (0.95)
+                   LOAD_CONST              17 (0.95)
+                   LOAD_CONST              18 ('se')
+                   LOAD_CONST              19 (('relx', 'rely', 'anchor'))
+                   CALL_KW                  3
+                   POP_TOP
+                   LOAD_CONST               1 (None)
+                   RETURN_VALUE
+
+      ==============================================================================
+      CODE OBJECT: GameLauncher.start_mode1.<locals>.<lambda>
+        file='main.py'
+        args=() posonly=0 kwonly=0
+        varnames=()
+        cellvars=() freevars=('mode1_win', 'self')
+        stacksize=3 flags=0x13
+        consts:
+          [0] NoneType = None
+        names=('on_game_close',)
+        ----------------------------------------------------------------------
+        --           COPY_FREE_VARS           2
+      
+       196           RESUME                   0
+                     LOAD_DEREF               1 (self)
+                     LOAD_ATTR                1 (on_game_close + NULL|self)
+                     LOAD_DEREF               0 (mode1_win)
+                     CALL                     1
+                     RETURN_VALUE
+
+      ==============================================================================
+      CODE OBJECT: GameLauncher.start_mode1.<locals>.custom_check_win
+        file='main.py'
+        args=() posonly=0 kwonly=0
+        varnames=('result',)
+        cellvars=('new_total',) freevars=('current_pass', 'mode1_win', 'original_check_win', 'self')
+        stacksize=5 flags=0x13
+        consts:
+          [0] int = 1
+          [1] <code GameLauncher.start_mode1.<locals>.custom_check_win.<locals>.<lambda>>
+        names=('update_mode1_progress', 'destroy', 'master', 'after')
+        ----------------------------------------------------------------------
+        --           COPY_FREE_VARS           4
+                     MAKE_CELL                1 (new_total)
+      
+       202           RESUME                   0
+      
+       203           LOAD_DEREF               4 (original_check_win)
+                     PUSH_NULL
+                     CALL                     0
+                     STORE_FAST               0 (result)
+      
+       204           LOAD_FAST_BORROW         0 (result)
+                     TO_BOOL
+                     POP_JUMP_IF_FALSE       76 (to L1)
+                     NOT_TAKEN
+      
+       205           LOAD_DEREF               2 (current_pass)
+                     LOAD_SMALL_INT           1
+                     BINARY_OP                0 (+)
+                     STORE_DEREF              1 (new_total)
+      
+       206           LOAD_DEREF               5 (self)
+                     LOAD_ATTR                1 (update_mode1_progress + NULL|self)
+                     LOAD_DEREF               1 (new_total)
+                     CALL                     1
+                     POP_TOP
+      
+       207           LOAD_DEREF               3 (mode1_win)
+                     LOAD_ATTR                3 (destroy + NULL|self)
+                     CALL                     0
+                     POP_TOP
+      
+       209           LOAD_DEREF               5 (self)
+                     LOAD_ATTR                4 (master)
+                     LOAD_ATTR                7 (after + NULL|self)
+                     LOAD_SMALL_INT          10
+                     LOAD_FAST_BORROW         1 (new_total)
+                     LOAD_FAST_BORROW         5 (self)
+                     BUILD_TUPLE              2
+                     LOAD_CONST               1 (<code object <lambda> at 0x0000021A1098B030, file "main.py", line 209>)
+                     MAKE_FUNCTION
+                     SET_FUNCTION_ATTRIBUTE   8 (closure)
+                     CALL                     2
+                     POP_TOP
+      
+       210   L1:     LOAD_FAST_BORROW         0 (result)
+                     RETURN_VALUE
+
+        ==============================================================================
+        CODE OBJECT: GameLauncher.start_mode1.<locals>.custom_check_win.<locals>.<lambda>
+          file='main.py'
+          args=() posonly=0 kwonly=0
+          varnames=()
+          cellvars=() freevars=('new_total', 'self')
+          stacksize=4 flags=0x13
+          consts:
+            [0] tuple = ('current_pass',)
+          names=('start_mode1',)
+          ----------------------------------------------------------------------
+          --           COPY_FREE_VARS           2
+        
+         209           RESUME                   0
+                       LOAD_DEREF               1 (self)
+                       LOAD_ATTR                1 (start_mode1 + NULL|self)
+                       LOAD_DEREF               0 (new_total)
+                       LOAD_CONST               0 (('current_pass',))
+                       CALL_KW                  1
+                       RETURN_VALUE
+
+      ==============================================================================
+      CODE OBJECT: GameLauncher.start_mode1.<locals>.<lambda>
+        file='main.py'
+        args=() posonly=0 kwonly=0
+        varnames=()
+        cellvars=() freevars=('mode1_win', 'self')
+        stacksize=3 flags=0x13
+        consts:
+          [0] NoneType = None
+        names=('on_game_close',)
+        ----------------------------------------------------------------------
+        --           COPY_FREE_VARS           2
+      
+       215           RESUME                   0
+                     LOAD_DEREF               1 (self)
+                     LOAD_ATTR                1 (on_game_close + NULL|self)
+                     LOAD_DEREF               0 (mode1_win)
+                     CALL                     1
+                     RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: GameLauncher.start_mode2
+      file='main.py'
+      args=('self', 'current_pass') posonly=0 kwonly=0
+      varnames=('self', 'current_pass', 'n', 'game', 'custom_check_win', 'back_btn')
+      cellvars=('self', 'current_pass', 'mode2_win', 'original_check_win') freevars=()
+      stacksize=7 flags=0xc000003
+      consts:
+        [0] str = '启动复原模式，current_pass 为当前已通关次数（31~60）'
+        [1] NoneType = None
+        [2] str = 'mode2'
+        [3] str = '恭喜'
+        [4] str = '已完成所有复原关卡！'
+        [5] str = '复原模式 - '
+        [6] str = '阶矩阵恢复目标矩阵'
+        [7] str = '500x400'
+        [8] str = 'white'
+        [9] tuple = ('bg',)
+        [10] str = 'WM_DELETE_WINDOW'
+        [11] <code GameLauncher.start_mode2.<locals>.<lambda>>
+        [12] tuple = ('n',)
+        [13] <code GameLauncher.start_mode2.<locals>.custom_check_win>
+        [14] str = '返回主界面'
+        [15] <code GameLauncher.start_mode2.<locals>.<lambda>>
+        [16] tuple = ('text', 'font', 'command')
+        [17] float = 0.95
+        [18] str = 'se'
+        [19] tuple = ('relx', 'rely', 'anchor')
+        [20] tuple = ('Arial', 9)
+      names=('progress', 'master', 'deiconify', 'messagebox', 'showinfo', 'withdraw', 'Toplevel', 'title', 'geometry', 'configure', 'protocol', 'matrix2', 'LinearAlgebraGame', 'check_win', 'tk', 'Button', 'place')
+      ----------------------------------------------------------------------
+      --           MAKE_CELL                0 (self)
+                   MAKE_CELL                1 (current_pass)
+                   MAKE_CELL                6 (mode2_win)
+                   MAKE_CELL                7 (original_check_win)
+    
+     218           RESUME                   0
+    
+     220           LOAD_DEREF               1 (current_pass)
+                   POP_JUMP_IF_NOT_NONE    20 (to L1)
+                   NOT_TAKEN
+    
+     221           LOAD_DEREF               0 (self)
+                   LOAD_ATTR                0 (progress)
+                   LOAD_CONST               2 ('mode2')
+                   BINARY_OP               26 ([])
+                   STORE_DEREF              1 (current_pass)
+    
+     223   L1:     LOAD_DEREF               1 (current_pass)
+                   LOAD_SMALL_INT          60
+                   COMPARE_OP             148 (bool(>))
+                   POP_JUMP_IF_FALSE       52 (to L2)
+                   NOT_TAKEN
+    
+     224           LOAD_DEREF               0 (self)
+                   LOAD_ATTR                2 (master)
+                   LOAD_ATTR                5 (deiconify + NULL|self)
+                   CALL                     0
+                   POP_TOP
+    
+     225           LOAD_GLOBAL              6 (messagebox)
+                   LOAD_ATTR                8 (showinfo)
+                   PUSH_NULL
+                   LOAD_CONST               3 ('恭喜')
+                   LOAD_CONST               4 ('已完成所有复原关卡！')
+                   CALL                     2
+                   POP_TOP
+    
+     226           LOAD_CONST               1 (None)
+                   RETURN_VALUE
+    
+     228   L2:     LOAD_SMALL_INT           2
+                   LOAD_DEREF               1 (current_pass)
+                   LOAD_SMALL_INT          31
+                   BINARY_OP               10 (-)
+                   LOAD_SMALL_INT           2
+                   BINARY_OP                2 (//)
+                   BINARY_OP                0 (+)
+                   STORE_FAST               2 (n)
+    
+     229           LOAD_FAST_BORROW         2 (n)
+                   LOAD_SMALL_INT          15
+                   COMPARE_OP             148 (bool(>))
+                   POP_JUMP_IF_FALSE        3 (to L3)
+                   NOT_TAKEN
+    
+     230           LOAD_SMALL_INT          15
+                   STORE_FAST               2 (n)
+    
+     231   L3:     LOAD_DEREF               0 (self)
+                   LOAD_ATTR                2 (master)
+                   LOAD_ATTR               11 (withdraw + NULL|self)
+                   CALL                     0
+                   POP_TOP
+    
+     232           LOAD_GLOBAL             13 (Toplevel + NULL)
+                   LOAD_DEREF               0 (self)
+                   LOAD_ATTR                2 (master)
+                   CALL                     1
+                   STORE_DEREF              6 (mode2_win)
+    
+     233           LOAD_DEREF               6 (mode2_win)
+                   LOAD_ATTR               15 (title + NULL|self)
+                   LOAD_CONST               5 ('复原模式 - ')
+                   LOAD_FAST_BORROW         2 (n)
+                   FORMAT_SIMPLE
+                   LOAD_CONST               6 ('阶矩阵恢复目标矩阵')
+                   BUILD_STRING             3
+                   CALL                     1
+                   POP_TOP
+    
+     234           LOAD_DEREF               6 (mode2_win)
+                   LOAD_ATTR               17 (geometry + NULL|self)
+                   LOAD_CONST               7 ('500x400')
+                   CALL                     1
+                   POP_TOP
+    
+     235           LOAD_DEREF               6 (mode2_win)
+                   LOAD_ATTR               19 (configure + NULL|self)
+                   LOAD_CONST               8 ('white')
+                   LOAD_CONST               9 (('bg',))
+                   CALL_KW                  1
+                   POP_TOP
+    
+     236           LOAD_DEREF               6 (mode2_win)
+                   LOAD_ATTR               21 (protocol + NULL|self)
+                   LOAD_CONST              10 ('WM_DELETE_WINDOW')
+                   LOAD_FAST_BORROW         6 (mode2_win)
+                   LOAD_FAST_BORROW         0 (self)
+                   BUILD_TUPLE              2
+                   LOAD_CONST              11 (<code object <lambda> at 0x0000021A1098B230, file "main.py", line 236>)
+                   MAKE_FUNCTION
+                   SET_FUNCTION_ATTRIBUTE   8 (closure)
+                   CALL                     2
+                   POP_TOP
+    
+     238           LOAD_GLOBAL             22 (matrix2)
+                   LOAD_ATTR               24 (LinearAlgebraGame)
+                   PUSH_NULL
+                   LOAD_DEREF               6 (mode2_win)
+                   LOAD_FAST_BORROW         2 (n)
+                   LOAD_CONST              12 (('n',))
+                   CALL_KW                  2
+                   STORE_FAST               3 (game)
+    
+     240           LOAD_FAST_BORROW         3 (game)
+                   LOAD_ATTR               26 (check_win)
+                   STORE_DEREF              7 (original_check_win)
+    
+     242           LOAD_FAST_BORROW         1 (current_pass)
+                   LOAD_FAST_BORROW         6 (mode2_win)
+                   LOAD_FAST_BORROW         7 (original_check_win)
+                   LOAD_FAST_BORROW         0 (self)
+                   BUILD_TUPLE              4
+                   LOAD_CONST              13 (<code object custom_check_win at 0x0000021A10D3CFD0, file "main.py", line 242>)
+                   MAKE_FUNCTION
+                   SET_FUNCTION_ATTRIBUTE   8 (closure)
+                   STORE_FAST               4 (custom_check_win)
+    
+     251           LOAD_FAST_BORROW_LOAD_FAST_BORROW 67 (custom_check_win, game)
+                   STORE_ATTR              13 (check_win)
+    
+     253           LOAD_GLOBAL             28 (tk)
+                   LOAD_ATTR               30 (Button)
+                   PUSH_NULL
+                   LOAD_DEREF               6 (mode2_win)
+                   LOAD_CONST              14 ('返回主界面')
+                   LOAD_CONST              20 (('Arial', 9))
+    
+     254           LOAD_FAST_BORROW         6 (mode2_win)
+                   LOAD_FAST_BORROW         0 (self)
+                   BUILD_TUPLE              2
+                   LOAD_CONST              15 (<code object <lambda> at 0x0000021A1098A630, file "main.py", line 254>)
+                   MAKE_FUNCTION
+                   SET_FUNCTION_ATTRIBUTE   8 (closure)
+    
+     253           LOAD_CONST              16 (('text', 'font', 'command'))
+                   CALL_KW                  4
+                   STORE_FAST               5 (back_btn)
+    
+     255           LOAD_FAST_BORROW         5 (back_btn)
+                   LOAD_ATTR               33 (place + NULL|self)
+                   LOAD_CONST              17 (0.95)
+                   LOAD_CONST              17 (0.95)
+                   LOAD_CONST              18 ('se')
+                   LOAD_CONST              19 (('relx', 'rely', 'anchor'))
+                   CALL_KW                  3
+                   POP_TOP
+                   LOAD_CONST               1 (None)
+                   RETURN_VALUE
+
+      ==============================================================================
+      CODE OBJECT: GameLauncher.start_mode2.<locals>.<lambda>
+        file='main.py'
+        args=() posonly=0 kwonly=0
+        varnames=()
+        cellvars=() freevars=('mode2_win', 'self')
+        stacksize=3 flags=0x13
+        consts:
+          [0] NoneType = None
+        names=('on_game_close',)
+        ----------------------------------------------------------------------
+        --           COPY_FREE_VARS           2
+      
+       236           RESUME                   0
+                     LOAD_DEREF               1 (self)
+                     LOAD_ATTR                1 (on_game_close + NULL|self)
+                     LOAD_DEREF               0 (mode2_win)
+                     CALL                     1
+                     RETURN_VALUE
+
+      ==============================================================================
+      CODE OBJECT: GameLauncher.start_mode2.<locals>.custom_check_win
+        file='main.py'
+        args=() posonly=0 kwonly=0
+        varnames=('result',)
+        cellvars=('new_total',) freevars=('current_pass', 'mode2_win', 'original_check_win', 'self')
+        stacksize=5 flags=0x13
+        consts:
+          [0] int = 1
+          [1] <code GameLauncher.start_mode2.<locals>.custom_check_win.<locals>.<lambda>>
+        names=('update_mode2_progress', 'destroy', 'master', 'after')
+        ----------------------------------------------------------------------
+        --           COPY_FREE_VARS           4
+                     MAKE_CELL                1 (new_total)
+      
+       242           RESUME                   0
+      
+       243           LOAD_DEREF               4 (original_check_win)
+                     PUSH_NULL
+                     CALL                     0
+                     STORE_FAST               0 (result)
+      
+       244           LOAD_FAST_BORROW         0 (result)
+                     TO_BOOL
+                     POP_JUMP_IF_FALSE       76 (to L1)
+                     NOT_TAKEN
+      
+       245           LOAD_DEREF               2 (current_pass)
+                     LOAD_SMALL_INT           1
+                     BINARY_OP                0 (+)
+                     STORE_DEREF              1 (new_total)
+      
+       246           LOAD_DEREF               5 (self)
+                     LOAD_ATTR                1 (update_mode2_progress + NULL|self)
+                     LOAD_DEREF               1 (new_total)
+                     CALL                     1
+                     POP_TOP
+      
+       247           LOAD_DEREF               3 (mode2_win)
+                     LOAD_ATTR                3 (destroy + NULL|self)
+                     CALL                     0
+                     POP_TOP
+      
+       248           LOAD_DEREF               5 (self)
+                     LOAD_ATTR                4 (master)
+                     LOAD_ATTR                7 (after + NULL|self)
+                     LOAD_SMALL_INT          10
+                     LOAD_FAST_BORROW         1 (new_total)
+                     LOAD_FAST_BORROW         5 (self)
+                     BUILD_TUPLE              2
+                     LOAD_CONST               1 (<code object <lambda> at 0x0000021A1098A530, file "main.py", line 248>)
+                     MAKE_FUNCTION
+                     SET_FUNCTION_ATTRIBUTE   8 (closure)
+                     CALL                     2
+                     POP_TOP
+      
+       249   L1:     LOAD_FAST_BORROW         0 (result)
+                     RETURN_VALUE
+
+        ==============================================================================
+        CODE OBJECT: GameLauncher.start_mode2.<locals>.custom_check_win.<locals>.<lambda>
+          file='main.py'
+          args=() posonly=0 kwonly=0
+          varnames=()
+          cellvars=() freevars=('new_total', 'self')
+          stacksize=4 flags=0x13
+          consts:
+            [0] tuple = ('current_pass',)
+          names=('start_mode2',)
+          ----------------------------------------------------------------------
+          --           COPY_FREE_VARS           2
+        
+         248           RESUME                   0
+                       LOAD_DEREF               1 (self)
+                       LOAD_ATTR                1 (start_mode2 + NULL|self)
+                       LOAD_DEREF               0 (new_total)
+                       LOAD_CONST               0 (('current_pass',))
+                       CALL_KW                  1
+                       RETURN_VALUE
+
+      ==============================================================================
+      CODE OBJECT: GameLauncher.start_mode2.<locals>.<lambda>
+        file='main.py'
+        args=() posonly=0 kwonly=0
+        varnames=()
+        cellvars=() freevars=('mode2_win', 'self')
+        stacksize=3 flags=0x13
+        consts:
+          [0] NoneType = None
+        names=('on_game_close',)
+        ----------------------------------------------------------------------
+        --           COPY_FREE_VARS           2
+      
+       254           RESUME                   0
+                     LOAD_DEREF               1 (self)
+                     LOAD_ATTR                1 (on_game_close + NULL|self)
+                     LOAD_DEREF               0 (mode2_win)
+                     CALL                     1
+                     RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: GameLauncher.start_mode3
+      file='main.py'
+      args=('self',) posonly=0 kwonly=0
+      varnames=('self',)
+      cellvars=() freevars=()
+      stacksize=4 flags=0xc000003
+      consts:
+        [0] str = '启动求逆模式，无需关卡进度'
+        [1] tuple = ('main_window',)
+        [2] NoneType = None
+      names=('master', 'withdraw', 'matrix3', 'start_custom_game')
+      ----------------------------------------------------------------------
+    257           RESUME                   0
+    
+    259           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (master)
+                  LOAD_ATTR                3 (withdraw + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    261           LOAD_GLOBAL              4 (matrix3)
+                  LOAD_ATTR                6 (start_custom_game)
+                  PUSH_NULL
+                  LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                0 (master)
+                  LOAD_CONST               1 (('main_window',))
+                  CALL_KW                  1
+                  POP_TOP
+                  LOAD_CONST               2 (None)
+                  RETURN_VALUE
+
+    ==============================================================================
+    CODE OBJECT: GameLauncher.on_game_close
+      file='main.py'
+      args=('self', 'game_win') posonly=0 kwonly=0
+      varnames=('self', 'game_win')
+      cellvars=() freevars=()
+      stacksize=2 flags=0xc000003
+      consts:
+        [0] str = '游戏窗口关闭时，重新显示主窗口'
+        [1] NoneType = None
+      names=('destroy', 'master', 'deiconify')
+      ----------------------------------------------------------------------
+    263           RESUME                   0
+    
+    265           LOAD_FAST_BORROW         1 (game_win)
+                  LOAD_ATTR                1 (destroy + NULL|self)
+                  CALL                     0
+                  POP_TOP
+    
+    266           LOAD_FAST_BORROW         0 (self)
+                  LOAD_ATTR                2 (master)
+                  LOAD_ATTR                5 (deiconify + NULL|self)
+                  CALL                     0
+                  POP_TOP
+                  LOAD_CONST               1 (None)
+                  RETURN_VALUE

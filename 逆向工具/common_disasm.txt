@@ -1,0 +1,816 @@
+
+==============================================================================
+CODE OBJECT: <module>
+  file='common.py'
+  args=() posonly=0 kwonly=0
+  varnames=()
+  cellvars=() freevars=()
+  stacksize=2 flags=0x0
+  consts:
+    [0] int = 0
+    [1] NoneType = None
+    [2] tuple = ('Fraction',)
+    [3] <code create_identity>
+    [4] <code is_identity>
+    [5] <code is_invertible>
+    [6] <code generate_invertible_matrix>
+    [7] <code matrices_equal>
+    [8] <code swap_rows>
+    [9] <code row_add>
+    [10] <code row_sub>
+    [11] <code row_scale>
+    [12] <code row_divide>
+    [13] <code row_negate>
+    [14] tuple = (1,)
+  names=('random', 'fractions', 'Fraction', 'create_identity', 'is_identity', 'is_invertible', 'generate_invertible_matrix', 'matrices_equal', 'swap_rows', 'row_add', 'row_sub', 'row_scale', 'row_divide', 'row_negate')
+  ----------------------------------------------------------------------
+  0           RESUME                   0
+
+ 10           LOAD_SMALL_INT           0
+              LOAD_CONST               1 (None)
+              IMPORT_NAME              0 (random)
+              STORE_NAME               0 (random)
+
+ 11           LOAD_SMALL_INT           0
+              LOAD_CONST               2 (('Fraction',))
+              IMPORT_NAME              1 (fractions)
+              IMPORT_FROM              2 (Fraction)
+              STORE_NAME               2 (Fraction)
+              POP_TOP
+
+ 14           LOAD_CONST               3 (<code object create_identity at 0x00000247EA61CE40, file "common.py", line 14>)
+              MAKE_FUNCTION
+              STORE_NAME               3 (create_identity)
+
+ 19           LOAD_CONST               4 (<code object is_identity at 0x00000247EA0AA3A0, file "common.py", line 19>)
+              MAKE_FUNCTION
+              STORE_NAME               4 (is_identity)
+
+ 33           LOAD_CONST               5 (<code object is_invertible at 0x00000247EA3967A0, file "common.py", line 33>)
+              MAKE_FUNCTION
+              STORE_NAME               5 (is_invertible)
+
+ 53           LOAD_CONST               6 (<code object generate_invertible_matrix at 0x00000247EA04E4F0, file "common.py", line 53>)
+              MAKE_FUNCTION
+              STORE_NAME               6 (generate_invertible_matrix)
+
+ 61           LOAD_CONST               7 (<code object matrices_equal at 0x00000247EA065E30, file "common.py", line 61>)
+              MAKE_FUNCTION
+              STORE_NAME               7 (matrices_equal)
+
+ 71           LOAD_CONST               8 (<code object swap_rows at 0x00000247EA26AE30, file "common.py", line 71>)
+              MAKE_FUNCTION
+              STORE_NAME               8 (swap_rows)
+
+ 76           LOAD_CONST              14 ((1,))
+              LOAD_CONST               9 (<code object row_add at 0x00000247EA0A2FA0, file "common.py", line 76>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE   1 (defaults)
+              STORE_NAME               9 (row_add)
+
+ 83           LOAD_CONST              14 ((1,))
+              LOAD_CONST              10 (<code object row_sub at 0x00000247EA0A3560, file "common.py", line 83>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE   1 (defaults)
+              STORE_NAME              10 (row_sub)
+
+ 90           LOAD_CONST              11 (<code object row_scale at 0x00000247EA2B8570, file "common.py", line 90>)
+              MAKE_FUNCTION
+              STORE_NAME              11 (row_scale)
+
+ 97           LOAD_CONST              12 (<code object row_divide at 0x00000247EA2B8AB0, file "common.py", line 97>)
+              MAKE_FUNCTION
+              STORE_NAME              12 (row_divide)
+
+104           LOAD_CONST              13 (<code object row_negate at 0x00000247EA2B8960, file "common.py", line 104>)
+              MAKE_FUNCTION
+              STORE_NAME              13 (row_negate)
+              LOAD_CONST               1 (None)
+              RETURN_VALUE
+
+  ==============================================================================
+  CODE OBJECT: create_identity
+    file='common.py'
+    args=('n',) posonly=0 kwonly=0
+    varnames=('n', 'i', 'j')
+    cellvars=() freevars=()
+    stacksize=10 flags=0x4000003
+    consts:
+      [0] str = '生成 n 阶单位矩阵'
+    names=('range', 'Fraction')
+    ----------------------------------------------------------------------
+    14            RESUME                   0
+  
+    16            LOAD_GLOBAL              1 (range + NULL)
+                  LOAD_FAST_BORROW         0 (n)
+                  CALL                     1
+                  GET_ITER
+                  LOAD_FAST_AND_CLEAR      1 (i)
+                  LOAD_FAST_AND_CLEAR      2 (j)
+                  SWAP                     3
+          L1:     BUILD_LIST               0
+                  SWAP                     2
+          L2:     FOR_ITER                56 (to L9)
+                  STORE_FAST               1 (i)
+                  LOAD_GLOBAL              1 (range + NULL)
+                  LOAD_FAST_BORROW         0 (n)
+                  CALL                     1
+                  GET_ITER
+                  LOAD_FAST_AND_CLEAR      2 (j)
+                  SWAP                     2
+          L3:     BUILD_LIST               0
+                  SWAP                     2
+          L4:     FOR_ITER                31 (to L7)
+                  STORE_FAST_LOAD_FAST    33 (j, i)
+                  LOAD_FAST_BORROW         2 (j)
+                  COMPARE_OP              88 (bool(==))
+                  POP_JUMP_IF_FALSE       12 (to L5)
+                  NOT_TAKEN
+                  LOAD_GLOBAL              3 (Fraction + NULL)
+                  LOAD_SMALL_INT           1
+                  CALL                     1
+                  JUMP_FORWARD            10 (to L6)
+          L5:     LOAD_GLOBAL              3 (Fraction + NULL)
+                  LOAD_SMALL_INT           0
+                  CALL                     1
+          L6:     LIST_APPEND              2
+                  JUMP_BACKWARD           33 (to L4)
+          L7:     END_FOR
+                  POP_ITER
+          L8:     SWAP                     2
+                  STORE_FAST               2 (j)
+                  LIST_APPEND              2
+                  JUMP_BACKWARD           58 (to L2)
+          L9:     END_FOR
+                  POP_ITER
+         L10:     SWAP                     3
+                  STORE_FAST               2 (j)
+                  STORE_FAST               1 (i)
+                  RETURN_VALUE
+  
+    --   L11:     SWAP                     2
+                  POP_TOP
+  
+    16            SWAP                     2
+                  STORE_FAST               2 (j)
+                  RERAISE                  0
+  
+    --   L12:     SWAP                     2
+                  POP_TOP
+  
+    16            SWAP                     3
+                  STORE_FAST               2 (j)
+                  STORE_FAST               1 (i)
+                  RERAISE                  0
+  ExceptionTable:
+    L1 to L3 -> L12 [3]
+    L3 to L8 -> L11 [6]
+    L8 to L10 -> L12 [3]
+    L11 to L12 -> L12 [3]
+
+  ==============================================================================
+  CODE OBJECT: is_identity
+    file='common.py'
+    args=('mat',) posonly=0 kwonly=0
+    varnames=('mat', 'n', 'i', 'j')
+    cellvars=() freevars=()
+    stacksize=4 flags=0x4000003
+    consts:
+      [0] str = '判断矩阵是否为单位矩阵'
+      [1] bool = False
+      [2] bool = True
+    names=('len', 'range')
+    ----------------------------------------------------------------------
+   19           RESUME                   0
+  
+   21           LOAD_GLOBAL              1 (len + NULL)
+                LOAD_FAST_BORROW         0 (mat)
+                CALL                     1
+                STORE_FAST               1 (n)
+  
+   22           LOAD_GLOBAL              3 (range + NULL)
+                LOAD_FAST_BORROW         1 (n)
+                CALL                     1
+                GET_ITER
+        L1:     FOR_ITER                77 (to L7)
+                STORE_FAST               2 (i)
+  
+   23           LOAD_GLOBAL              3 (range + NULL)
+                LOAD_FAST_BORROW         1 (n)
+                CALL                     1
+                GET_ITER
+        L2:     FOR_ITER                59 (to L6)
+                STORE_FAST               3 (j)
+  
+   24           LOAD_FAST_BORROW_LOAD_FAST_BORROW 35 (i, j)
+                COMPARE_OP              88 (bool(==))
+                POP_JUMP_IF_FALSE       27 (to L4)
+                NOT_TAKEN
+  
+   25           LOAD_FAST_BORROW_LOAD_FAST_BORROW 2 (mat, i)
+                BINARY_OP               26 ([])
+                LOAD_FAST_BORROW         3 (j)
+                BINARY_OP               26 ([])
+                LOAD_SMALL_INT           1
+                COMPARE_OP             119 (bool(!=))
+                POP_JUMP_IF_FALSE        5 (to L3)
+                NOT_TAKEN
+  
+   26           POP_TOP
+                POP_TOP
+                LOAD_CONST               1 (False)
+                RETURN_VALUE
+  
+   25   L3:     JUMP_BACKWARD           35 (to L2)
+  
+   28   L4:     LOAD_FAST_BORROW_LOAD_FAST_BORROW 2 (mat, i)
+                BINARY_OP               26 ([])
+                LOAD_FAST_BORROW         3 (j)
+                BINARY_OP               26 ([])
+                LOAD_SMALL_INT           0
+                COMPARE_OP             119 (bool(!=))
+                POP_JUMP_IF_TRUE         3 (to L5)
+                NOT_TAKEN
+                JUMP_BACKWARD           57 (to L2)
+  
+   29   L5:     POP_TOP
+                POP_TOP
+                LOAD_CONST               1 (False)
+                RETURN_VALUE
+  
+   23   L6:     END_FOR
+                POP_ITER
+                JUMP_BACKWARD           79 (to L1)
+  
+   22   L7:     END_FOR
+                POP_ITER
+  
+   30           LOAD_CONST               2 (True)
+                RETURN_VALUE
+
+  ==============================================================================
+  CODE OBJECT: is_invertible
+    file='common.py'
+    args=('mat',) posonly=0 kwonly=0
+    varnames=('mat', 'n', 'row', 'a', 'col', 'pivot', 'factor', 'k')
+    cellvars=() freevars=()
+    stacksize=9 flags=0x4000003
+    consts:
+      [0] str = '判断矩阵是否可逆（高斯消元，检查秩）'
+      [1] slice = slice(None, None, None)
+      [2] bool = False
+      [3] bool = True
+      [4] int = -1
+    names=('len', 'range')
+    ----------------------------------------------------------------------
+    33            RESUME                   0
+  
+    35            LOAD_GLOBAL              1 (len + NULL)
+                  LOAD_FAST_BORROW         0 (mat)
+                  CALL                     1
+                  STORE_FAST               1 (n)
+  
+    36            LOAD_FAST_BORROW         0 (mat)
+                  GET_ITER
+                  LOAD_FAST_AND_CLEAR      2 (row)
+                  SWAP                     2
+          L1:     BUILD_LIST               0
+                  SWAP                     2
+          L2:     FOR_ITER                11 (to L3)
+                  STORE_FAST_LOAD_FAST    34 (row, row)
+                  LOAD_CONST               1 (slice(None, None, None))
+                  BINARY_OP               26 ([])
+                  LIST_APPEND              2
+                  JUMP_BACKWARD           13 (to L2)
+          L3:     END_FOR
+                  POP_ITER
+          L4:     STORE_FAST               3 (a)
+                  STORE_FAST               2 (row)
+  
+    37            LOAD_GLOBAL              3 (range + NULL)
+                  LOAD_FAST_BORROW         1 (n)
+                  CALL                     1
+                  GET_ITER
+          L5:     FOR_ITER               204 (to L15)
+                  STORE_FAST               4 (col)
+  
+    38            LOAD_CONST               4 (-1)
+                  STORE_FAST               5 (pivot)
+  
+    39            LOAD_GLOBAL              3 (range + NULL)
+                  LOAD_FAST_BORROW_LOAD_FAST_BORROW 65 (col, n)
+                  CALL                     2
+                  GET_ITER
+          L6:     FOR_ITER                27 (to L8)
+                  STORE_FAST               2 (row)
+  
+    40            LOAD_FAST_BORROW_LOAD_FAST_BORROW 50 (a, row)
+                  BINARY_OP               26 ([])
+                  LOAD_FAST_BORROW         4 (col)
+                  BINARY_OP               26 ([])
+                  LOAD_SMALL_INT           0
+                  COMPARE_OP             119 (bool(!=))
+                  POP_JUMP_IF_TRUE         3 (to L7)
+                  NOT_TAKEN
+                  JUMP_BACKWARD           25 (to L6)
+  
+    41    L7:     LOAD_FAST                2 (row)
+                  STORE_FAST               5 (pivot)
+  
+    42            POP_TOP
+                  JUMP_FORWARD             2 (to L9)
+  
+    39    L8:     END_FOR
+                  POP_ITER
+  
+    43    L9:     LOAD_FAST_BORROW         5 (pivot)
+                  LOAD_CONST               4 (-1)
+                  COMPARE_OP              88 (bool(==))
+                  POP_JUMP_IF_FALSE        4 (to L10)
+                  NOT_TAKEN
+  
+    44            POP_TOP
+                  LOAD_CONST               2 (False)
+                  RETURN_VALUE
+  
+    45   L10:     LOAD_FAST_BORROW_LOAD_FAST_BORROW 53 (a, pivot)
+                  BINARY_OP               26 ([])
+                  LOAD_FAST_BORROW_LOAD_FAST_BORROW 52 (a, col)
+                  BINARY_OP               26 ([])
+                  SWAP                     2
+                  LOAD_FAST_BORROW_LOAD_FAST_BORROW 52 (a, col)
+                  STORE_SUBSCR
+                  LOAD_FAST_BORROW_LOAD_FAST_BORROW 53 (a, pivot)
+                  STORE_SUBSCR
+  
+    46            LOAD_GLOBAL              3 (range + NULL)
+                  LOAD_FAST_BORROW         4 (col)
+                  LOAD_SMALL_INT           1
+                  BINARY_OP                0 (+)
+                  LOAD_FAST_BORROW         1 (n)
+                  CALL                     2
+                  GET_ITER
+         L11:     FOR_ITER               103 (to L14)
+                  STORE_FAST               2 (row)
+  
+    47            LOAD_FAST_BORROW_LOAD_FAST_BORROW 50 (a, row)
+                  BINARY_OP               26 ([])
+                  LOAD_FAST_BORROW         4 (col)
+                  BINARY_OP               26 ([])
+                  LOAD_FAST_BORROW_LOAD_FAST_BORROW 52 (a, col)
+                  BINARY_OP               26 ([])
+                  LOAD_FAST_BORROW         4 (col)
+                  BINARY_OP               26 ([])
+                  BINARY_OP               11 (/)
+                  STORE_FAST               6 (factor)
+  
+    48            LOAD_GLOBAL              3 (range + NULL)
+                  LOAD_FAST_BORROW_LOAD_FAST_BORROW 65 (col, n)
+                  CALL                     2
+                  GET_ITER
+         L12:     FOR_ITER                50 (to L13)
+                  STORE_FAST               7 (k)
+  
+    49            LOAD_FAST_BORROW_LOAD_FAST_BORROW 50 (a, row)
+                  BINARY_OP               26 ([])
+                  LOAD_FAST_BORROW         7 (k)
+                  COPY                     2
+                  COPY                     2
+                  BINARY_OP               26 ([])
+                  LOAD_FAST_BORROW_LOAD_FAST_BORROW 99 (factor, a)
+                  LOAD_FAST_BORROW         4 (col)
+                  BINARY_OP               26 ([])
+                  LOAD_FAST_BORROW         7 (k)
+                  BINARY_OP               26 ([])
+                  BINARY_OP                5 (*)
+                  BINARY_OP               23 (-=)
+                  SWAP                     3
+                  SWAP                     2
+                  STORE_SUBSCR
+                  JUMP_BACKWARD           52 (to L12)
+  
+    48   L13:     END_FOR
+                  POP_ITER
+                  JUMP_BACKWARD          105 (to L11)
+  
+    46   L14:     END_FOR
+                  POP_ITER
+                  JUMP_BACKWARD          206 (to L5)
+  
+    37   L15:     END_FOR
+                  POP_ITER
+  
+    50            LOAD_CONST               3 (True)
+                  RETURN_VALUE
+  
+    --   L16:     SWAP                     2
+                  POP_TOP
+  
+    36            SWAP                     2
+                  STORE_FAST               2 (row)
+                  RERAISE                  0
+  ExceptionTable:
+    L1 to L4 -> L16 [2]
+
+  ==============================================================================
+  CODE OBJECT: generate_invertible_matrix
+    file='common.py'
+    args=('n',) posonly=0 kwonly=0
+    varnames=('n', '_', 'mat')
+    cellvars=() freevars=()
+    stacksize=12 flags=0x4000003
+    consts:
+      [0] str = '生成 n×n 可逆整数矩阵（元素范围 -3..3），若不可逆则重试'
+      [1] int = -3
+    names=('range', 'Fraction', 'random', 'randint', 'is_invertible')
+    ----------------------------------------------------------------------
+    53            RESUME                   0
+  
+    55    L1:     NOP
+  
+    56            LOAD_GLOBAL              1 (range + NULL)
+                  LOAD_FAST_BORROW         0 (n)
+                  CALL                     1
+                  GET_ITER
+                  LOAD_FAST_AND_CLEAR      1 (_)
+                  SWAP                     2
+          L2:     BUILD_LIST               0
+                  SWAP                     2
+          L3:     FOR_ITER                60 (to L8)
+                  STORE_FAST               1 (_)
+                  LOAD_GLOBAL              1 (range + NULL)
+                  LOAD_FAST_BORROW         0 (n)
+                  CALL                     1
+                  GET_ITER
+                  LOAD_FAST_AND_CLEAR      1 (_)
+                  SWAP                     2
+          L4:     BUILD_LIST               0
+                  SWAP                     2
+          L5:     FOR_ITER                35 (to L6)
+                  STORE_FAST               1 (_)
+                  LOAD_GLOBAL              3 (Fraction + NULL)
+                  LOAD_GLOBAL              4 (random)
+                  LOAD_ATTR                6 (randint)
+                  PUSH_NULL
+                  LOAD_CONST               1 (-3)
+                  LOAD_SMALL_INT           3
+                  CALL                     2
+                  CALL                     1
+                  LIST_APPEND              2
+                  JUMP_BACKWARD           37 (to L5)
+          L6:     END_FOR
+                  POP_ITER
+          L7:     SWAP                     2
+                  STORE_FAST               1 (_)
+                  LIST_APPEND              2
+                  JUMP_BACKWARD           62 (to L3)
+          L8:     END_FOR
+                  POP_ITER
+          L9:     STORE_FAST               2 (mat)
+                  STORE_FAST               1 (_)
+  
+    57            LOAD_GLOBAL              9 (is_invertible + NULL)
+                  LOAD_FAST_BORROW         2 (mat)
+                  CALL                     1
+                  TO_BOOL
+                  POP_JUMP_IF_TRUE         3 (to L10)
+                  NOT_TAKEN
+                  JUMP_BACKWARD          101 (to L1)
+  
+    58   L10:     LOAD_FAST_BORROW         2 (mat)
+                  RETURN_VALUE
+  
+    --   L11:     SWAP                     2
+                  POP_TOP
+  
+    56            SWAP                     2
+                  STORE_FAST               1 (_)
+                  RERAISE                  0
+  
+    --   L12:     SWAP                     2
+                  POP_TOP
+  
+    56            SWAP                     2
+                  STORE_FAST               1 (_)
+                  RERAISE                  0
+  ExceptionTable:
+    L2 to L4 -> L12 [2]
+    L4 to L7 -> L11 [5]
+    L7 to L9 -> L12 [2]
+    L11 to L12 -> L12 [2]
+
+  ==============================================================================
+  CODE OBJECT: matrices_equal
+    file='common.py'
+    args=('mat1', 'mat2') posonly=0 kwonly=0
+    varnames=('mat1', 'mat2', 'n', 'i', 'j')
+    cellvars=() freevars=()
+    stacksize=5 flags=0x4000003
+    consts:
+      [0] str = '判断两个矩阵是否相等'
+      [1] bool = False
+      [2] bool = True
+    names=('len', 'range')
+    ----------------------------------------------------------------------
+   61           RESUME                   0
+  
+   63           LOAD_GLOBAL              1 (len + NULL)
+                LOAD_FAST_BORROW         0 (mat1)
+                CALL                     1
+                STORE_FAST               2 (n)
+  
+   64           LOAD_GLOBAL              3 (range + NULL)
+                LOAD_FAST_BORROW         2 (n)
+                CALL                     1
+                GET_ITER
+        L1:     FOR_ITER                58 (to L5)
+                STORE_FAST               3 (i)
+  
+   65           LOAD_GLOBAL              3 (range + NULL)
+                LOAD_FAST_BORROW         2 (n)
+                CALL                     1
+                GET_ITER
+        L2:     FOR_ITER                40 (to L4)
+                STORE_FAST               4 (j)
+  
+   66           LOAD_FAST_BORROW_LOAD_FAST_BORROW 3 (mat1, i)
+                BINARY_OP               26 ([])
+                LOAD_FAST_BORROW         4 (j)
+                BINARY_OP               26 ([])
+                LOAD_FAST_BORROW_LOAD_FAST_BORROW 19 (mat2, i)
+                BINARY_OP               26 ([])
+                LOAD_FAST_BORROW         4 (j)
+                BINARY_OP               26 ([])
+                COMPARE_OP             119 (bool(!=))
+                POP_JUMP_IF_TRUE         3 (to L3)
+                NOT_TAKEN
+                JUMP_BACKWARD           38 (to L2)
+  
+   67   L3:     POP_TOP
+                POP_TOP
+                LOAD_CONST               1 (False)
+                RETURN_VALUE
+  
+   65   L4:     END_FOR
+                POP_ITER
+                JUMP_BACKWARD           60 (to L1)
+  
+   64   L5:     END_FOR
+                POP_ITER
+  
+   68           LOAD_CONST               2 (True)
+                RETURN_VALUE
+
+  ==============================================================================
+  CODE OBJECT: swap_rows
+    file='common.py'
+    args=('mat', 'i', 'j') posonly=0 kwonly=0
+    varnames=('mat', 'i', 'j')
+    cellvars=() freevars=()
+    stacksize=4 flags=0x4000003
+    consts:
+      [0] str = '交换矩阵的两行'
+      [1] NoneType = None
+    names=()
+    ----------------------------------------------------------------------
+   71           RESUME                   0
+  
+   73           LOAD_FAST_BORROW_LOAD_FAST_BORROW 2 (mat, j)
+                BINARY_OP               26 ([])
+                LOAD_FAST_BORROW_LOAD_FAST_BORROW 1 (mat, i)
+                BINARY_OP               26 ([])
+                SWAP                     2
+                LOAD_FAST_BORROW_LOAD_FAST_BORROW 1 (mat, i)
+                STORE_SUBSCR
+                LOAD_FAST_BORROW_LOAD_FAST_BORROW 2 (mat, j)
+                STORE_SUBSCR
+                LOAD_CONST               1 (None)
+                RETURN_VALUE
+
+  ==============================================================================
+  CODE OBJECT: row_add
+    file='common.py'
+    args=('mat', 'target', 'src', 'factor') posonly=0 kwonly=0
+    varnames=('mat', 'target', 'src', 'factor', 'n', 'k')
+    cellvars=() freevars=()
+    stacksize=7 flags=0x4000003
+    consts:
+      [0] str = '目标行 += factor * 源行'
+      [1] NoneType = None
+    names=('len', 'range')
+    ----------------------------------------------------------------------
+   76           RESUME                   0
+  
+   78           LOAD_GLOBAL              1 (len + NULL)
+                LOAD_FAST_BORROW         0 (mat)
+                CALL                     1
+                STORE_FAST               4 (n)
+  
+   79           LOAD_GLOBAL              3 (range + NULL)
+                LOAD_FAST_BORROW         4 (n)
+                CALL                     1
+                GET_ITER
+        L1:     FOR_ITER                50 (to L2)
+                STORE_FAST               5 (k)
+  
+   80           LOAD_FAST_BORROW_LOAD_FAST_BORROW 1 (mat, target)
+                BINARY_OP               26 ([])
+                LOAD_FAST_BORROW         5 (k)
+                COPY                     2
+                COPY                     2
+                BINARY_OP               26 ([])
+                LOAD_FAST_BORROW_LOAD_FAST_BORROW 48 (factor, mat)
+                LOAD_FAST_BORROW         2 (src)
+                BINARY_OP               26 ([])
+                LOAD_FAST_BORROW         5 (k)
+                BINARY_OP               26 ([])
+                BINARY_OP                5 (*)
+                BINARY_OP               13 (+=)
+                SWAP                     3
+                SWAP                     2
+                STORE_SUBSCR
+                JUMP_BACKWARD           52 (to L1)
+  
+   79   L2:     END_FOR
+                POP_ITER
+                LOAD_CONST               1 (None)
+                RETURN_VALUE
+
+  ==============================================================================
+  CODE OBJECT: row_sub
+    file='common.py'
+    args=('mat', 'target', 'src', 'factor') posonly=0 kwonly=0
+    varnames=('mat', 'target', 'src', 'factor', 'n', 'k')
+    cellvars=() freevars=()
+    stacksize=7 flags=0x4000003
+    consts:
+      [0] str = '目标行 -= factor * 源行'
+      [1] NoneType = None
+    names=('len', 'range')
+    ----------------------------------------------------------------------
+   83           RESUME                   0
+  
+   85           LOAD_GLOBAL              1 (len + NULL)
+                LOAD_FAST_BORROW         0 (mat)
+                CALL                     1
+                STORE_FAST               4 (n)
+  
+   86           LOAD_GLOBAL              3 (range + NULL)
+                LOAD_FAST_BORROW         4 (n)
+                CALL                     1
+                GET_ITER
+        L1:     FOR_ITER                50 (to L2)
+                STORE_FAST               5 (k)
+  
+   87           LOAD_FAST_BORROW_LOAD_FAST_BORROW 1 (mat, target)
+                BINARY_OP               26 ([])
+                LOAD_FAST_BORROW         5 (k)
+                COPY                     2
+                COPY                     2
+                BINARY_OP               26 ([])
+                LOAD_FAST_BORROW_LOAD_FAST_BORROW 48 (factor, mat)
+                LOAD_FAST_BORROW         2 (src)
+                BINARY_OP               26 ([])
+                LOAD_FAST_BORROW         5 (k)
+                BINARY_OP               26 ([])
+                BINARY_OP                5 (*)
+                BINARY_OP               23 (-=)
+                SWAP                     3
+                SWAP                     2
+                STORE_SUBSCR
+                JUMP_BACKWARD           52 (to L1)
+  
+   86   L2:     END_FOR
+                POP_ITER
+                LOAD_CONST               1 (None)
+                RETURN_VALUE
+
+  ==============================================================================
+  CODE OBJECT: row_scale
+    file='common.py'
+    args=('mat', 'row', 'factor') posonly=0 kwonly=0
+    varnames=('mat', 'row', 'factor', 'n', 'k')
+    cellvars=() freevars=()
+    stacksize=5 flags=0x4000003
+    consts:
+      [0] str = '行乘以 factor'
+      [1] NoneType = None
+    names=('len', 'range')
+    ----------------------------------------------------------------------
+   90           RESUME                   0
+  
+   92           LOAD_GLOBAL              1 (len + NULL)
+                LOAD_FAST_BORROW         0 (mat)
+                CALL                     1
+                STORE_FAST               3 (n)
+  
+   93           LOAD_GLOBAL              3 (range + NULL)
+                LOAD_FAST_BORROW         3 (n)
+                CALL                     1
+                GET_ITER
+        L1:     FOR_ITER                30 (to L2)
+                STORE_FAST               4 (k)
+  
+   94           LOAD_FAST_BORROW_LOAD_FAST_BORROW 1 (mat, row)
+                BINARY_OP               26 ([])
+                LOAD_FAST_BORROW         4 (k)
+                COPY                     2
+                COPY                     2
+                BINARY_OP               26 ([])
+                LOAD_FAST_BORROW         2 (factor)
+                BINARY_OP               18 (*=)
+                SWAP                     3
+                SWAP                     2
+                STORE_SUBSCR
+                JUMP_BACKWARD           32 (to L1)
+  
+   93   L2:     END_FOR
+                POP_ITER
+                LOAD_CONST               1 (None)
+                RETURN_VALUE
+
+  ==============================================================================
+  CODE OBJECT: row_divide
+    file='common.py'
+    args=('mat', 'row', 'divisor') posonly=0 kwonly=0
+    varnames=('mat', 'row', 'divisor', 'n', 'k')
+    cellvars=() freevars=()
+    stacksize=5 flags=0x4000003
+    consts:
+      [0] str = '行除以 divisor'
+      [1] NoneType = None
+    names=('len', 'range')
+    ----------------------------------------------------------------------
+   97           RESUME                   0
+  
+   99           LOAD_GLOBAL              1 (len + NULL)
+                LOAD_FAST_BORROW         0 (mat)
+                CALL                     1
+                STORE_FAST               3 (n)
+  
+  100           LOAD_GLOBAL              3 (range + NULL)
+                LOAD_FAST_BORROW         3 (n)
+                CALL                     1
+                GET_ITER
+        L1:     FOR_ITER                30 (to L2)
+                STORE_FAST               4 (k)
+  
+  101           LOAD_FAST_BORROW_LOAD_FAST_BORROW 1 (mat, row)
+                BINARY_OP               26 ([])
+                LOAD_FAST_BORROW         4 (k)
+                COPY                     2
+                COPY                     2
+                BINARY_OP               26 ([])
+                LOAD_FAST_BORROW         2 (divisor)
+                BINARY_OP               24 (/=)
+                SWAP                     3
+                SWAP                     2
+                STORE_SUBSCR
+                JUMP_BACKWARD           32 (to L1)
+  
+  100   L2:     END_FOR
+                POP_ITER
+                LOAD_CONST               1 (None)
+                RETURN_VALUE
+
+  ==============================================================================
+  CODE OBJECT: row_negate
+    file='common.py'
+    args=('mat', 'row') posonly=0 kwonly=0
+    varnames=('mat', 'row', 'n', 'k')
+    cellvars=() freevars=()
+    stacksize=4 flags=0x4000003
+    consts:
+      [0] str = '行取负'
+      [1] NoneType = None
+    names=('len', 'range')
+    ----------------------------------------------------------------------
+  104           RESUME                   0
+  
+  106           LOAD_GLOBAL              1 (len + NULL)
+                LOAD_FAST_BORROW         0 (mat)
+                CALL                     1
+                STORE_FAST               2 (n)
+  
+  107           LOAD_GLOBAL              3 (range + NULL)
+                LOAD_FAST_BORROW         2 (n)
+                CALL                     1
+                GET_ITER
+        L1:     FOR_ITER                28 (to L2)
+                STORE_FAST               3 (k)
+  
+  108           LOAD_FAST_BORROW_LOAD_FAST_BORROW 1 (mat, row)
+                BINARY_OP               26 ([])
+                LOAD_FAST_BORROW         3 (k)
+                BINARY_OP               26 ([])
+                UNARY_NEGATIVE
+                LOAD_FAST_BORROW_LOAD_FAST_BORROW 1 (mat, row)
+                BINARY_OP               26 ([])
+                LOAD_FAST_BORROW         3 (k)
+                STORE_SUBSCR
+                JUMP_BACKWARD           30 (to L1)
+  
+  107   L2:     END_FOR
+                POP_ITER
+                LOAD_CONST               1 (None)
+                RETURN_VALUE

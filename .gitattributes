@@ -1,0 +1,14 @@
+# build.bat 必须保持 CRLF —— cmd.exe 按行解析批处理，混入 LF 会破坏脚本
+*.bat text eol=crlf
+
+# 源码、文档、测试向量统一 LF，避免跨平台 diff 噪音
+*.cpp  text eol=lf
+*.h    text eol=lf
+*.md   text eol=lf
+*.py   text eol=lf
+*.txt  text eol=lf
+*.json text eol=lf
+
+# 二进制文件不做换行转换
+*.png binary
+*.exe binary
