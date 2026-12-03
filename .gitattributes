@@ -8,6 +8,9 @@
 *.py   text eol=lf
 *.txt  text eol=lf
 *.json text eol=lf
+LICENSE text eol=lf
+.gitattributes text eol=lf
+.gitignore     text eol=lf
 
 # 二进制文件不做换行转换
 *.png binary
